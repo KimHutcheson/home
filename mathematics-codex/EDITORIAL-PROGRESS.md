@@ -35,3 +35,29 @@ The original taxonomy and navigation files are unchanged. All 29 page shells, br
 ## Completion criterion
 
 Only entries containing original subject-specific explanatory content and properly rendered symbols are counted as authored. Existing references, branch indexes, short external excerpts and stub pages must not be marked complete. The remaining baseline rows remain pending until explicitly authored and verified.
+
+## Static Mathematics Codex editorial batch 4
+
+This batch addresses the standalone Mathematics Codex, not the separate general
+Knowledgebase portal. Twelve mathematical subjects (22 distinct navigation
+nodes, including repeated occurrences) now have substantive articles with formal
+definitions, derivations, worked examples, limitations, and accessible original
+SVG charts showing exact counts or explicitly identified illustrative data.
+Twenty reference entries and two short overviews were upgraded; the 4,009 node
+identifiers, filenames, breadcrumbs, related links, and navigation were retained.
+
+Current static inventory: 836 articles, 321 topic overviews, 2,828 reference
+entries, and 24 research notes. The 3,149 reference entries and brief overviews
+remain to be authored; inherited articles and research notes must still be
+reviewed for depth and accuracy. No generic or automatically copied article
+has been counted as finished.
+
+See [current static inventory](codex-content-inventory.csv) for every topic,
+path, file and editorial status. Run `python mathematics-codex/tools/audit_content.py`
+from the repository root to compare the tree, manifest and physical files,
+validate local links, and check that known placeholders are not marked Article.
+The batch audit checked 4,009 unique tree records, 87,430 local file references,
+and 0 structural errors; all new MathML and SVG fragments parsed, the numeric
+examples were checked against exact integer enumeration, and the JavaScript
+navigation passed syntax checking. This is structural verification rather
+than a claim that all inherited mathematical prose has been independently audited.
