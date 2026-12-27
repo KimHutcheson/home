@@ -98,3 +98,20 @@ entries, and 24 Research notes** (4,009 total). 3,107 reference entries and brie
 overviews remain. Structural checks passed for all 4,009 nodes and 87,392 local
 topic-page file references with zero errors. New SVG/MathML parsed, original
 navigation and links were preserved, and the numerical examples were checked.
+
+## Editorial batch 7 — Frequentist inference
+
+All 14 remaining reference entries in this branch now contain original
+articles (11 distinct subjects and three repeated taxonomy locations).
+Includes maximum likelihood, hypothesis regions, error rates, p-values,
+significance, power, confidence intervals, the Neyman–Pearson lemma,
+likelihood-ratio tests, and Fisher information. Definitions, derivations,
+worked examples, 168 MathML expressions and 14 original analytic charts
+were added; numerical values describe constructed probability models.
+Existing articles, research notes, and navigation were preserved.
+
+Current static inventory: **892 Articles, 317 Topic overviews, 2,776 Reference
+entries, and 24 Research notes** (4,009 total). 3,093 reference entries and
+overviews remain. Structural audit passed for all 4,009 nodes, 87,392 local
+references, and zero structural errors; new MathML and SVG parsed, examples
+were checked, and existing links were retained.
