@@ -133,3 +133,22 @@ entries, and 24 Research notes** (4,009 total). 3,073 reference entries and
 overviews remain. Structural audit passed for all 4,009 nodes, 87,392 local
 references and zero structural errors. Mathematical expressions, SVG, key
 example calculations and existing link preservation were checked.
+
+## Editorial batch 9 — Regression analysis and modeling
+
+All 20 missing reference entries across Regression analysis and Regression
+And Modeling now contain substantive articles (12 distinct subjects,
+including repeated taxonomy locations). Linear and multiple linear
+regression, logistic and Poisson regression, generalized linear models,
+nonlinear and robust regression, numerical residuals, ridge, lasso,
+mixed-effects models and regularization are covered. Added 216 MathML
+expressions and 20 original illustrations of worked examples, including
+least-squares scatterplots with residuals. Institutional reading links are
+provided. Numerical examples are constructed, not empirical observations.
+No previously substantive articles or notes were altered.
+
+Current static inventory: **932 Articles, 316 Topic overviews, 2,737 Reference
+entries, and 24 Research notes** (4,009 total). 3,053 reference entries and
+overviews remain. All 4,009 tree records and 87,392 local references passed
+structural audit with zero errors; the new MathML and SVG parsed, worked
+calculations were checked, and existing navigation and links were preserved.

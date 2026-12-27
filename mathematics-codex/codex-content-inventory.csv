@@ -3356,21 +3356,21 @@ n3354,Markov Chain Monte Carlo,markov-chain-monte-carlo--bayesian-statistics.htm
 n3355,Bayesian Decision Theory,bayesian-decision-theory.html,Mathematics > Applied Mathematics > Statistics > Bayesian statistics > Bayesian Decision Theory,Article
 n3356,Regression analysis,regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis,Article
 n3357,Regression analysis,regression-analysis--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis,Article
-n3358,Linear regression,linear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Linear regression,Reference entry
-n3359,Logistic regression,logistic-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Logistic regression,Reference entry
-n3360,Generalized linear model,generalized-linear-model.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Generalized linear model,Reference entry
-n3361,Residual (numerical analysis),residual-numerical-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Residual (numerical analysis),Reference entry
-n3362,Ridge regression,ridge-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Ridge regression,Reference entry
-n3363,Lasso (statistics),lasso-statistics.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Lasso (statistics),Reference entry
-n3364,Linear regression,linear-regression--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Linear regression,Reference entry
-n3365,Multiple linear regression,multiple-linear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Multiple linear regression,Reference entry
-n3366,Generalized linear model,generalized-linear-model--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Generalized linear model,Reference entry
-n3367,Logistic regression,logistic-regression--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Logistic regression,Reference entry
-n3368,Poisson regression,poisson-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Poisson regression,Reference entry
-n3369,Ridge regression,ridge-regression--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Ridge regression,Reference entry
-n3370,Lasso (statistics),lasso-statistics--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Lasso (statistics),Reference entry
-n3371,Nonlinear regression,nonlinear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Nonlinear regression,Reference entry
-n3372,Robust regression,robust-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Robust regression,Reference entry
+n3358,Linear regression,linear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Linear regression,Article
+n3359,Logistic regression,logistic-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Logistic regression,Article
+n3360,Generalized linear model,generalized-linear-model.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Generalized linear model,Article
+n3361,Residual (numerical analysis),residual-numerical-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Residual (numerical analysis),Article
+n3362,Ridge regression,ridge-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Ridge regression,Article
+n3363,Lasso (statistics),lasso-statistics.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Regression analysis > Lasso (statistics),Article
+n3364,Linear regression,linear-regression--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Linear regression,Article
+n3365,Multiple linear regression,multiple-linear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Multiple linear regression,Article
+n3366,Generalized linear model,generalized-linear-model--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Generalized linear model,Article
+n3367,Logistic regression,logistic-regression--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Logistic regression,Article
+n3368,Poisson regression,poisson-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Poisson regression,Article
+n3369,Ridge regression,ridge-regression--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Ridge regression,Article
+n3370,Lasso (statistics),lasso-statistics--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Lasso (statistics),Article
+n3371,Nonlinear regression,nonlinear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Nonlinear regression,Article
+n3372,Robust regression,robust-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Robust regression,Article
 n3373,Nonparametric statistics,nonparametric-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics,Topic overview
 n3374,Nonparametric statistics,nonparametric-statistics--nonparametric-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Nonparametric statistics,Reference entry
 n3375,Kernel density estimation,kernel-density-estimation.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kernel density estimation,Reference entry
@@ -3593,11 +3593,11 @@ n3591,Confidence Intervals,confidence-intervals--statistical-inference.html,Math
 n3592,Likelihood Methods,likelihood-methods.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Likelihood Methods,Reference entry
 n3593,Asymptotic Statistics,asymptotic-statistics.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Asymptotic Statistics,Reference entry
 n3594,Regression And Modeling,regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling,Article
-n3595,Linear Regression,linear-regression--regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Linear Regression,Reference entry
-n3596,Generalized Linear Models,generalized-linear-models.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Generalized Linear Models,Reference entry
-n3597,Nonlinear Regression,nonlinear-regression--regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Nonlinear Regression,Reference entry
-n3598,Mixed Effects Models,mixed-effects-models.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Mixed Effects Models,Reference entry
-n3599,Regularization,regularization.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Regularization,Reference entry
+n3595,Linear Regression,linear-regression--regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Linear Regression,Article
+n3596,Generalized Linear Models,generalized-linear-models.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Generalized Linear Models,Article
+n3597,Nonlinear Regression,nonlinear-regression--regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Nonlinear Regression,Article
+n3598,Mixed Effects Models,mixed-effects-models.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Mixed Effects Models,Article
+n3599,Regularization,regularization.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Regularization,Article
 n3600,Additional Statistical Fields,additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields,Topic overview
 n3601,Survival Analysis,survival-analysis--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Survival Analysis,Reference entry
 n3602,Spatial Statistics,spatial-statistics--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Spatial Statistics,Reference entry
