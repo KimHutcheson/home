@@ -3399,27 +3399,27 @@ n3397,Covariance matrix,covariance-matrix.html,Mathematics > Applied Mathematics
 n3398,Multivariate normal distribution,multivariate-normal-distribution--multivariate-statistics.html,Mathematics > Applied Mathematics > Statistics > Multivariate statistics > Multivariate normal distribution,Reference entry
 n3399,Principal Components,principal-components.html,Mathematics > Applied Mathematics > Statistics > Multivariate statistics > Principal Components,Reference entry
 n3400,Time series analysis,time-series-analysis.html,Mathematics > Applied Mathematics > Statistics > Time series analysis,Article
-n3401,Time series,time-series.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series,Topic overview
-n3402,Trend (statistics),trend-statistics.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Trend (statistics),Reference entry
-n3403,Seasonality,seasonality.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Seasonality,Reference entry
+n3401,Time series,time-series.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series,Article
+n3402,Trend (statistics),trend-statistics.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Trend (statistics),Article
+n3403,Seasonality,seasonality.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Seasonality,Article
 n3404,Autocorrelation,autocorrelation--time-series.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Autocorrelation,Article
-n3405,Stationarity (statistics),stationarity-statistics.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Stationarity (statistics),Reference entry
-n3406,Autoregressive model,autoregressive-model.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Autoregressive model,Reference entry
-n3407,ARIMA,arima.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > ARIMA,Reference entry
-n3408,Autoregressive model,autoregressive-model--time-series-analysis.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Autoregressive model,Reference entry
-n3409,Moving-average model,moving-average-model.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Moving-average model,Reference entry
-n3410,ARIMA,arima--time-series-analysis.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > ARIMA,Reference entry
-n3411,Seasonal ARIMA,seasonal-arima.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Seasonal ARIMA,Reference entry
-n3412,Vector autoregression,vector-autoregression.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Vector autoregression,Reference entry
-n3413,State-space representation,state-space-representation.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > State-space representation,Reference entry
-n3414,Kalman filter,kalman-filter.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Kalman filter,Reference entry
-n3415,Cointegration,cointegration.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Cointegration,Reference entry
-n3416,Spectral density estimation,spectral-density-estimation.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Spectral density estimation,Reference entry
-n3417,Autoregressive Models,autoregressive-models.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Autoregressive Models,Reference entry
-n3418,Moving Average Models,moving-average-models.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Moving Average Models,Reference entry
-n3419,State Space Models,state-space-models.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > State Space Models,Reference entry
-n3420,Spectral Time Series,spectral-time-series.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Spectral Time Series,Reference entry
-n3421,Forecasting,forecasting.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Forecasting,Reference entry
+n3405,Stationarity (statistics),stationarity-statistics.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Stationarity (statistics),Article
+n3406,Autoregressive model,autoregressive-model.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > Autoregressive model,Article
+n3407,ARIMA,arima.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Time series > ARIMA,Article
+n3408,Autoregressive model,autoregressive-model--time-series-analysis.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Autoregressive model,Article
+n3409,Moving-average model,moving-average-model.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Moving-average model,Article
+n3410,ARIMA,arima--time-series-analysis.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > ARIMA,Article
+n3411,Seasonal ARIMA,seasonal-arima.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Seasonal ARIMA,Article
+n3412,Vector autoregression,vector-autoregression.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Vector autoregression,Article
+n3413,State-space representation,state-space-representation.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > State-space representation,Article
+n3414,Kalman filter,kalman-filter.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Kalman filter,Article
+n3415,Cointegration,cointegration.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Cointegration,Article
+n3416,Spectral density estimation,spectral-density-estimation.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Spectral density estimation,Article
+n3417,Autoregressive Models,autoregressive-models.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Autoregressive Models,Article
+n3418,Moving Average Models,moving-average-models.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Moving Average Models,Article
+n3419,State Space Models,state-space-models.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > State Space Models,Article
+n3420,Spectral Time Series,spectral-time-series.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Spectral Time Series,Article
+n3421,Forecasting,forecasting.html,Mathematics > Applied Mathematics > Statistics > Time series analysis > Forecasting,Article
 n3422,Causal inference,causal-inference.html,Mathematics > Applied Mathematics > Statistics > Causal inference,Topic overview
 n3423,Causal inference,causal-inference--causal-inference.html,Mathematics > Applied Mathematics > Statistics > Causal inference > Causal inference,Topic overview
 n3424,Confounding,confounding.html,Mathematics > Applied Mathematics > Statistics > Causal inference > Causal inference > Confounding,Reference entry

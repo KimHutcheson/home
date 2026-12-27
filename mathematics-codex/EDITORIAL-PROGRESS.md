@@ -152,3 +152,21 @@ entries, and 24 Research notes** (4,009 total). 3,053 reference entries and
 overviews remain. All 4,009 tree records and 87,392 local references passed
 structural audit with zero errors; the new MathML and SVG parsed, worked
 calculations were checked, and existing navigation and links were preserved.
+
+## Editorial batch 10 — Time series analysis
+
+All 20 incomplete pages in the Time series analysis branch (19 reference
+entries and one short overview) now have original articles. Topics include
+trend, seasonality, stationarity, AR and MA models, ARIMA and seasonal ARIMA,
+VAR, state-space models and Kalman filtering, cointegration, spectral
+estimation and forecasting. Repeated taxonomy entries retain their distinct
+local links. Added 185 MathML expressions and 20 accessible analytical
+figures. Worked examples and the figures use explicitly constructed
+observations or theoretical values. Existing articles and navigation were
+preserved.
+
+Current static inventory: **952 Articles, 315 Topic overviews, 2,718 Reference
+entries, and 24 Research notes** (4,009 total). 3,033 reference entries and
+overviews remain. Structural audit passed for 4,009 tree records and 87,392
+local references, with zero errors. MathML and SVG parsed and key numerical
+calculations were independently tested.
