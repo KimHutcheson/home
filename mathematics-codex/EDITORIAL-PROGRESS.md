@@ -82,3 +82,19 @@ untouched, and no unrelated Knowledgebase or MERLIN files were edited.
 The tree/manifest/local-reference audit passed for 4,009 entries and 87,415
 topic-page file references with zero structural errors; new MathML/SVG XML
 and exact example arithmetic were independently checked by scripts.
+
+## Editorial batch 6 — Statistical foundations and descriptive statistics
+
+24 incomplete pages (one branch overview and 23 reference entries) now have
+original articles, precise definitions, derivations, worked examples, semantic
+LaTeX/MathML and data illustrations. All remaining incomplete pages in the
+Statistical foundations and Descriptive statistics branches were authored;
+existing research notes and articles were not altered. Institutional reading
+links include NIST's engineering statistics handbook and Penn State's
+mathematical statistics course. Examples are constructed, not empirical data.
+
+Current static inventory: **878 Articles, 317 Topic overviews, 2,790 Reference
+entries, and 24 Research notes** (4,009 total). 3,107 reference entries and brief
+overviews remain. Structural checks passed for all 4,009 nodes and 87,392 local
+topic-page file references with zero errors. New SVG/MathML parsed, original
+navigation and links were preserved, and the numerical examples were checked.
