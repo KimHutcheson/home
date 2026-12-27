@@ -42,7 +42,7 @@ def audit(write=False):
     for e in errors[:50]:print(*e)
     if write:
         with (base/'codex-content-inventory.csv').open('w',newline='') as f:
-            w=csv.writer(f);w.writerow(['node_id','title','file','taxonomy_path','status']);w.writerows(rows)
+            w=csv.writer(f,lineterminator='\n');w.writerow(['node_id','title','file','taxonomy_path','status']);w.writerows(rows)
     if errors:raise SystemExit(1)
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--inventory',action='store_true')

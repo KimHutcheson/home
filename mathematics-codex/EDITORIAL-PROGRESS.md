@@ -65,3 +65,20 @@ than a claim that all inherited mathematical prose has been independently audite
 ## Pages publication synchronization
 
 The latest successful GitHub Pages deployment was from `mathematics-codex-professional` (a8c56f7), not main. The 51 already-authored article pages from main batches 3–4 were reconciled only into matching incomplete nodes on the publishing branch, preserving its own navigation, stylesheet, topic-specific assets, original existing publication links, and all unrelated projects. This is publication of existing editorial work, not 51 additional new articles.
+
+## Editorial batch 5 — Mathematics education, pedagogy and communication
+
+18 previously incomplete pages (3 branch overviews and 15 reference entries)
+now contain original subject-specific articles, worked mathematical examples,
+LaTeX-derived semantic MathML, accessible example diagrams, and institutional
+or scholarly reading links. All 18 topic pages within the Mathematics Education,
+Mathematics Pedagogy and Mathematical Communication branches now have Article
+labels. This is the author's editorial classification, not a formal peer review.
+
+Current static inventory: **854 Articles, 318 Topic overviews, 2,813 Reference
+entries, and 24 Research notes** (4,009 total). The 3,131 reference entries and
+brief overviews remain to be authored. Existing substantive pages were
+untouched, and no unrelated Knowledgebase or MERLIN files were edited.
+The tree/manifest/local-reference audit passed for 4,009 entries and 87,415
+topic-page file references with zero structural errors; new MathML/SVG XML
+and exact example arithmetic were independently checked by scripts.
