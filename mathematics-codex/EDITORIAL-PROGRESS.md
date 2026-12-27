@@ -115,3 +115,21 @@ entries, and 24 Research notes** (4,009 total). 3,093 reference entries and
 overviews remain. Structural audit passed for all 4,009 nodes, 87,392 local
 references, and zero structural errors; new MathML and SVG parsed, examples
 were checked, and existing links were retained.
+
+## Editorial batch 8 — Bayesian statistics and inference
+
+All 20 incomplete pages within the Bayesian statistics branch (one short
+overview and 19 reference entries) now have original explanatory articles.
+Includes probability conditioning, prior and posterior distributions,
+Bayes factors, credible intervals, predictive distributions, model
+comparison and selection, Bayesian networks, hierarchical models,
+Hamiltonian Monte Carlo, Gibbs sampling, and decision theory. Added 204
+MathML expressions, 20 numerical illustrations and a directed-network
+diagram. Examples are calculated from stated probability models rather than
+invented observational data. Existing articles and research notes are unchanged.
+
+Current static inventory: **912 Articles, 316 Topic overviews, 2,757 Reference
+entries, and 24 Research notes** (4,009 total). 3,073 reference entries and
+overviews remain. Structural audit passed for all 4,009 nodes, 87,392 local
+references and zero structural errors. Mathematical expressions, SVG, key
+example calculations and existing link preservation were checked.
