@@ -223,3 +223,23 @@ Current static inventory: **1,000 Article labels, 311 Topic overviews,
 note candidates remain separate. Structural checks passed for all 4,009
 nodes and 95,410 local references, with zero errors. New MathML/SVG parsed
 and prior article shells, links, navigation and unrelated work preserved.
+
+## Editorial batch 13 — Causal inference
+
+All 21 incomplete topic entries in this branch (19 reference entries and
+two short overviews) now contain original articles. Includes causal inference,
+potential outcomes, confounding, randomized trials, causal and directed
+acyclic graphs, structural models, the back-door criterion, propensity
+scores and matching, instrumental variables and 2SLS, difference-in-differences,
+and regression discontinuity. Added 74 MathML expressions and 26 original
+figures, including directed causal diagrams. Numerical examples are
+constructed and do not represent real intervention effectiveness. Explicit
+identification assumptions, target estimands, derivations and limitations
+distinguish causal effects from observational associations. Numerical
+examples were recomputed and diagram/MathML XML validated.
+
+Current inventory: **1,021 Article labels, 309 Topic overviews, 2,655
+Reference entries, and 24 Research notes** (4,009 total). 2,964 reference
+entries and short overviews remain. All 4,009 tree records and 95,410
+local references passed structural audit with zero errors. Prior article
+content, navigation, links and unrelated work were preserved.
