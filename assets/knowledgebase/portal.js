@@ -56,7 +56,15 @@ const queueSize=80;
 let queuePage=0,queueDomain='';
 const uniquePublished=[...new Map(published.map(n=>[n.url,n])).values()];
 const wiki=n=>'https://en.wikipedia.org/w/index.php?search='+encodeURIComponent(n.wiki||n.name);
-const route=n=>'index.html'+(n?'?topic='+encodeURIComponent(n.id):'');
+const route=n=>n?'topic-'+n.fileStem+'.html':'index.html';
+const stems=new Set();
+for(const n of all){
+ const base=normalized(n.pageTitle).replace(/[^a-z0-9]+/g,'-').slice(0,100).replace(/^-|-$/g,'')||'entry';
+ let stem=base,i=2;
+ while(stems.has(stem))stem=base+'-'+i++;
+ stems.add(stem);
+ n.fileStem=stem;
+}
 const label=n=>n.children.length?nf.format(n.leaves)+' subjects'+(n.editorial?' · Article':''):n.url?'Linked publication':n.editorial?'Original article':n.paragraphs?.length?'Research article':'Reference entry';
 function anchor(n,cls='',text=n.name,forceInternal=false){
  const external=false;
@@ -80,7 +88,7 @@ function createTree(n,container){
   navEls.set(n.id,{el:detail,head:summary});
 
   summary.addEventListener('click',()=>{
-   if(!detail.open){show(n,true,false);expanded.add(n.id)}else expanded.delete(n.id);
+   if(!detail.open){location.assign(route(n));expanded.add(n.id)}else expanded.delete(n.id);
    settings.set('blogKbOpenV2',[...expanded]);
   });
   return sub;
@@ -129,10 +137,10 @@ function overviewPage(){
  '</div><figcaption>Select a subject in the diagram or expand the permanent tree on the left.</figcaption></figure>'+
  '<h2>Lottery Mathematics and MERLIN</h2><div class="callout research-path">'+anchor(data[0],'','Combinatorics',true)+' <span aria-hidden="true">›</span> '+anchor(design,'','Combinatorial Design',true)+' <span aria-hidden="true">›</span> '+anchor(lottery,'','Lottery Mathematics',true)+'<p>Every MERLIN help chapter, lottery wheel research topic, coverage design and simulation tool is indexed under this branch.</p></div>'+
  '<div class="topic-grid">'+[lottery,lottery.children[0],lottery.children[1],lottery.children.find(n=>n.name==='Software and interactive laboratories')].filter(Boolean).map(n=>card(n,true)).join('')+'</div>'+
- '<h2>Source based research library</h2><div class="callout"><p>Sixteen PDF sources covering 4,999 pages have been reviewed for original research notes. The ongoing editorial programme adds original explanations, worked examples, precise definitions and Wikipedia reading links. Entries without original articles remain identified as references or branch indexes.</p><p>'+nf.format(editorial.length)+' subject entries now carry expanded original articles, representing '+nf.format(window.KNOWLEDGEBASE_EDITORIAL?.uniqueArticles||0)+' authored topics in the editorial collections.</p><div class="reading-actions"><a href="index.html?view=editorial" data-editorial-queue>View editorial coverage and remaining subjects</a></div>'+anchor(byName.get('Research Articles and PDF Library'),'','Explore research articles and source references',true)+'</div>'+
+ '<h2>Source based research library</h2><div class="callout"><p>Sixteen PDF sources covering 4,999 pages have been reviewed for original research notes. The ongoing editorial programme adds original explanations, worked examples, precise definitions and Wikipedia reading links. Entries without original articles remain identified as references or branch indexes.</p><p>'+nf.format(editorial.length)+' subject entries now carry expanded original articles, representing '+nf.format(window.KNOWLEDGEBASE_EDITORIAL?.uniqueArticles||0)+' authored topics in the editorial collections.</p><div class="reading-actions"><a href="editorial.html" data-editorial-queue>View editorial coverage and remaining subjects</a></div>'+anchor(byName.get('Research Articles and PDF Library'),'','Explore research articles and source references',true)+'</div>'+
  '<h2>Principal domains</h2><div class="topic-grid">'+data.map(n=>card(n,true)).join('')+'</div>'+
  '<h2>Published articles and interactive laboratories</h2>'+relatedRows(highlighted)+
- '<div class="reading-actions"><button type="button" id="showPublished">View all published references</button></div>'+footer();
+ '<div class="reading-actions"><a href="published.html">View all published references</a></div>'+footer();
 }
 function branchPage(n){
  const items=n.children;
@@ -160,16 +168,16 @@ function referenceBlock(n){
  if(!n.paragraphs?.length)return '';
  if(!n.editorial)return '<section class="research-article"><h2>Overview</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+readingReferences(n)+'</section>';
  const a=n.editorial;
- const formula=a.formula?'<div class="equation" style="overflow-x:auto;margin:1.4rem 0;font-size:1.2em"><math display="block" aria-label="'+esc(a.formula[0])+'"><semantics>'+a.formula[1]+'<annotation encoding="application/x-tex">'+esc('\\displaystyle '+a.formula[0])+'</annotation></semantics></math></div>':'';
+ const renderEquation=f=>f?'<div class="equation" style="overflow-x:auto;margin:1.4rem 0;font-size:1.2em"><math display="block" aria-label="'+esc(f[0])+'"><semantics>'+f[1]+'<annotation encoding="application/x-tex">'+esc('\\displaystyle '+f[0])+'</annotation></semantics></math></div>':'';
+ const formula=renderEquation(a.formula);
  return '<article class="research-article"><h2>Introduction</h2><p>'+linkedTerms(a.intro,a.refs)+'</p>'+
- a.sections.map((s,i)=>'<h2>'+esc(s.heading)+'</h2><p>'+linkedTerms(s.text,a.refs)+'</p>'+(i===0?formula:'')).join('')+
+ a.sections.map((s,i)=>'<h2>'+esc(s.heading)+'</h2><p>'+linkedTerms(s.text,a.refs)+'</p>'+(i===0?formula:'')+(s.formulas||[]).map(renderEquation).join('')).join('')+
  (!n.editorialAdded&&n.paragraphs.length?'<h2>Related research notes</h2>'+n.paragraphs.map(p=>'<p>'+esc(p)+'</p>').join(''):'')+
- readingReferences(n)+'<h2>Further reading</h2><div class="published-links">'+a.refs.map(ref=>'<a class="published-row" href="'+esc(ref.url)+'" target="_blank" rel="noopener"><span>'+esc(ref.name)+'</span><small>'+esc(ref.source||'Wikipedia')+'</small></a>').join('')+'</div></article>';
+ (n.codexFile?'<div class="reading-actions"><a href="mathematics-codex/'+esc(n.codexFile)+'">Open dedicated Codex page</a></div>':'')+readingReferences(n)+'<h2>Further reading</h2><div class="published-links">'+a.refs.map(ref=>'<a class="published-row" href="'+esc(ref.url)+'" target="_blank" rel="noopener"><span>'+esc(ref.name)+'</span><small>'+esc(ref.source||'Wikipedia')+'</small></a>').join('')+'</div></article>';
 }
-function queueView(push=false){
+function queueView(){
  selected=null;
  if(referenceController){referenceController.abort();referenceController=null}
- if(push)history.pushState({view:'editorial'},'','index.html?view=editorial');
  document.title='Editorial coverage | K. L. Hutcheson';
  activate(null,false);
  const list=queueDomain?pending.filter(n=>n.path[0]===queueDomain):pending;
@@ -223,29 +231,9 @@ async function loadReference(n){
    referenceCache.set(key,result);draw(result);
  }catch{if(selected===n)draw(null)}finally{clearTimeout(timer)}
 }
-function show(n,push=false,scroll=true){
- if(referenceController){referenceController.abort();referenceController=null}
- selected=n||null;
- if(push){const url=route(n);if(location.pathname.split('/').pop()+location.search!==url)history.pushState({topic:n?.id||null},'',url)}
- document.title=(n?n.pageTitle:'Knowledgebase')+' | K. L. Hutcheson';
- main.innerHTML=!n?overviewPage():n.children.length?branchPage(n):topicPage(n);
- activate(n,scroll);
- if(n&&!n.children.length&&!n.url&&!n.paragraphs?.length)loadReference(n);
- if(scroll)window.scrollTo(0,0);
- $('showPublished')?.addEventListener('click',()=>{filter.checked=true;applyFilter();$('sidebar').scrollTop=0;search.focus();main.innerHTML='<p class="kicker">Published references</p><h1>Articles and laboratories</h1><p class="dek">'+nf.format(uniquePublished.length)+' distinct destinations from your GitHub Pages references.</p><hr class="rule">'+relatedRows(uniquePublished)+footer();window.scrollTo(0,0)});
- $('previewArticle')?.addEventListener('click',e=>{const frame=document.createElement('iframe');frame.className='reading-frame';frame.title=n.name+' article preview';frame.src=n.url;frame.loading='lazy';$('articlePreview').replaceChildren(frame);e.currentTarget.disabled=true;frame.scrollIntoView({block:'nearest'});});
+function publishedPage(){
+ return '<p class="kicker">Published references</p><h1>Articles and laboratories</h1><p class="dek">'+nf.format(uniquePublished.length)+' distinct destinations from your GitHub Pages references.</p><hr class="rule">'+relatedRows(uniquePublished)+footer();
 }
-document.addEventListener('click',e=>{
- const q=e.target.closest('a[data-editorial-queue]');if(q&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();queuePage=0;queueDomain='';queueView(true);return;}
- const a=e.target.closest('a[data-topic],a[data-home]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
- if(a.hasAttribute('data-home')){e.preventDefault();show(null,true);return}
- const n=map.get(a.dataset.topic);if(!n)return;
- e.preventDefault();
- show(n,true,true);
- if(n.children.length){const el=navEls.get(n.id)?.el;if(el)el.open=true;expanded.add(n.id);settings.set('blogKbOpenV2',[...expanded])}
-});
-function currentTopic(){return map.get(new URLSearchParams(location.search).get('topic'))||null}
-window.addEventListener('popstate',()=>new URLSearchParams(location.search).get('view')==='editorial'?queueView():show(currentTopic(),false,true));
 function applyFilter(){
  const terms=normalized(search.value.trim()).split(/\s+/).filter(Boolean);
  const only=filter.checked,active=!!terms.length||only;
@@ -295,5 +283,19 @@ handle.addEventListener('pointerup',()=>{dragging=false;document.body.style.user
 handle.addEventListener('pointercancel',()=>{dragging=false;document.body.style.userSelect=''});
 handle.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();resize($('sidebar').offsetWidth+(e.key==='ArrowLeft'?-16:16))}});
 window.addEventListener('resize',()=>{if(window.innerWidth<=780)document.documentElement.style.removeProperty('--nav-width');else resize(settings.get('blogKbWidthV1',318))});
-applyFilter();if(new URLSearchParams(location.search).get('view')==='editorial')queueView();else show(currentTopic(),false,false);
+applyFilter();
+const params=new URLSearchParams(location.search);
+const legacy=map.get(params.get('topic'));
+if(legacy || params.get('view')==='editorial'){
+ location.replace((legacy?route(legacy):'editorial.html')+location.hash);
+}else if(window.pageView==='editorial'){
+ queueView();
+}else if(window.pageView==='published'){
+ filter.checked=true;
+ applyFilter();
+}else{
+ selected=map.get(window.pageTopic)||null;
+ activate(selected,false);
+ if(selected && $('externalReference'))loadReference(selected);
+}
 })();

@@ -1,0 +1,3 @@
+/* bianchi-identity--riemann-curvature-tensor-3 */
+main h2:target, article h2:target { scroll-margin-top: 5rem; text-decoration: underline; text-underline-offset: .2em; }
+@media print { h1, h2, h3 { break-after: avoid; } }

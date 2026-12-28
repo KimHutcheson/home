@@ -1,0 +1,3 @@
+/* topic-generative-media-and-creative-work */
+#mainContent h1 { overflow-wrap: anywhere; text-wrap: balance; }
+@media print { #mainContent .topic-card { break-inside: avoid; } }

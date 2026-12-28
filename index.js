@@ -1,0 +1,1 @@
+window.pageView = "index";
