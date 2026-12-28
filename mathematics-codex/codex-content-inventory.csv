@@ -3371,21 +3371,21 @@ n3369,Ridge regression,ridge-regression--regression-analysis.html,Mathematics > 
 n3370,Lasso (statistics),lasso-statistics--regression-analysis.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Lasso (statistics),Article
 n3371,Nonlinear regression,nonlinear-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Nonlinear regression,Article
 n3372,Robust regression,robust-regression.html,Mathematics > Applied Mathematics > Statistics > Regression analysis > Robust regression,Article
-n3373,Nonparametric statistics,nonparametric-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics,Topic overview
-n3374,Nonparametric statistics,nonparametric-statistics--nonparametric-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Nonparametric statistics,Reference entry
-n3375,Kernel density estimation,kernel-density-estimation.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kernel density estimation,Reference entry
-n3376,Rank statistic,rank-statistic.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Rank statistic,Reference entry
-n3377,Mann–Whitney U test,mannwhitney-u-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Mann–Whitney U test,Reference entry
-n3378,Kolmogorov–Smirnov test,kolmogorovsmirnov-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kolmogorov–Smirnov test,Reference entry
-n3379,Kruskal–Wallis test,kruskalwallis-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kruskal–Wallis test,Reference entry
-n3380,Spearman's rank correlation coefficient,spearman-s-rank-correlation-coefficient.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Spearman's rank correlation coefficient,Reference entry
-n3381,Bootstrap (statistics),bootstrap-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Bootstrap (statistics),Reference entry
-n3382,Permutation test,permutation-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Permutation test,Reference entry
-n3383,Empirical distribution function,empirical-distribution-function.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Empirical distribution function,Reference entry
-n3384,Rank Tests,rank-tests.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Rank Tests,Reference entry
-n3385,Smoothing Splines,smoothing-splines.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Smoothing Splines,Reference entry
-n3386,Bootstrap Methods,bootstrap-methods.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Bootstrap Methods,Reference entry
-n3387,Permutation Tests,permutation-tests.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Permutation Tests,Reference entry
+n3373,Nonparametric statistics,nonparametric-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics,Article
+n3374,Nonparametric statistics,nonparametric-statistics--nonparametric-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Nonparametric statistics,Article
+n3375,Kernel density estimation,kernel-density-estimation.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kernel density estimation,Article
+n3376,Rank statistic,rank-statistic.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Rank statistic,Article
+n3377,Mann–Whitney U test,mannwhitney-u-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Mann–Whitney U test,Article
+n3378,Kolmogorov–Smirnov test,kolmogorovsmirnov-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kolmogorov–Smirnov test,Article
+n3379,Kruskal–Wallis test,kruskalwallis-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Kruskal–Wallis test,Article
+n3380,Spearman's rank correlation coefficient,spearman-s-rank-correlation-coefficient.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Spearman's rank correlation coefficient,Article
+n3381,Bootstrap (statistics),bootstrap-statistics.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Bootstrap (statistics),Article
+n3382,Permutation test,permutation-test.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Permutation test,Article
+n3383,Empirical distribution function,empirical-distribution-function.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Empirical distribution function,Article
+n3384,Rank Tests,rank-tests.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Rank Tests,Article
+n3385,Smoothing Splines,smoothing-splines.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Smoothing Splines,Article
+n3386,Bootstrap Methods,bootstrap-methods.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Bootstrap Methods,Article
+n3387,Permutation Tests,permutation-tests.html,Mathematics > Applied Mathematics > Statistics > Nonparametric statistics > Permutation Tests,Article
 n3388,Multivariate statistics,multivariate-statistics.html,Mathematics > Applied Mathematics > Statistics > Multivariate statistics,Topic overview
 n3389,Multivariate statistics,multivariate-statistics--multivariate-statistics.html,Mathematics > Applied Mathematics > Statistics > Multivariate statistics > Multivariate statistics,Reference entry
 n3390,Principal component analysis,principal-component-analysis.html,Mathematics > Applied Mathematics > Statistics > Multivariate statistics > Principal component analysis,Reference entry
@@ -3462,17 +3462,17 @@ n3460,Factorial Designs,factorial-designs.html,Mathematics > Applied Mathematics
 n3461,Block Designs In Experiments,block-designs-in-experiments.html,Mathematics > Applied Mathematics > Statistics > Experimental design > Block Designs In Experiments,Reference entry
 n3462,Response Surface Methods,response-surface-methods.html,Mathematics > Applied Mathematics > Statistics > Experimental design > Response Surface Methods,Reference entry
 n3463,Sequential Experiments,sequential-experiments.html,Mathematics > Applied Mathematics > Statistics > Experimental design > Sequential Experiments,Reference entry
-n3464,Survey sampling,survey-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling,Topic overview
-n3465,Survey sampling,survey-sampling--survey-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Survey sampling,Reference entry
-n3466,Simple random sampling,simple-random-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Simple random sampling,Reference entry
-n3467,Stratified sampling,stratified-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Stratified sampling,Reference entry
-n3468,Cluster sampling,cluster-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Cluster sampling,Reference entry
-n3469,Systematic sampling,systematic-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Systematic sampling,Reference entry
-n3470,Sampling bias,sampling-bias.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Sampling bias,Reference entry
-n3471,Survey weighting,survey-weighting.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Survey weighting,Reference entry
-n3472,Horvitz–Thompson estimator,horvitzthompson-estimator.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Horvitz–Thompson estimator,Reference entry
-n3473,Finite population correction,finite-population-correction.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Finite population correction,Reference entry
-n3474,Nonresponse bias,nonresponse-bias.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Nonresponse bias,Reference entry
+n3464,Survey sampling,survey-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling,Article
+n3465,Survey sampling,survey-sampling--survey-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Survey sampling,Article
+n3466,Simple random sampling,simple-random-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Simple random sampling,Article
+n3467,Stratified sampling,stratified-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Stratified sampling,Article
+n3468,Cluster sampling,cluster-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Cluster sampling,Article
+n3469,Systematic sampling,systematic-sampling.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Systematic sampling,Article
+n3470,Sampling bias,sampling-bias.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Sampling bias,Article
+n3471,Survey weighting,survey-weighting.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Survey weighting,Article
+n3472,Horvitz–Thompson estimator,horvitzthompson-estimator.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Horvitz–Thompson estimator,Article
+n3473,Finite population correction,finite-population-correction.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Finite population correction,Article
+n3474,Nonresponse bias,nonresponse-bias.html,Mathematics > Applied Mathematics > Statistics > Survey sampling > Nonresponse bias,Article
 n3475,Biostatistics and epidemiology,biostatistics-and-epidemiology.html,Mathematics > Applied Mathematics > Statistics > Biostatistics and epidemiology,Topic overview
 n3476,Biostatistics,biostatistics.html,Mathematics > Applied Mathematics > Statistics > Biostatistics and epidemiology > Biostatistics,Reference entry
 n3477,Epidemiology,epidemiology.html,Mathematics > Applied Mathematics > Statistics > Biostatistics and epidemiology > Epidemiology,Reference entry

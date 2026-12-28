@@ -202,3 +202,24 @@ hypothesis-testing--frequentist-inference.html and
 hypothesis-testing--statistical-inference.html) also remain separate
 review candidates. Existing content and classifications were preserved in
 this batch, not automatically rewritten or relabeled.
+
+## Editorial batch 12 — Nonparametric statistics and survey sampling
+
+All 26 missing pages in the two branches (24 reference entries and two
+short overviews) now contain original articles. Includes kernel density
+estimation, rank statistics, Mann–Whitney, Kolmogorov–Smirnov, Kruskal–Wallis,
+Spearman correlation, bootstrap, permutation tests, empirical CDFs,
+smoothing splines, probability survey designs, weighting, Horvitz–Thompson
+estimation, finite-population correction and response/selection bias.
+Added 108 MathML expressions and 26 original analytical figures, including
+a right-continuous empirical CDF. Examples are constructed. Exact
+enumerations or independent statistical computations verified key rank
+tests, permutation probabilities, finite-population sampling variances
+and the unequal-probability total estimator.
+
+Current static inventory: **1,000 Article labels, 311 Topic overviews,
+2,674 Reference entries, and 24 Research notes** (4,009 total).
+2,985 reference entries and overviews remain; thin legacy Article/Research
+note candidates remain separate. Structural checks passed for all 4,009
+nodes and 95,410 local references, with zero errors. New MathML/SVG parsed
+and prior article shells, links, navigation and unrelated work preserved.
