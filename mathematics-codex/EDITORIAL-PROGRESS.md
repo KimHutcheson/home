@@ -264,3 +264,22 @@ entries and overviews remain. The existing Latin square articles, research
 notes, prior content and sidebar navigation were preserved. All 4,009
 tree records and 95,410 local references passed structural audit with
 zero errors; new MathML and figures parsed successfully.
+
+## Editorial batch 15 — Multivariate statistics
+
+All 12 incomplete entries in this branch (11 reference entries and one
+short overview) now have original articles on multivariate distributions,
+PCA and principal-component scores, factor analysis, canonical correlation,
+discriminant analysis, cluster analysis, multidimensional scaling,
+independent components and covariance matrices. Added 71 MathML
+expressions and 14 original figures, including a covariance ellipse and
+a one-dimensional MDS embedding. Worked examples use constructed data
+or stated probability models. Independently verified covariance and
+eigenvalues, MDS Gram matrix spectrum, cluster loss, linear source
+inversion and Gaussian conditional variance.
+
+Current inventory: **1,052 Article labels, 306 Topic overviews, 2,627
+Reference entries, and 24 Research notes** (4,009 total). 2,933 reference
+entries and short overviews remain. All 4,009 tree records and 95,410
+local references passed structural audit with zero errors; MathML and
+SVG parsed and existing links and navigation were preserved.
