@@ -283,3 +283,10 @@ Reference entries, and 24 Research notes** (4,009 total). 2,933 reference
 entries and short overviews remain. All 4,009 tree records and 95,410
 local references passed structural audit with zero errors; MathML and
 SVG parsed and existing links and navigation were preserved.
+
+## Editorial batch 16 — High-dimensional statistics
+
+Completed all 15 previously incomplete entries in the branch, including two locations for the overview. Added 198 MathML expressions and 15 original, labeled quantitative figures. Topics include sparse regression, lasso and debiasing, inverse problem regularization, compressed sensing, multiple testing and FDR, covariance estimation, spectral laws and variable selection. Checked mathematical examples for subset counts, thresholding, recovery objective, eigenvalues, BH cutoffs and BIC. All examples are constructed or theoretical.
+
+Current inventory: **1,067 Article labels, 305 Topic overviews, 2,613 Reference entries, 24 Research notes** (4,009 total). 2,918 reference entries and short overviews remain. Navigation and existing links preserved; MathML and SVG parsed.
+All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
