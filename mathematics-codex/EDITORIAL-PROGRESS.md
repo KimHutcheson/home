@@ -243,3 +243,24 @@ Reference entries, and 24 Research notes** (4,009 total). 2,964 reference
 entries and short overviews remain. All 4,009 tree records and 95,410
 local references passed structural audit with zero errors. Prior article
 content, navigation, links and unrelated work were preserved.
+
+## Editorial batch 14 — Experimental design
+
+All 19 remaining incomplete entries in this branch (17 reference entries
+and two overviews) now contain original articles. Topics include planning
+experiments, DOE, randomization, randomized blocks, factorial effects,
+ANOVA, optimal design, response surfaces, Plackett–Burman screening,
+split plots, combinatorial block designs and sequential experiments.
+Added 84 MathML expressions, 19 original figures (including factorial
+interaction profiles), and a full eight-run illustrative screening
+matrix. Worked examples explicitly distinguish theoretical calculations
+from observed data. Independently checked orthogonality of the screening
+matrix, factorial coefficients, ANOVA statistic and p-value, information
+determinants and block incidence counts.
+
+Current inventory: **1,040 Article labels, 307 Topic overviews, 2,638
+Reference entries, and 24 Research notes** (4,009 total). 2,945 reference
+entries and overviews remain. The existing Latin square articles, research
+notes, prior content and sidebar navigation were preserved. All 4,009
+tree records and 95,410 local references passed structural audit with
+zero errors; new MathML and figures parsed successfully.
