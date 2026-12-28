@@ -3495,17 +3495,17 @@ n3493,Reliability engineering,reliability-engineering.html,Mathematics > Applied
 n3494,Weibull distribution,weibull-distribution.html,Mathematics > Applied Mathematics > Statistics > Survival and reliability analysis > Weibull distribution,Reference entry
 n3495,Fault tree analysis,fault-tree-analysis.html,Mathematics > Applied Mathematics > Statistics > Survival and reliability analysis > Fault tree analysis,Reference entry
 n3496,Competing risks,competing-risks.html,Mathematics > Applied Mathematics > Statistics > Survival and reliability analysis > Competing risks,Reference entry
-n3497,Spatial statistics,spatial-statistics.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics,Topic overview
-n3498,Spatial statistics,spatial-statistics--spatial-statistics.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Spatial statistics,Reference entry
-n3499,Geostatistics,geostatistics.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Geostatistics,Reference entry
-n3500,Kriging,kriging.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Kriging,Reference entry
-n3501,Gaussian random field,gaussian-random-field.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Gaussian random field,Reference entry
-n3502,Spatial autocorrelation,spatial-autocorrelation.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Spatial autocorrelation,Reference entry
-n3503,Moran's I,moran-s-i.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Moran's I,Reference entry
-n3504,Point process,point-process.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Point process,Reference entry
-n3505,Spatial regression,spatial-regression.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Spatial regression,Reference entry
-n3506,Variogram,variogram.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Variogram,Reference entry
-n3507,Conditional autoregressive model,conditional-autoregressive-model.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Conditional autoregressive model,Reference entry
+n3497,Spatial statistics,spatial-statistics.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics,Article
+n3498,Spatial statistics,spatial-statistics--spatial-statistics.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Spatial statistics,Article
+n3499,Geostatistics,geostatistics.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Geostatistics,Article
+n3500,Kriging,kriging.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Kriging,Article
+n3501,Gaussian random field,gaussian-random-field.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Gaussian random field,Article
+n3502,Spatial autocorrelation,spatial-autocorrelation.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Spatial autocorrelation,Article
+n3503,Moran's I,moran-s-i.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Moran's I,Article
+n3504,Point process,point-process.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Point process,Article
+n3505,Spatial regression,spatial-regression.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Spatial regression,Article
+n3506,Variogram,variogram.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Variogram,Article
+n3507,Conditional autoregressive model,conditional-autoregressive-model.html,Mathematics > Applied Mathematics > Statistics > Spatial statistics > Conditional autoregressive model,Article
 n3508,High-dimensional statistics,high-dimensional-statistics.html,Mathematics > Applied Mathematics > Statistics > High-dimensional statistics,Topic overview
 n3509,High-dimensional statistics,high-dimensional-statistics--high-dimensional-statistics.html,Mathematics > Applied Mathematics > Statistics > High-dimensional statistics > High-dimensional statistics,Reference entry
 n3510,Sparse regression,sparse-regression.html,Mathematics > Applied Mathematics > Statistics > High-dimensional statistics > Sparse regression,Reference entry
@@ -3553,17 +3553,17 @@ n3551,Approximate Bayesian computation,approximate-bayesian-computation.html,Mat
 n3552,Variational Bayesian methods,variational-bayesian-methods.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Variational Bayesian methods,Reference entry
 n3553,Sequential Monte Carlo,sequential-monte-carlo--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Sequential Monte Carlo,Reference entry
 n3554,Simulation,simulation.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Simulation,Reference entry
-n3555,Extreme value statistics,extreme-value-statistics.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics,Topic overview
-n3556,Extreme value theory,extreme-value-theory--extreme-value-statistics.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Extreme value theory,Reference entry
-n3557,Generalized extreme value distribution,generalized-extreme-value-distribution.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Generalized extreme value distribution,Reference entry
-n3558,Generalized Pareto distribution,generalized-pareto-distribution.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Generalized Pareto distribution,Reference entry
-n3559,Peaks over threshold,peaks-over-threshold.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Peaks over threshold,Reference entry
-n3560,Block maxima method,block-maxima-method.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Block maxima method,Reference entry
-n3561,Return period,return-period.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Return period,Reference entry
-n3562,Tail risk,tail-risk.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Tail risk,Reference entry
-n3563,Order statistic,order-statistic.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Order statistic,Reference entry
-n3564,Regular variation,regular-variation.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Regular variation,Reference entry
-n3565,Hill estimator,hill-estimator.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Hill estimator,Reference entry
+n3555,Extreme value statistics,extreme-value-statistics.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics,Article
+n3556,Extreme value theory,extreme-value-theory--extreme-value-statistics.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Extreme value theory,Article
+n3557,Generalized extreme value distribution,generalized-extreme-value-distribution.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Generalized extreme value distribution,Article
+n3558,Generalized Pareto distribution,generalized-pareto-distribution.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Generalized Pareto distribution,Article
+n3559,Peaks over threshold,peaks-over-threshold.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Peaks over threshold,Article
+n3560,Block maxima method,block-maxima-method.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Block maxima method,Article
+n3561,Return period,return-period.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Return period,Article
+n3562,Tail risk,tail-risk.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Tail risk,Article
+n3563,Order statistic,order-statistic.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Order statistic,Article
+n3564,Regular variation,regular-variation.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Regular variation,Article
+n3565,Hill estimator,hill-estimator.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Hill estimator,Article
 n3566,Econometrics,econometrics.html,Mathematics > Applied Mathematics > Statistics > Econometrics,Topic overview
 n3567,Econometrics,econometrics--econometrics.html,Mathematics > Applied Mathematics > Statistics > Econometrics > Econometrics,Reference entry
 n3568,Panel data,panel-data.html,Mathematics > Applied Mathematics > Statistics > Econometrics > Panel data,Reference entry

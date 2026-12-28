@@ -170,3 +170,35 @@ entries, and 24 Research notes** (4,009 total). 3,033 reference entries and
 overviews remain. Structural audit passed for 4,009 tree records and 87,392
 local references, with zero errors. MathML and SVG parsed and key numerical
 calculations were independently tested.
+
+## Editorial batch 11 — Spatial statistics and extreme value statistics
+
+All 22 incomplete entries in the two branches (20 reference entries and two
+short overviews) now have original topic-specific articles, including
+kriging, variograms, Gaussian fields, point processes, CAR models, spatial
+regression, Moran's I, extreme value theory, GEV, GPD, peaks over threshold,
+block maxima, return periods, order statistics, regular variation, tail risk
+and Hill's estimator. Added 162 MathML expressions and 22 accessible figures.
+All numerical illustrations use constructed examples or theoretical models.
+Verified ordinary kriging covariance and error variance, Moran's I on a
+four-site graph, empirical semivariances, GPD quantile, block-maximum
+probability and Hill log-spacing calculations independently.
+
+Current static inventory: **974 Article labels, 313 Topic overviews, 2,698
+Reference entries, and 24 Research notes** (4,009 total). 3,011 reference
+entries and overviews remain. The authoritative publishing branch incorporated
+a newer independent Knowledgebase update before this batch; it was preserved.
+All 4,009 tree records and 95,410 local references passed structural checks,
+with zero errors. New MathML and SVG parsed and existing links were preserved.
+
+### Separate editorial review candidates
+
+The structural audit and existing Article labels do not establish that every
+legacy article meets the desired editorial depth. For later substantive
+review, Time series analysis (time-series-analysis.html) is labeled Article
+but its illustrative example is prose-only. The three Hypothesis testing
+Research note locations (hypothesis-testing.html,
+hypothesis-testing--frequentist-inference.html and
+hypothesis-testing--statistical-inference.html) also remain separate
+review candidates. Existing content and classifications were preserved in
+this batch, not automatically rewritten or relabeled.
