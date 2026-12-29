@@ -61,3 +61,47 @@ and 0 structural errors; all new MathML and SVG fragments parsed, the numeric
 examples were checked against exact integer enumeration, and the JavaScript
 navigation passed syntax checking. This is structural verification rather
 than a claim that all inherited mathematical prose has been independently audited.
+
+## Static Mathematics Codex editorial batch 5
+
+Baseline: repository commit `6925069c687ecc0973674354df6c87f623f31365`.
+The authoritative static inventory was reconciled against all 4,009 manifest
+records, the navigation tree, and all 4,010 physical HTML filenames (including
+index.html). Only existing reference entries and short topic overviews were
+selected. The separate portal inventory and its completion count are unchanged.
+
+Nineteen distinct subjects were authored across 23 existing pages, including
+the contextual occurrences of Optimization methods, Infinite Ramsey theorem,
+Finite Ramsey theorem, and Spectral graph theory. The batch covers universal
+and conditional lottery coverage, worked designs and guarantees, equal-ticket
+comparisons, exact verification, optimization, entropy, graph coloring, minors,
+products, Ramsey theory, tree decomposition, and spectral graph theory.
+
+Each upgraded page contains a subject-specific definition, a formal result or
+lemma with an explanation or proof, a worked example, applications or
+limitations, and further reading; original publication links are retained.
+All mathematical displays retain the existing equation styling, native MathML,
+and matching LaTeX annotations, with displaystyle specified for block equations.
+The four original diagrams are accessible SVG illustrations; tables provide
+explicit counts and comparisons.
+
+Current static inventory: 859 articles, 320 topic overviews, 2,806 reference
+entries, and 24 research notes. A total of **3,126** reference entries and
+brief overviews remain to be authored. This count excludes the already authored
+articles and research notes; inherited prose has not been comprehensively
+reviewed. No unfinished entry is marked Article merely because its existing
+filename or navigation entry exists.
+
+### Batch verification
+
+The inventory, manifest, full tree-data node set, and physical HTML filenames
+matched exactly. The 23 original article shells (including body data-node,
+breadcrumb, sidebar, and all existing local and external link destinations)
+and related-topic/navigation tails were compared with their pinned source
+versions. The navigation, CSS, and tree data are unmodified. All 109 MathML
+occurrences have a matching LaTeX annotation, parsed nesting and balanced TeX
+grouping; all four SVG fragments passed nesting checks. Exact enumeration of
+the pick-three examples verified the two wheel distributions and the conditional
+draw counts. Full graphical browser testing, complete all-page link rechecking,
+and independent verification of all external reading destinations were not
+performed in this batch.

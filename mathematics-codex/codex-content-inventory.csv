@@ -27,7 +27,7 @@ n0025,Statistics and expected value,statistics-and-expected-value.html,Mathemati
 n0026,Monte Carlo verification,monte-carlo-verification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Statistics and computation > Monte Carlo verification,Article
 n0027,Binary sequence raster plots,binary-sequence-raster-plots.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Statistics and computation > Binary sequence raster plots,Article
 n0028,Computational complexity,computational-complexity.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Statistics and computation > Computational complexity,Research note
-n0029,Optimization methods,optimization-methods.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Statistics and computation > Optimization methods,Reference entry
+n0029,Optimization methods,optimization-methods.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Statistics and computation > Optimization methods,Article
 n0030,Exact certification,exact-certification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Statistics and computation > Exact certification,Article
 n0031,Worked examples and claims,worked-examples-and-claims.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Worked examples and claims,Article
 n0032,Seven number ticket anatomy,seven-number-ticket-anatomy.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > MERLIN Help and Documentation > Worked examples and claims > Seven number ticket anatomy,Article
@@ -198,24 +198,24 @@ n0196,Mathematical foundations,mathematical-foundations--the-lottery-coverage-pr
 n0197,Sample space,sample-space.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Sample space,Article
 n0198,Match geometry,match-geometry.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Match geometry,Article
 n0199,Universal coverage (ULCP),universal-coverage-ulcp.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP),Article
-n0200,Universal lottery coverage problem,universal-lottery-coverage-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Universal lottery coverage problem,Reference entry
+n0200,Universal lottery coverage problem,universal-lottery-coverage-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Universal lottery coverage problem,Article
 n0201,Counting bounds,counting-bounds.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Counting bounds,Article
-n0202,Worked universal design,worked-universal-design.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Worked universal design,Reference entry
+n0202,Worked universal design,worked-universal-design.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Worked universal design,Article
 n0203,Exact four match design,exact-four-match-design.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Exact four match design,Article
 n0204,Global guarantee,global-guarantee.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Global guarantee,Article
 n0205,Johnson graph domination,johnson-graph-domination.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Johnson graph domination,Article
 n0206,Minimum cardinality proof,minimum-cardinality-proof.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Universal coverage (ULCP) > Minimum cardinality proof,Article
 n0207,Conditional coverage (CLCP),conditional-coverage-clcp.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP),Article
-n0208,Conditional lottery coverage problem,conditional-lottery-coverage-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Conditional lottery coverage problem,Reference entry
+n0208,Conditional lottery coverage problem,conditional-lottery-coverage-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Conditional lottery coverage problem,Article
 n0209,Qualification probability,qualification-probability.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Qualification probability,Article
 n0210,Full and reduced wheels,full-and-reduced-wheels.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Full and reduced wheels,Article
-n0211,Worked conditional design,worked-conditional-design.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Worked conditional design,Reference entry
+n0211,Worked conditional design,worked-conditional-design.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Worked conditional design,Article
 n0212,Two stage selection,two-stage-selection.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Two stage selection,Article
 n0213,Conditional guarantees,conditional-guarantees.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Conditional guarantees,Article
 n0214,Qualifying draws,qualifying-draws.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Qualifying draws,Article
 n0215,Optimal pool size,optimal-pool-size.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Conditional coverage (CLCP) > Optimal pool size,Article
-n0216,Comparing guarantees,comparing-guarantees.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Comparing guarantees,Reference entry
-n0217,Wheels versus Quick Picks,wheels-versus-quick-picks.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Wheels versus Quick Picks,Reference entry
+n0216,Comparing guarantees,comparing-guarantees.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Comparing guarantees,Article
+n0217,Wheels versus Quick Picks,wheels-versus-quick-picks.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Wheels versus Quick Picks,Article
 n0218,Notation and further reading,notation-and-further-reading.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > The lottery coverage problems > Notation and further reading,Reference entry
 n0219,Wheel design and construction,wheel-design-and-construction.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction,Article
 n0220,Ticket and wheel anatomy,ticket-and-wheel-anatomy--wheel-design-and-construction.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Ticket and wheel anatomy,Article
@@ -234,8 +234,8 @@ n0232,Difference sets,difference-sets.html,Mathematics > Pure Mathematics > Comb
 n0233,Cyclic groups,cyclic-groups--combinatorial-design-theory.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Combinatorial design theory > Cyclic groups,Article
 n0234,Design isomorphism,design-isomorphism.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Combinatorial design theory > Design isomorphism,Article
 n0235,Search and optimization,search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization,Article
-n0236,Optimization methods,optimization-methods--search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Optimization methods,Reference entry
-n0237,Optimization and greedy search,optimization-and-greedy-search.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Optimization and greedy search,Reference entry
+n0236,Optimization methods,optimization-methods--search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Optimization methods,Article
+n0237,Optimization and greedy search,optimization-and-greedy-search.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Optimization and greedy search,Article
 n0238,Branch and bound,branch-and-bound--search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Branch and bound,Article
 n0239,Constraint programming,constraint-programming--search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Constraint programming,Article
 n0240,CP SAT,cp-sat--search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > CP SAT,Article
@@ -249,7 +249,7 @@ n0247,Particle swarm optimization,particle-swarm-optimization--search-and-optimi
 n0248,Monte Carlo tree search,monte-carlo-tree-search--search-and-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Search and optimization > Monte Carlo tree search,Article
 n0249,Verification and certification,verification-and-certification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification,Article
 n0250,Exact certification,exact-certification--verification-and-certification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification > Exact certification,Article
-n0251,Exact verification,exact-verification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification > Exact verification,Reference entry
+n0251,Exact verification,exact-verification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification > Exact verification,Article
 n0252,Bitset incidence matrices,bitset-incidence-matrices.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification > Bitset incidence matrices,Article
 n0253,Exhaustive enumeration,exhaustive-enumeration.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification > Exhaustive enumeration,Article
 n0254,Coverage density,coverage-density--verification-and-certification.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Wheel design and construction > Verification and certification > Coverage density,Article
@@ -291,7 +291,7 @@ n0289,Rolling frequencies,rolling-frequencies.html,"Mathematics > Pure Mathemati
 n0290,Chi squared goodness of fit,chi-squared-goodness-of-fit.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Chi squared goodness of fit",Article
 n0291,Monte Carlo null model,monte-carlo-null-model.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Monte Carlo null model",Article
 n0292,Runs and consecutive numbers,runs-and-consecutive-numbers.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Runs and consecutive numbers",Article
-n0293,Entropy,entropy.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Entropy",Reference entry
+n0293,Entropy,entropy.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Entropy",Article
 n0294,Hot and cold numbers,hot-and-cold-numbers.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Hot and cold numbers",Article
 n0295,Randomness versus prediction,randomness-versus-prediction.html,"Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Probability, statistics and evaluation > Historical draw analysis > Randomness versus prediction",Article
 n0296,Software and interactive laboratories,software-and-interactive-laboratories.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial Design > Lottery Mathematics > Software and interactive laboratories,Article
@@ -431,13 +431,13 @@ n0429,Bipartite graph,bipartite-graph.html,Mathematics > Pure Mathematics > Comb
 n0430,Complete graph,complete-graph.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph (discrete mathematics) > Complete graph,Article
 n0431,Directed graph,directed-graph--graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Directed graph,Article
 n0432,Graph isomorphism,graph-isomorphism.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph isomorphism,Article
-n0433,Graph coloring,graph-coloring.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph coloring,Reference entry
+n0433,Graph coloring,graph-coloring.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph coloring,Article
 n0434,Connected graph,connected-graph.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Connected graph,Article
 n0435,Planar graph,planar-graph.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Planar graph,Article
 n0436,Bipartite graph,bipartite-graph--graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Bipartite graph,Article
-n0437,Graph minor,graph-minor.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph minor,Reference entry
+n0437,Graph minor,graph-minor.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph minor,Article
 n0438,Graph homomorphism,graph-homomorphism.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph homomorphism,Article
-n0439,Graph product,graph-product.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph product,Reference entry
+n0439,Graph product,graph-product.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graph product,Article
 n0440,Graphs And Digraphs,graphs-and-digraphs.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Graphs And Digraphs,Article
 n0441,Trees And Forests,trees-and-forests.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Trees And Forests,Article
 n0442,Connectivity And Planarity,connectivity-and-planarity.html,Mathematics > Pure Mathematics > Combinatorics > Graph theory > Connectivity And Planarity,Article
@@ -455,8 +455,8 @@ n0453,Mantel's theorem,mantel-s-theorem.html,Mathematics > Pure Mathematics > Co
 n0454,Erdős–Stone theorem,erdosstone-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán's theorem > Erdős–Stone theorem,Reference entry
 n0455,Turán graph,turan-graph--extremal-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán graph,Article
 n0456,Ramsey's theorem,ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem,Article
-n0457,Infinite Ramsey theorem,infinite-ramsey-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Infinite Ramsey theorem,Reference entry
-n0458,Finite Ramsey theorem,finite-ramsey-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Finite Ramsey theorem,Reference entry
+n0457,Infinite Ramsey theorem,infinite-ramsey-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Infinite Ramsey theorem,Article
+n0458,Finite Ramsey theorem,finite-ramsey-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Finite Ramsey theorem,Article
 n0459,Ramsey number,ramsey-number.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Ramsey number,Article
 n0460,Ramsey theory,ramsey-theory--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Ramsey theory,Article
 n0461,Paris–Harrington theorem,parisharrington-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Paris–Harrington theorem,Reference entry
@@ -476,19 +476,19 @@ n0474,Minimum spanning tree,minimum-spanning-tree.html,Mathematics > Pure Mathem
 n0475,Maximum flow problem,maximum-flow-problem.html,Mathematics > Pure Mathematics > Combinatorics > Algorithmic graph theory > Maximum flow problem,Article
 n0476,Network flow,network-flow.html,Mathematics > Pure Mathematics > Combinatorics > Algorithmic graph theory > Network flow,Article
 n0477,Matching (graph theory),matching-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Algorithmic graph theory > Matching (graph theory),Article
-n0478,Tree decomposition,tree-decomposition.html,Mathematics > Pure Mathematics > Combinatorics > Algorithmic graph theory > Tree decomposition,Reference entry
+n0478,Tree decomposition,tree-decomposition.html,Mathematics > Pure Mathematics > Combinatorics > Algorithmic graph theory > Tree decomposition,Article
 n0479,Graph traversal,graph-traversal.html,Mathematics > Pure Mathematics > Combinatorics > Algorithmic graph theory > Graph traversal,Article
-n0480,Spectral graph theory,spectral-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory,Topic overview
-n0481,Spectral graph theory,spectral-graph-theory--spectral-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Spectral graph theory,Reference entry
+n0480,Spectral graph theory,spectral-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory,Article
+n0481,Spectral graph theory,spectral-graph-theory--spectral-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Spectral graph theory,Article
 n0482,Adjacency matrix,adjacency-matrix.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Adjacency matrix,Article
 n0483,Laplacian matrix,laplacian-matrix.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Laplacian matrix,Article
 n0484,Algebraic connectivity,algebraic-connectivity.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Algebraic connectivity,Article
 n0485,Expander graph,expander-graph.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Expander graph,Reference entry
 n0486,Cheeger constant,cheeger-constant.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Cheeger constant,Reference entry
-n0487,Eigenvalue interlacing,eigenvalue-interlacing.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Eigenvalue interlacing,Reference entry
+n0487,Eigenvalue interlacing,eigenvalue-interlacing.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Eigenvalue interlacing,Article
 n0488,Ramanujan graph,ramanujan-graph.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Ramanujan graph,Reference entry
 n0489,Random regular graph,random-regular-graph.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Random regular graph,Reference entry
-n0490,Graph spectrum,graph-spectrum.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Graph spectrum,Reference entry
+n0490,Graph spectrum,graph-spectrum.html,Mathematics > Pure Mathematics > Combinatorics > Spectral graph theory > Graph spectrum,Article
 n0491,Hypergraph theory,hypergraph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Hypergraph theory,Article
 n0492,Hypergraph,hypergraph.html,Mathematics > Pure Mathematics > Combinatorics > Hypergraph theory > Hypergraph,Article
 n0493,Uniform hypergraph,uniform-hypergraph.html,Mathematics > Pure Mathematics > Combinatorics > Hypergraph theory > Hypergraph > Uniform hypergraph,Article
@@ -626,8 +626,8 @@ n0624,Oriented Matroids,oriented-matroids.html,Mathematics > Pure Mathematics > 
 n0625,Ramsey theory,ramsey-theory--combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory,Article
 n0626,Ramsey theory,ramsey-theory--ramsey-theory.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey theory,Article
 n0627,Ramsey's theorem,ramsey-s-theorem--ramsey-theory.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem,Article
-n0628,Infinite Ramsey theorem,infinite-ramsey-theorem--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Infinite Ramsey theorem,Reference entry
-n0629,Finite Ramsey theorem,finite-ramsey-theorem--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Finite Ramsey theorem,Reference entry
+n0628,Infinite Ramsey theorem,infinite-ramsey-theorem--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Infinite Ramsey theorem,Article
+n0629,Finite Ramsey theorem,finite-ramsey-theorem--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Finite Ramsey theorem,Article
 n0630,Ramsey number,ramsey-number--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Ramsey number,Article
 n0631,Ramsey theory,ramsey-theory--ramsey-s-theorem-2.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Ramsey theory,Article
 n0632,Paris–Harrington theorem,parisharrington-theorem--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Ramsey theory > Ramsey's theorem > Paris–Harrington theorem,Reference entry
