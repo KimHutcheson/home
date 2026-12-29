@@ -325,3 +325,10 @@ Completed all 21 previously incomplete entries across these two branches, leavin
 
 Current inventory: **1,163 Article labels, 297 Topic overviews, 2,525 Reference entries, 24 Research notes** (4,009 total). 2,822 reference entries and short overviews remain.
 All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
+
+## Editorial batch 22 — Remaining Statistics gaps
+
+Completed all 16 previously incomplete Statistics entries, including research focus, binary raster and co-occurrence displays, simulation inference, estimation, likelihood, asymptotic statistics, functional data analysis, topological statistics, and survey designs. Reused the verified mathematical bodies of the existing survival and spatial articles at their duplicate taxonomy locations, preserving distinct navigation and linked publication callout. Added 177 MathML expressions and 16 figures. The examples use theoretical or artificial data and do not assert predictive advantage. Verified exact incidence counts, run enumeration, moment calculations, likelihood, functional eigenvalue and stratified estimate. All original links retained; no raw TeX fallback. Statistics has 322 Article labels and 5 preexisting Research notes, with no Reference entries or short overviews remaining; this does not constitute a full review of older articles.
+
+Current inventory: **1,179 Article labels, 295 Topic overviews, 2,511 Reference entries, 24 Research notes** (4,009 total). 2,806 reference entries and short overviews remain.
+All 4,009 tree records and 95,412 local references passed structural audit with zero errors.

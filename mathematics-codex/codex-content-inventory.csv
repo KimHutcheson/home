@@ -3278,15 +3278,15 @@ n3276,Description Logics,description-logics.html,Mathematics > Pure Mathematics 
 n3277,Mathematical Semantics,mathematical-semantics.html,Mathematics > Pure Mathematics > Mathematical Logic > Logical Systems > Mathematical Semantics,Reference entry
 n3278,Applied Mathematics,applied-mathematics.html,Mathematics > Applied Mathematics,Article
 n3279,Statistics,statistics.html,Mathematics > Applied Mathematics > Statistics,Article
-n3280,Research focus,research-focus--statistics.html,Mathematics > Applied Mathematics > Statistics > Research focus,Topic overview
-n3281,Lottery EDA,lottery-eda.html,Mathematics > Applied Mathematics > Statistics > Research focus > Lottery EDA,Reference entry
+n3280,Research focus,research-focus--statistics.html,Mathematics > Applied Mathematics > Statistics > Research focus,Article
+n3281,Lottery EDA,lottery-eda.html,Mathematics > Applied Mathematics > Statistics > Research focus > Lottery EDA,Article
 n3282,Hypothesis testing,hypothesis-testing.html,Mathematics > Applied Mathematics > Statistics > Research focus > Hypothesis testing,Research note
-n3283,Simulation based inference,simulation-based-inference.html,Mathematics > Applied Mathematics > Statistics > Research focus > Simulation based inference,Reference entry
-n3284,Expected value and variance,expected-value-and-variance.html,Mathematics > Applied Mathematics > Statistics > Research focus > Expected value and variance,Reference entry
-n3285,Binary raster plots,binary-raster-plots.html,Mathematics > Applied Mathematics > Statistics > Research focus > Binary raster plots,Reference entry
+n3283,Simulation based inference,simulation-based-inference.html,Mathematics > Applied Mathematics > Statistics > Research focus > Simulation based inference,Article
+n3284,Expected value and variance,expected-value-and-variance.html,Mathematics > Applied Mathematics > Statistics > Research focus > Expected value and variance,Article
+n3285,Binary raster plots,binary-raster-plots.html,Mathematics > Applied Mathematics > Statistics > Research focus > Binary raster plots,Article
 n3286,Autocorrelation,autocorrelation--research-focus.html,Mathematics > Applied Mathematics > Statistics > Research focus > Autocorrelation,Article
-n3287,Incidence heatmaps,incidence-heatmaps.html,Mathematics > Applied Mathematics > Statistics > Research focus > Incidence heatmaps,Reference entry
-n3288,Streaks and randomness,streaks-and-randomness.html,Mathematics > Applied Mathematics > Statistics > Research focus > Streaks and randomness,Reference entry
+n3287,Incidence heatmaps,incidence-heatmaps.html,Mathematics > Applied Mathematics > Statistics > Research focus > Incidence heatmaps,Article
+n3288,Streaks and randomness,streaks-and-randomness.html,Mathematics > Applied Mathematics > Statistics > Research focus > Streaks and randomness,Article
 n3289,Statistical foundations,statistical-foundations.html,Mathematics > Applied Mathematics > Statistics > Statistical foundations,Article
 n3290,Mathematical statistics,mathematical-statistics.html,Mathematics > Applied Mathematics > Statistics > Statistical foundations > Mathematical statistics,Research note
 n3291,Statistical model,statistical-model.html,Mathematics > Applied Mathematics > Statistics > Statistical foundations > Statistical model,Article
@@ -3587,23 +3587,23 @@ n3585,Model selection,model-selection.html,Mathematics > Applied Mathematics > S
 n3586,Cross-validation (statistics),cross-validation-statistics--information-and-decision-statistics.html,Mathematics > Applied Mathematics > Statistics > Information and decision statistics > Cross-validation (statistics),Article
 n3587,Information geometry,information-geometry--information-and-decision-statistics.html,Mathematics > Applied Mathematics > Statistics > Information and decision statistics > Information geometry,Article
 n3588,Statistical Inference,statistical-inference--statistics.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference,Article
-n3589,Estimation,estimation.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Estimation,Reference entry
+n3589,Estimation,estimation.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Estimation,Article
 n3590,Hypothesis Testing,hypothesis-testing--statistical-inference.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Hypothesis Testing,Research note
 n3591,Confidence Intervals,confidence-intervals--statistical-inference.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Confidence Intervals,Article
-n3592,Likelihood Methods,likelihood-methods.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Likelihood Methods,Reference entry
-n3593,Asymptotic Statistics,asymptotic-statistics.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Asymptotic Statistics,Reference entry
+n3592,Likelihood Methods,likelihood-methods.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Likelihood Methods,Article
+n3593,Asymptotic Statistics,asymptotic-statistics.html,Mathematics > Applied Mathematics > Statistics > Statistical Inference > Asymptotic Statistics,Article
 n3594,Regression And Modeling,regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling,Article
 n3595,Linear Regression,linear-regression--regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Linear Regression,Article
 n3596,Generalized Linear Models,generalized-linear-models.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Generalized Linear Models,Article
 n3597,Nonlinear Regression,nonlinear-regression--regression-and-modeling.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Nonlinear Regression,Article
 n3598,Mixed Effects Models,mixed-effects-models.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Mixed Effects Models,Article
 n3599,Regularization,regularization.html,Mathematics > Applied Mathematics > Statistics > Regression And Modeling > Regularization,Article
-n3600,Additional Statistical Fields,additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields,Topic overview
-n3601,Survival Analysis,survival-analysis--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Survival Analysis,Reference entry
-n3602,Spatial Statistics,spatial-statistics--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Spatial Statistics,Reference entry
-n3603,Functional Data Analysis,functional-data-analysis.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Functional Data Analysis,Reference entry
-n3604,Topological Data Analysis,topological-data-analysis--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Topological Data Analysis,Reference entry
-n3605,Survey Sampling And Biostatistics,survey-sampling-and-biostatistics.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Survey Sampling And Biostatistics,Reference entry
+n3600,Additional Statistical Fields,additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields,Article
+n3601,Survival Analysis,survival-analysis--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Survival Analysis,Article
+n3602,Spatial Statistics,spatial-statistics--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Spatial Statistics,Article
+n3603,Functional Data Analysis,functional-data-analysis.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Functional Data Analysis,Article
+n3604,Topological Data Analysis,topological-data-analysis--additional-statistical-fields.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Topological Data Analysis,Article
+n3605,Survey Sampling And Biostatistics,survey-sampling-and-biostatistics.html,Mathematics > Applied Mathematics > Statistics > Additional Statistical Fields > Survey Sampling And Biostatistics,Article
 n3606,Numerical analysis,numerical-analysis.html,Mathematics > Applied Mathematics > Numerical analysis,Topic overview
 n3607,Numerical analysis,numerical-analysis--numerical-analysis.html,Mathematics > Applied Mathematics > Numerical analysis > Numerical analysis,Reference entry
 n3608,Numerical stability,numerical-stability.html,Mathematics > Applied Mathematics > Numerical analysis > Numerical stability,Reference entry
