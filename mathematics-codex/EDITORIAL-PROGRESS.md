@@ -318,3 +318,10 @@ Completed all 22 previously incomplete entries in both branches, retaining the s
 
 Current inventory: **1,142 Article labels, 299 Topic overviews, 2,544 Reference entries, 24 Research notes** (4,009 total). 2,843 reference entries and short overviews remain.
 All 4,009 tree records and 95,410 local references passed structural audit with zero errors; checked no raw TeX fallback remained in the new articles.
+
+## Editorial batch 21 — Econometrics and information/decision statistics
+
+Completed all 21 previously incomplete entries across these two branches, leaving the existing autocorrelation article intact. Added 220 MathML expressions and 22 original figures, including a local discontinuity diagram. Coverage includes IV and two-stage least squares, panel models, heteroskedasticity, cointegration, VAR, GMM, RD, AIC/BIC, decision risk, minimax, proper scores, model selection, cross-validation and information geometry. All data examples are constructed. Independently checked IV coefficients, variance calculations, VAR powers, weighted moments, information-criterion scores and Fisher distance. Preserved existing links/navigation; parsed MathML and SVG and checked no raw TeX fallback.
+
+Current inventory: **1,163 Article labels, 297 Topic overviews, 2,525 Reference entries, 24 Research notes** (4,009 total). 2,822 reference entries and short overviews remain.
+All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
