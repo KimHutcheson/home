@@ -290,3 +290,10 @@ Completed all 15 previously incomplete entries in the branch, including two loca
 
 Current inventory: **1,067 Article labels, 305 Topic overviews, 2,613 Reference entries, 24 Research notes** (4,009 total). 2,918 reference entries and short overviews remain. Navigation and existing links preserved; MathML and SVG parsed.
 All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
+
+## Editorial batch 17 — Statistical learning
+
+Completed all 15 previously incomplete entries in this branch, including statistical learning theory, supervised and unsupervised learning, classification, trees, SVMs, random forests, boosting, cross-validation, bias–variance, ERM, probabilistic learning, validation and generalization. Added 150 MathML expressions and 15 original quantitative figures. Examples are constructed or theoretical; independently checked prediction losses, Gini impurity, boosting residual sums, ERM and centroid updates, beta posterior variance. Existing navigation and links are unchanged.
+
+Current inventory: **1,082 Article labels, 304 Topic overviews, 2,599 Reference entries, 24 Research notes** (4,009 total). 2,903 reference entries and short overviews remain. All new MathML and SVG parsed.
+All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
