@@ -297,3 +297,10 @@ Completed all 15 previously incomplete entries in this branch, including statist
 
 Current inventory: **1,082 Article labels, 304 Topic overviews, 2,599 Reference entries, 24 Research notes** (4,009 total). 2,903 reference entries and short overviews remain. All new MathML and SVG parsed.
 All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
+
+## Editorial batch 18 — Reconcile newer main-branch editorial work
+
+Reviewed and imported 23 genuinely incomplete matching topic articles from main commit e6cd4c318625c63a5f65553a6fea1529420b87b6, retaining the publishing branch page shell, original reference links, topic tree and unrelated project work. Topics include set cover and exact coverage, entropy, graph coloring, minors, products, Ramsey theory, treewidth and graph spectra. Verified worked examples independently by exhaustive small-domain enumeration (including every two-coloring of K6), entropy arithmetic and matrix eigenspectra. Added 19 original figures where none existed; all 23 pages now include a relevant visual. Parsed 109 MathML expressions and 23 SVG figures. Main content is preserved rather than claimed as newly authored by this run.
+
+Current inventory: **1,105 Article labels, 303 Topic overviews, 2,577 Reference entries, 24 Research notes** (4,009 total). 2,880 reference entries and short overviews remain.
+All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
