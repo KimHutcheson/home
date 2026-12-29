@@ -311,3 +311,10 @@ Completed all 15 incomplete entries in the computational statistics branch; the 
 
 Current inventory: **1,120 Article labels, 301 Topic overviews, 2,564 Reference entries, 24 Research notes** (4,009 total). 2,865 reference entries and short overviews remain.
 All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
+
+## Editorial batch 20 — Biostatistics, epidemiology, survival and reliability
+
+Completed all 22 previously incomplete entries in both branches, retaining the separate taxonomic locations of survival analysis and Cox regression. Added 213 MathML expressions and 23 original figures, including product-limit step curves and a forest plot. Topics include cohort and case–control designs, risk and rate measures, trial estimands, meta-analysis, hazards, censoring, AFT, Weibull, series/parallel reliability, Boolean fault trees and competing risks. All examples are artificial or theoretical, not clinical or engineering performance claims. Independently verified risk-set products, hazard/risk ratios, binomial standard errors, odds-ratio interval, inverse-variance synthesis, system probabilities and competing-risk decomposition. Preserved existing links and navigation; MathML and SVG parsed.
+
+Current inventory: **1,142 Article labels, 299 Topic overviews, 2,544 Reference entries, 24 Research notes** (4,009 total). 2,843 reference entries and short overviews remain.
+All 4,009 tree records and 95,410 local references passed structural audit with zero errors; checked no raw TeX fallback remained in the new articles.
