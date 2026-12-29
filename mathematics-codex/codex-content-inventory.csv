@@ -3536,23 +3536,23 @@ n3534,Unsupervised Learning,unsupervised-learning.html,Mathematics > Applied Mat
 n3535,Probabilistic Machine Learning,probabilistic-machine-learning.html,Mathematics > Applied Mathematics > Statistics > Statistical learning > Probabilistic Machine Learning,Article
 n3536,Model Validation,model-validation.html,Mathematics > Applied Mathematics > Statistics > Statistical learning > Model Validation,Article
 n3537,Generalization And Risk,generalization-and-risk.html,Mathematics > Applied Mathematics > Statistics > Statistical learning > Generalization And Risk,Article
-n3538,Computational statistics,computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics,Topic overview
-n3539,Computational statistics,computational-statistics--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Computational statistics,Reference entry
-n3540,Bootstrap (statistics),bootstrap-statistics--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Bootstrap (statistics),Reference entry
-n3541,Jackknife resampling,jackknife-resampling.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Jackknife resampling,Reference entry
-n3542,Monte Carlo method,monte-carlo-method--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method,Topic overview
-n3543,Importance sampling,importance-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Importance sampling,Reference entry
-n3544,Rejection sampling,rejection-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Rejection sampling,Reference entry
-n3545,Variance reduction,variance-reduction--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Variance reduction,Reference entry
+n3538,Computational statistics,computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics,Article
+n3539,Computational statistics,computational-statistics--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Computational statistics,Article
+n3540,Bootstrap (statistics),bootstrap-statistics--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Bootstrap (statistics),Article
+n3541,Jackknife resampling,jackknife-resampling.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Jackknife resampling,Article
+n3542,Monte Carlo method,monte-carlo-method--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method,Article
+n3543,Importance sampling,importance-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Importance sampling,Article
+n3544,Rejection sampling,rejection-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Rejection sampling,Article
+n3545,Variance reduction,variance-reduction--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Variance reduction,Article
 n3546,Markov chain Monte Carlo,markov-chain-monte-carlo--monte-carlo-method-2.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Markov chain Monte Carlo,Article
-n3547,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Quasi-Monte Carlo method,Reference entry
-n3548,Control variate,control-variate--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Control variate,Reference entry
+n3547,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Quasi-Monte Carlo method,Article
+n3548,Control variate,control-variate--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Control variate,Article
 n3549,Markov chain Monte Carlo,markov-chain-monte-carlo--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Markov chain Monte Carlo,Article
-n3550,Expectation–maximization algorithm,expectationmaximization-algorithm.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Expectation–maximization algorithm,Reference entry
-n3551,Approximate Bayesian computation,approximate-bayesian-computation.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Approximate Bayesian computation,Reference entry
-n3552,Variational Bayesian methods,variational-bayesian-methods.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Variational Bayesian methods,Reference entry
-n3553,Sequential Monte Carlo,sequential-monte-carlo--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Sequential Monte Carlo,Reference entry
-n3554,Simulation,simulation.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Simulation,Reference entry
+n3550,Expectation–maximization algorithm,expectationmaximization-algorithm.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Expectation–maximization algorithm,Article
+n3551,Approximate Bayesian computation,approximate-bayesian-computation.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Approximate Bayesian computation,Article
+n3552,Variational Bayesian methods,variational-bayesian-methods.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Variational Bayesian methods,Article
+n3553,Sequential Monte Carlo,sequential-monte-carlo--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Sequential Monte Carlo,Article
+n3554,Simulation,simulation.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Simulation,Article
 n3555,Extreme value statistics,extreme-value-statistics.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics,Article
 n3556,Extreme value theory,extreme-value-theory--extreme-value-statistics.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Extreme value theory,Article
 n3557,Generalized extreme value distribution,generalized-extreme-value-distribution.html,Mathematics > Applied Mathematics > Statistics > Extreme value statistics > Generalized extreme value distribution,Article

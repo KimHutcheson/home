@@ -304,3 +304,10 @@ Reviewed and imported 23 genuinely incomplete matching topic articles from main 
 
 Current inventory: **1,105 Article labels, 303 Topic overviews, 2,577 Reference entries, 24 Research notes** (4,009 total). 2,880 reference entries and short overviews remain.
 All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
+
+## Editorial batch 19 — Computational statistics
+
+Completed all 15 incomplete entries in the computational statistics branch; the two existing MCMC articles were preserved. Covered bootstrap and jackknife, Monte Carlo and its variance-reduction methods, QMC, EM, ABC, variational inference, sequential Monte Carlo and simulation. Added 198 MathML expressions and 15 original quantitative figures. All examples are constructed or theoretical; independently checked resampling variance, integrals, midpoint quadrature, posterior probabilities, particle weights and exact transition enumeration. Existing links and navigation preserved; new MathML and SVG parsed.
+
+Current inventory: **1,120 Article labels, 301 Topic overviews, 2,564 Reference entries, 24 Research notes** (4,009 total). 2,865 reference entries and short overviews remain.
+All 4,009 tree records and 95,410 local references passed structural audit with zero errors.
