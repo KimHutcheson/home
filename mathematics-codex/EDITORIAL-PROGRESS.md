@@ -360,3 +360,10 @@ Completed all 25 previously incomplete entries across both branches, preserving 
 
 Current inventory: **1,265 Article labels, 287 Topic overviews, 2,433 Reference entries, 24 Research notes** (4,009 total). 2,720 reference entries and short overviews remain.
 All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
+
+## Editorial batch 27 — Martingale theory
+
+Completed all 22 incomplete entries, including six parallel taxonomy entries sharing the appropriate mathematical expositions. Definitions, theorem statements and proofs cover filtrations, stopping times, bounded and unbounded optional sampling, quadratic variation, Doob inequalities, localization and strict local martingales, convergence and uniform integrability, sub/supermartingales, predictable transforms and Doob decomposition. Added 341 MathML expressions and 22 figures, including a three-series decomposition of a constructed squared walk. Independently checked exact stopping and excursion probabilities, conditional means, finite-information risks, quadratic-variation variances and drift. Original links and navigation retained; MathML/SVG parsed; no raw TeX fallback.
+
+Current inventory: **1,287 Article labels, 285 Topic overviews, 2,413 Reference entries, 24 Research notes** (4,009 total). 2,698 reference entries and short overviews remain.
+All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
