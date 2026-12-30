@@ -105,3 +105,29 @@ the pick-three examples verified the two wheel distributions and the conditional
 draw counts. Full graphical browser testing, complete all-page link rechecking,
 and independent verification of all external reading destinations were not
 performed in this batch.
+
+## Vertical navigation revision
+
+The original navigation tree, manifest, page identifiers, filenames, parent
+relationships, article bodies and breadcrumb links remain unchanged. The
+shared navigation renderer now builds the tree using an iterative traversal,
+with no imposed maximum nesting depth. Descendants appear vertically beneath
+their parent; labels wrap and row indentation is visually bounded to avoid
+horizontal scrolling on narrow panels.
+
+Single term searches match topic names; multiple terms can combine a topic
+name with its taxonomy path. Matching ancestors open automatically, and
+clearing a search restores the original expansion state. Keyboard navigation,
+active page highlighting, locate, expand/collapse all, and adjustable sidebar
+width are retained. Session/local storage preserve expansion, width, query
+and separate normal/search scroll positions.
+
+Verification: the source inventory contains 3,126 outstanding topics. A
+simulated DOM executed the revised navigation with all 4,009 source nodes
+and 473 branches, and confirmed expand/collapse, current page, ancestor
+reveal, title/path search, no result and clear behavior, keyboard resize and
+storage restoration. An additional synthetic 300-level taxonomy confirmed
+the iterative construction. The JavaScript passed syntax checks. This does
+not constitute live graphical browser verification; the local browser and
+process launcher were unavailable. Editorial counts are unchanged by this
+navigation-only revision.
