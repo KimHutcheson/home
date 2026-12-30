@@ -367,3 +367,10 @@ Completed all 22 incomplete entries, including six parallel taxonomy entries sha
 
 Current inventory: **1,287 Article labels, 285 Topic overviews, 2,413 Reference entries, 24 Research notes** (4,009 total). 2,698 reference entries and short overviews remain.
 All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
+
+## Editorial batch 28 — General topology, separation, compactness and dimension
+
+Reconciled 47 topic articles authored on the main branch (00480a9b91d26478fb5c5c933011deb96490f5dd) into matching incomplete entries on the actual Pages publishing branch. No previously substantive publishing-branch article was replaced. The reconciled content covers spaces, open and closed sets, bases, products and quotients, continuity, separation, compactness, compactifications, connectedness, dimension theory, the closed topologist's sine curve and smooth-manifold constructions. Retained navigation, existing links and entry-specific taxonomy context; supplemented 31 pages with original comparison infographics, giving 47 figures total. Parsed 84 MathML expressions and all SVGs. Checked finite topology axioms exhaustively on the stated three-point examples, logit values, continuity bound, local interval cover and Cantor dimension; reviewed examples and theorem hypotheses against the mathematical references. The illustrative values are mathematical examples, not empirical measurements.
+
+Current inventory: **1,334 Article labels, 281 Topic overviews, 2,370 Reference entries, 24 Research notes** (4,009 total). 2,651 reference entries and short overviews remain. 69 additional matching articles on main await selective review and reconciliation.
+All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
