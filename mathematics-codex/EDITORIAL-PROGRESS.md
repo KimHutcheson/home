@@ -131,3 +131,47 @@ the iterative construction. The JavaScript passed syntax checks. This does
 not constitute live graphical browser verification; the local browser and
 process launcher were unavailable. Editorial counts are unchanged by this
 navigation-only revision.
+
+## Static Mathematics Codex editorial batch 6: general topology
+
+Baseline: `dc32c4d15d5f6a95f65808a3d353f77ead054ed7`. Forty existing topic pages in the
+Topology branch have been expanded into substantive mathematical articles.
+The three duplicate or synonymous subject pairs (Topological space/Topological
+Spaces, Continuous function/Continuity, Connectedness/Connected space) share
+their corresponding topic-specific exposition; their independent contextual
+navigation remains intact.
+
+The batch includes general topology, open and closed sets, neighborhoods,
+bases, homeomorphisms, continuity, subspace/product/quotient topology,
+compactness, Heine–Borel, compactifications, separation axioms, Hausdorff,
+regular, normal, locally compact, Lindelöf and paracompact spaces,
+Tychonoff and Stone–Čech, connectedness, path/local/total connectedness,
+topological dimensions, continua and the topologist's sine curve.
+The articles contain approximately 11,020 words of topic-specific
+text (excluding formulas and diagram markup), formal definitions,
+theorems or lemmas, proofs or clearly identified proof sketches, examples,
+applications and caveats, with relevant reading resources. Nine original
+accessible mathematical diagrams illustrate selected concepts. All
+75 MathML expressions, including 68 displayed formulas, retain
+corresponding LaTeX annotations.
+
+Current static inventory: 899 articles, 316 short topic overviews,
+2,770 reference entries and 24 research notes. **3,086** short reference
+entries and overviews remain. The separate portal inventory is unchanged.
+No existing completed article or research note was replaced.
+
+### Batch verification
+
+The 4,009 manifest, navigation and inventory records and all 4,010 physical
+HTML filenames were reconciled. All forty original page shells, body IDs,
+breadcrumbs, link destinations and related-topic navigation tails were
+retained. The inserted MathML and SVG fragments passed structural nesting
+and mathematical element-arity checks; all LaTeX annotations have balanced
+grouping and block expressions specify displaystyle. Every local link in the
+forty changed pages resolved to an existing repository file. The mathematical
+statements and examples were checked against the indicated topology
+references and internal consistency; advanced results identified as theorem
+statements or proof sketches are not represented as full formal proofs.
+Full graphical rendering and an exhaustive all-page link audit were not
+performed due to the unavailable local process/browser environment.
+Inherited articles have not received a comprehensive mathematical audit.
