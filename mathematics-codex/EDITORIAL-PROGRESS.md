@@ -226,3 +226,56 @@ peer review or exhaustive textbook-level proof audit is implied. The local
 process and graphical browser launch were unavailable, so live visual
 equation rendering, device-specific navigation and GitHub Pages publication
 remain unverified.
+
+## Static Mathematics Codex editorial batch 8: mathematical structures and applications
+
+Baseline: `00480a9b91d26478fb5c5c933011deb96490f5dd`. **153** existing unfinished pages (136 reference
+entries and 17 short topic overviews) have been expanded in place,
+covering 50 recurring mathematical subjects. The original page shells,
+topic identifiers, article titles, filenames, breadcrumb hierarchy,
+subfield lists, related entries, references and footer navigation
+are retained. Existing completed articles and research notes were untouched.
+
+The subjects include finite geometry and Ramsey theory; elliptic curves,
+arithmetic geometry and modular forms; Fourier, Radon and semigroup
+theory; dynamical systems and reaction diffusion; persistent homology
+and topological data analysis; formal verification and proof assistants;
+least squares, lasso, optimal control and global optimization; probability
+foundations and Markov chains. Mathematical expositions include specific
+definitions, theorem statements and proofs or explicitly identified
+proof outlines, worked examples, applications, caveats and academic
+references. Related taxonomy paths share core topic exposition, with
+discipline-specific contextual treatment where relevant.
+
+Across these 153 pages, the inserted text totals approximately
+48,738 words, excluding MathML and SVG markup and
+including repeated core exposition. Each article has a topic-specific
+accessible mathematical diagram and one displayed native MathML expression
+with an equivalent LaTeX annotation, retaining the existing typography.
+This is substantive introductory-to-intermediate encyclopedia content;
+the advanced theorem proof outlines do not represent full research-level
+proofs or an independent peer review.
+
+Current static inventory: 1,134 articles, 299 short topic
+overviews, 2,552 reference entries and 24 research
+notes. **2,851** short entries and overviews
+remain. Of the requested 918-page continuation, 153 are complete and
+765 remain. The earlier 82-page batch brings the original 1,000-page
+increment to 235 completed pages. The separate portal inventory is unchanged.
+
+### Batch verification
+
+The 4,009 navigation, inventory and manifest records were reconciled
+with the original 4,010 physical HTML filenames. Each output retained
+its original title, shell, all original links and navigation tail.
+All 3,374 local link occurrences on the changed pages resolve
+to physical repository paths. All 153 MathML expressions passed
+structural, arity, annotation and LaTeX grouping checks. All 153
+accessible SVG fragments passed markup checks. Numerical examples for
+point counting, elliptic curve doubling, reaction diffusion, rational
+approximation, Bayes' theorem, transition probabilities, detailed
+balance and absorption were cross-checked arithmetically. Existing CSS
+and JavaScript navigation were not changed. Full graphical rendering,
+external reference availability, and live GitHub Pages deployment
+have not been independently confirmed. Top-level illustrations are
+deferred until the requested editorial increment is completed.
