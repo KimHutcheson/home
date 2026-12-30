@@ -5,10 +5,10 @@
   "max_depth": 9,
   "distinct_normalized_labels": 3071,
   "page_types": {
-    "Article": 1240,
-    "Topic overview": 289,
+    "Article": 1265,
+    "Topic overview": 287,
     "Research note": 24,
-    "Reference entry": 2456
+    "Reference entry": 2433
   },
   "nodes": [
     {

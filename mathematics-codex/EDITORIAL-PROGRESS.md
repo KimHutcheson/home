@@ -353,3 +353,10 @@ Completed all 24 previously incomplete entries in the two branches, preserving t
 
 Current inventory: **1,240 Article labels, 289 Topic overviews, 2,456 Reference entries, 24 Research notes** (4,009 total). 2,745 reference entries and short overviews remain.
 All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
+
+## Editorial batch 26 — Conditional expectation and stochastic processes
+
+Completed all 25 previously incomplete entries across both branches, preserving two existing articles and the parallel taxonomy locations of conditional expectation, stationary processes and Gaussian processes. Defined conditional integrals and kernels, tower property, Jensen, Doob–Dynkin, conditional independence, martingales, Markov and Gaussian processes, Lévy processes, point processes, renewals, birth–death and branching processes. Added 348 MathML expressions and 25 figures, including a counting staircase and comparative variance curves. Independently checked conditional moments, mixture probabilities, transition powers, Gaussian covariance, compound Poisson masses, renewal counts, stationary queue probabilities and extinction roots. Existing links and navigation preserved; MathML/SVG parsed, no raw TeX fallback.
+
+Current inventory: **1,265 Article labels, 287 Topic overviews, 2,433 Reference entries, 24 Research notes** (4,009 total). 2,720 reference entries and short overviews remain.
+All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
