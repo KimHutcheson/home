@@ -819,13 +819,13 @@ n0817,Probability foundations,probability-foundations.html,Mathematics > Pure Ma
 n0818,Probability space,probability-space.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space,Topic overview
 n0819,Sample space,sample-space--probability-space.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Sample space,Article
 n0820,Event (probability theory),event-probability-theory.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Event (probability theory),Reference entry
-n0821,Probability measure,probability-measure.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Probability measure,Reference entry
+n0821,Probability measure,probability-measure.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Probability measure,Article
 n0822,Kolmogorov axioms,kolmogorov-axioms.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Kolmogorov axioms,Reference entry
 n0823,Conditional probability,conditional-probability--probability-space.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Conditional probability,Article
 n0824,Product measure,product-measure.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Product measure,Reference entry
 n0825,Sample space,sample-space--probability-foundations.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Sample space,Article
 n0826,Event (probability theory),event-probability-theory--probability-foundations.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Event (probability theory),Reference entry
-n0827,Probability measure,probability-measure--probability-foundations.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability measure,Reference entry
+n0827,Probability measure,probability-measure--probability-foundations.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability measure,Article
 n0828,Conditional probability,conditional-probability--probability-foundations.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Conditional probability,Article
 n0829,Independence (probability theory),independence-probability-theory.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Independence (probability theory),Reference entry
 n0830,Law of total probability,law-of-total-probability.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Law of total probability,Reference entry
@@ -969,7 +969,7 @@ n0967,Geometric Brownian motion,geometric-brownian-motion.html,Mathematics > Pur
 n0968,Euler–Maruyama method,eulermaruyama-method.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Euler–Maruyama method,Reference entry
 n0969,Milstein method,milstein-method.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Milstein method,Reference entry
 n0970,Strong solution,strong-solution.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Strong solution,Reference entry
-n0971,Weak solution,weak-solution.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Weak solution,Reference entry
+n0971,Weak solution,weak-solution.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Weak solution,Article
 n0972,Backward stochastic differential equation,backward-stochastic-differential-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Backward stochastic differential equation,Reference entry
 n0973,Stochastic partial differential equation,stochastic-partial-differential-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Stochastic partial differential equation,Topic overview
 n0974,Stochastic heat equation,stochastic-heat-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Stochastic partial differential equation > Stochastic heat equation,Article
@@ -1085,21 +1085,21 @@ n1083,Rate–distortion theory,ratedistortion-theory.html,Mathematics > Pure Mat
 n1084,Conditional entropy,conditional-entropy.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Conditional entropy,Reference entry
 n1085,Monte Carlo and simulation,monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation,Article
 n1086,Monte Carlo method,monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method,Topic overview
-n1087,Importance sampling,importance-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Importance sampling,Reference entry
-n1088,Rejection sampling,rejection-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Rejection sampling,Reference entry
-n1089,Variance reduction,variance-reduction.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Variance reduction,Reference entry
+n1087,Importance sampling,importance-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Importance sampling,Article
+n1088,Rejection sampling,rejection-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Rejection sampling,Article
+n1089,Variance reduction,variance-reduction.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Variance reduction,Article
 n1090,Markov chain Monte Carlo,markov-chain-monte-carlo--monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Markov chain Monte Carlo,Article
-n1091,Quasi-Monte Carlo method,quasi-monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Quasi-Monte Carlo method,Reference entry
+n1091,Quasi-Monte Carlo method,quasi-monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Quasi-Monte Carlo method,Article
 n1092,Control variate,control-variate.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Control variate,Reference entry
 n1093,Markov chain Monte Carlo,markov-chain-monte-carlo--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Markov chain Monte Carlo,Article
-n1094,Importance sampling,importance-sampling--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Importance sampling,Reference entry
-n1095,Rejection sampling,rejection-sampling--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Rejection sampling,Reference entry
-n1096,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Quasi-Monte Carlo method,Reference entry
+n1094,Importance sampling,importance-sampling--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Importance sampling,Article
+n1095,Rejection sampling,rejection-sampling--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Rejection sampling,Article
+n1096,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Quasi-Monte Carlo method,Article
 n1097,Sequential Monte Carlo,sequential-monte-carlo.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Sequential Monte Carlo,Reference entry
 n1098,Bootstrap particle filter,bootstrap-particle-filter.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Bootstrap particle filter,Reference entry
 n1099,Metropolis–Hastings algorithm,metropolishastings-algorithm.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Metropolis–Hastings algorithm,Reference entry
 n1100,Gibbs sampling,gibbs-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Gibbs sampling,Reference entry
-n1101,Variance reduction,variance-reduction--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Variance reduction,Reference entry
+n1101,Variance reduction,variance-reduction--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Variance reduction,Article
 n1102,Random Variables,random-variables.html,Mathematics > Pure Mathematics > Probability > Random Variables,Topic overview
 n1103,Discrete Distributions,discrete-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Discrete Distributions,Reference entry
 n1104,Continuous Distributions,continuous-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Continuous Distributions,Reference entry
@@ -1217,7 +1217,7 @@ n1215,Measure theory,measure-theory.html,Mathematics > Pure Mathematics > Analys
 n1216,Sigma-algebra,sigma-algebra--measure-theory.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Sigma-algebra,Reference entry
 n1217,Measure (mathematics),measure-mathematics.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics),Topic overview
 n1218,Outer measure,outer-measure.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics) > Outer measure,Reference entry
-n1219,Probability measure,probability-measure--measure-mathematics.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics) > Probability measure,Reference entry
+n1219,Probability measure,probability-measure--measure-mathematics.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics) > Probability measure,Article
 n1220,Signed measure,signed-measure.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics) > Signed measure,Reference entry
 n1221,Complex measure,complex-measure.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics) > Complex measure,Reference entry
 n1222,Radon measure,radon-measure.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measure (mathematics) > Radon measure,Reference entry
@@ -1226,17 +1226,17 @@ n1224,Lebesgue measure,lebesgue-measure.html,Mathematics > Pure Mathematics > An
 n1225,Lebesgue integration,lebesgue-integration.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration,Topic overview
 n1226,Lebesgue integral,lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral,Topic overview
 n1227,Lebesgue measure,lebesgue-measure--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Lebesgue measure,Article
-n1228,Measurable function,measurable-function.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Measurable function,Reference entry
-n1229,Simple function,simple-function.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Simple function,Reference entry
+n1228,Measurable function,measurable-function.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Measurable function,Article
+n1229,Simple function,simple-function.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Simple function,Article
 n1230,Fatou's lemma,fatou-s-lemma.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Fatou's lemma,Reference entry
 n1231,Monotone convergence theorem,monotone-convergence-theorem.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Monotone convergence theorem,Article
 n1232,Tonelli's theorem,tonelli-s-theorem.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Lebesgue integral > Tonelli's theorem,Reference entry
-n1233,Simple function,simple-function--lebesgue-integration.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Simple function,Reference entry
+n1233,Simple function,simple-function--lebesgue-integration.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Simple function,Article
 n1234,Almost everywhere,almost-everywhere.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Almost everywhere,Reference entry
 n1235,Dominated convergence theorem,dominated-convergence-theorem.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Dominated convergence theorem,Article
 n1236,Monotone convergence theorem,monotone-convergence-theorem--lebesgue-integration.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Monotone convergence theorem,Article
 n1237,Fubini's theorem,fubini-s-theorem.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Lebesgue integration > Fubini's theorem,Reference entry
-n1238,Measurable function,measurable-function--measure-theory.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measurable function,Reference entry
+n1238,Measurable function,measurable-function--measure-theory.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Measurable function,Article
 n1239,Monotone convergence theorem,monotone-convergence-theorem--measure-theory.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Monotone convergence theorem,Article
 n1240,Dominated convergence theorem,dominated-convergence-theorem--measure-theory.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Dominated convergence theorem,Article
 n1241,Fubini's theorem,fubini-s-theorem--measure-theory.html,Mathematics > Pure Mathematics > Analysis > Measure theory > Fubini's theorem,Reference entry
@@ -1245,8 +1245,8 @@ n1243,Product measure,product-measure--measure-theory.html,Mathematics > Pure Ma
 n1244,Integration theory,integration-theory.html,Mathematics > Pure Mathematics > Analysis > Integration theory,Article
 n1245,Lebesgue integral,lebesgue-integral--integration-theory.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral,Topic overview
 n1246,Lebesgue measure,lebesgue-measure--lebesgue-integral-2.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Lebesgue measure,Article
-n1247,Measurable function,measurable-function--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Measurable function,Reference entry
-n1248,Simple function,simple-function--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Simple function,Reference entry
+n1247,Measurable function,measurable-function--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Measurable function,Article
+n1248,Simple function,simple-function--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Simple function,Article
 n1249,Fatou's lemma,fatou-s-lemma--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Fatou's lemma,Reference entry
 n1250,Monotone convergence theorem,monotone-convergence-theorem--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Monotone convergence theorem,Article
 n1251,Tonelli's theorem,tonelli-s-theorem--lebesgue-integral.html,Mathematics > Pure Mathematics > Analysis > Integration theory > Lebesgue integral > Tonelli's theorem,Reference entry
@@ -1389,61 +1389,61 @@ n1387,Dynamical System Connections,dynamical-system-connections.html,Mathematics
 n1388,Partial differential equations,partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations,Topic overview
 n1389,Partial differential equation,partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation,Topic overview
 n1390,Elliptic partial differential equation,elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation,Topic overview
-n1391,Laplace's equation,laplace-s-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Laplace's equation,Reference entry
+n1391,Laplace's equation,laplace-s-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Laplace's equation,Article
 n1392,Poisson's equation,poisson-s-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Poisson's equation,Reference entry
-n1393,Maximum principle,maximum-principle.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Maximum principle,Reference entry
+n1393,Maximum principle,maximum-principle.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Maximum principle,Article
 n1394,Elliptic regularity,elliptic-regularity.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Elliptic regularity,Reference entry
-n1395,Dirichlet problem,dirichlet-problem.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Dirichlet problem,Reference entry
+n1395,Dirichlet problem,dirichlet-problem.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Dirichlet problem,Article
 n1396,Schauder estimates,schauder-estimates.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Elliptic partial differential equation > Schauder estimates,Reference entry
 n1397,Parabolic partial differential equation,parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation,Topic overview
-n1398,Heat equation,heat-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Heat equation,Reference entry
+n1398,Heat equation,heat-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Heat equation,Article
 n1399,Diffusion equation,diffusion-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Diffusion equation,Reference entry
-n1400,Maximum principle,maximum-principle--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Maximum principle,Reference entry
+n1400,Maximum principle,maximum-principle--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Maximum principle,Article
 n1401,Semigroup theory,semigroup-theory--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Semigroup theory,Reference entry
 n1402,Parabolic regularity,parabolic-regularity.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Parabolic regularity,Reference entry
 n1403,Reaction–diffusion system,reactiondiffusion-system.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Parabolic partial differential equation > Reaction–diffusion system,Reference entry
 n1404,Hyperbolic partial differential equation,hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation,Topic overview
-n1405,Wave equation,wave-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Wave equation,Reference entry
-n1406,Conservation law,conservation-law.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Conservation law,Reference entry
+n1405,Wave equation,wave-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Wave equation,Article
+n1406,Conservation law,conservation-law.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Conservation law,Article
 n1407,Characteristics (mathematics),characteristics-mathematics.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Characteristics (mathematics),Reference entry
-n1408,Shock wave,shock-wave.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Shock wave,Reference entry
+n1408,Shock wave,shock-wave.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Shock wave,Article
 n1409,Hyperbolic conservation law,hyperbolic-conservation-law.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Hyperbolic conservation law,Reference entry
 n1410,Riemann problem,riemann-problem.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Hyperbolic partial differential equation > Riemann problem,Reference entry
 n1411,Boundary condition,boundary-condition.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Boundary condition,Reference entry
 n1412,Initial value problem,initial-value-problem--partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Initial value problem,Reference entry
-n1413,Weak solution,weak-solution--partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Weak solution,Reference entry
+n1413,Weak solution,weak-solution--partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Partial differential equation > Weak solution,Article
 n1414,Elliptic partial differential equation,elliptic-partial-differential-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation,Topic overview
-n1415,Laplace's equation,laplace-s-equation--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Laplace's equation,Reference entry
+n1415,Laplace's equation,laplace-s-equation--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Laplace's equation,Article
 n1416,Poisson's equation,poisson-s-equation--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Poisson's equation,Reference entry
-n1417,Maximum principle,maximum-principle--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Maximum principle,Reference entry
+n1417,Maximum principle,maximum-principle--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Maximum principle,Article
 n1418,Elliptic regularity,elliptic-regularity--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Elliptic regularity,Reference entry
-n1419,Dirichlet problem,dirichlet-problem--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Dirichlet problem,Reference entry
+n1419,Dirichlet problem,dirichlet-problem--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Dirichlet problem,Article
 n1420,Schauder estimates,schauder-estimates--elliptic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic partial differential equation > Schauder estimates,Reference entry
 n1421,Parabolic partial differential equation,parabolic-partial-differential-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation,Topic overview
-n1422,Heat equation,heat-equation--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Heat equation,Reference entry
+n1422,Heat equation,heat-equation--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Heat equation,Article
 n1423,Diffusion equation,diffusion-equation--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Diffusion equation,Reference entry
-n1424,Maximum principle,maximum-principle--parabolic-partial-differential-equation-2.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Maximum principle,Reference entry
+n1424,Maximum principle,maximum-principle--parabolic-partial-differential-equation-2.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Maximum principle,Article
 n1425,Semigroup theory,semigroup-theory--parabolic-partial-differential-equation-2.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Semigroup theory,Reference entry
 n1426,Parabolic regularity,parabolic-regularity--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Parabolic regularity,Reference entry
 n1427,Reaction–diffusion system,reactiondiffusion-system--parabolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic partial differential equation > Reaction–diffusion system,Reference entry
 n1428,Hyperbolic partial differential equation,hyperbolic-partial-differential-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation,Topic overview
-n1429,Wave equation,wave-equation--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Wave equation,Reference entry
-n1430,Conservation law,conservation-law--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Conservation law,Reference entry
+n1429,Wave equation,wave-equation--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Wave equation,Article
+n1430,Conservation law,conservation-law--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Conservation law,Article
 n1431,Characteristics (mathematics),characteristics-mathematics--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Characteristics (mathematics),Reference entry
-n1432,Shock wave,shock-wave--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Shock wave,Reference entry
+n1432,Shock wave,shock-wave--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Shock wave,Article
 n1433,Hyperbolic conservation law,hyperbolic-conservation-law--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Hyperbolic conservation law,Reference entry
 n1434,Riemann problem,riemann-problem--hyperbolic-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Hyperbolic partial differential equation > Riemann problem,Reference entry
-n1435,Heat equation,heat-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Heat equation,Reference entry
-n1436,Wave equation,wave-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Wave equation,Reference entry
-n1437,Laplace's equation,laplace-s-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Laplace's equation,Reference entry
+n1435,Heat equation,heat-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Heat equation,Article
+n1436,Wave equation,wave-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Wave equation,Article
+n1437,Laplace's equation,laplace-s-equation--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Laplace's equation,Article
 n1438,Navier–Stokes equations,navierstokes-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Navier–Stokes equations,Reference entry
-n1439,Weak solution,weak-solution--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Weak solution,Reference entry
+n1439,Weak solution,weak-solution--partial-differential-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Weak solution,Article
 n1440,Sobolev space,sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space,Topic overview
-n1441,Weak derivative,weak-derivative.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Weak derivative,Reference entry
+n1441,Weak derivative,weak-derivative.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Weak derivative,Article
 n1442,Sobolev embedding theorem,sobolev-embedding-theorem.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Sobolev embedding theorem,Reference entry
 n1443,Poincaré inequality,poincare-inequality.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Poincaré inequality,Reference entry
 n1444,Sobolev inequality,sobolev-inequality.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Sobolev inequality,Reference entry
-n1445,Weak solution,weak-solution--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Weak solution,Reference entry
+n1445,Weak solution,weak-solution--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Weak solution,Article
 n1446,Trace operator,trace-operator.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Sobolev space > Trace operator,Reference entry
 n1447,Elliptic Equations,elliptic-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Elliptic Equations,Reference entry
 n1448,Parabolic Equations,parabolic-equations.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Parabolic Equations,Reference entry
@@ -1456,8 +1456,8 @@ n1454,Distributional Derivatives,distributional-derivatives.html,Mathematics > P
 n1455,Nonlinear Pde,nonlinear-pde.html,Mathematics > Pure Mathematics > Analysis > Partial differential equations > Nonlinear Pde,Reference entry
 n1456,Nonlinear PDEs,nonlinear-pdes.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs,Topic overview
 n1457,Nonlinear partial differential equation,nonlinear-partial-differential-equation.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Nonlinear partial differential equation,Reference entry
-n1458,Conservation law,conservation-law--nonlinear-pdes.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Conservation law,Reference entry
-n1459,Shock wave,shock-wave--nonlinear-pdes.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Shock wave,Reference entry
+n1458,Conservation law,conservation-law--nonlinear-pdes.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Conservation law,Article
+n1459,Shock wave,shock-wave--nonlinear-pdes.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Shock wave,Article
 n1460,Viscosity solution,viscosity-solution.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Viscosity solution,Reference entry
 n1461,Entropy solution,entropy-solution.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Entropy solution,Reference entry
 n1462,Nonlinear Schrödinger equation,nonlinear-schrodinger-equation.html,Mathematics > Pure Mathematics > Analysis > Nonlinear PDEs > Nonlinear Schrödinger equation,Reference entry
@@ -1479,18 +1479,18 @@ n1477,Variational inequality,variational-inequality.html,Mathematics > Pure Math
 n1478,Distribution theory,distribution-theory.html,Mathematics > Pure Mathematics > Analysis > Distribution theory,Topic overview
 n1479,Distribution (mathematics),distribution-mathematics--distribution-theory.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Distribution (mathematics),Reference entry
 n1480,Test function,test-function.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Test function,Reference entry
-n1481,Weak derivative,weak-derivative--distribution-theory.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Weak derivative,Reference entry
+n1481,Weak derivative,weak-derivative--distribution-theory.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Weak derivative,Article
 n1482,Schwartz space,schwartz-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Schwartz space,Reference entry
 n1483,Tempered distribution,tempered-distribution.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Tempered distribution,Reference entry
 n1484,Dirac delta function,dirac-delta-function.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Dirac delta function,Reference entry
 n1485,Fundamental solution,fundamental-solution.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Fundamental solution,Reference entry
 n1486,Green's function,green-s-function.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Green's function,Reference entry
 n1487,Sobolev space,sobolev-space--distribution-theory.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space,Topic overview
-n1488,Weak derivative,weak-derivative--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Weak derivative,Reference entry
+n1488,Weak derivative,weak-derivative--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Weak derivative,Article
 n1489,Sobolev embedding theorem,sobolev-embedding-theorem--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Sobolev embedding theorem,Reference entry
 n1490,Poincaré inequality,poincare-inequality--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Poincaré inequality,Reference entry
 n1491,Sobolev inequality,sobolev-inequality--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Sobolev inequality,Reference entry
-n1492,Weak solution,weak-solution--sobolev-space-2.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Weak solution,Reference entry
+n1492,Weak solution,weak-solution--sobolev-space-2.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Weak solution,Article
 n1493,Trace operator,trace-operator--sobolev-space.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Sobolev space > Trace operator,Reference entry
 n1494,Fourier transform of distributions,fourier-transform-of-distributions.html,Mathematics > Pure Mathematics > Analysis > Distribution theory > Fourier transform of distributions,Reference entry
 n1495,Approximation theory,approximation-theory.html,Mathematics > Pure Mathematics > Analysis > Approximation theory,Topic overview
@@ -1509,19 +1509,19 @@ n1507,Potential theory,potential-theory--potential-theory.html,Mathematics > Pur
 n1508,Harmonic function,harmonic-function--potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Harmonic function,Reference entry
 n1509,Subharmonic function,subharmonic-function.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Subharmonic function,Reference entry
 n1510,Green's function,green-s-function--potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Green's function,Reference entry
-n1511,Dirichlet problem,dirichlet-problem--potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Dirichlet problem,Reference entry
+n1511,Dirichlet problem,dirichlet-problem--potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Dirichlet problem,Article
 n1512,Neumann boundary condition,neumann-boundary-condition.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Neumann boundary condition,Reference entry
-n1513,Maximum principle,maximum-principle--potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Maximum principle,Reference entry
+n1513,Maximum principle,maximum-principle--potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Maximum principle,Article
 n1514,Poisson kernel,poisson-kernel.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Poisson kernel,Reference entry
 n1515,Newtonian potential,newtonian-potential.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Newtonian potential,Reference entry
 n1516,Capacity (potential theory),capacity-potential-theory.html,Mathematics > Pure Mathematics > Analysis > Potential theory > Capacity (potential theory),Reference entry
 n1517,Dynamical systems and ergodic analysis,dynamical-systems-and-ergodic-analysis.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis,Topic overview
 n1518,Dynamical system,dynamical-system.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system,Topic overview
-n1519,Phase space,phase-space.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Phase space,Reference entry
-n1520,Orbit (dynamics),orbit-dynamics.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Orbit (dynamics),Reference entry
-n1521,Fixed point (mathematics),fixed-point-mathematics.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Fixed point (mathematics),Reference entry
-n1522,Limit cycle,limit-cycle.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Limit cycle,Reference entry
-n1523,Bifurcation,bifurcation.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Bifurcation,Reference entry
+n1519,Phase space,phase-space.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Phase space,Article
+n1520,Orbit (dynamics),orbit-dynamics.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Orbit (dynamics),Article
+n1521,Fixed point (mathematics),fixed-point-mathematics.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Fixed point (mathematics),Article
+n1522,Limit cycle,limit-cycle.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Limit cycle,Article
+n1523,Bifurcation,bifurcation.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Bifurcation,Article
 n1524,Strange attractor,strange-attractor.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Dynamical system > Strange attractor,Reference entry
 n1525,Ergodic theory,ergodic-theory.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Ergodic theory,Reference entry
 n1526,Ergodic theorem,ergodic-theorem--dynamical-systems-and-ergodic-analysis.html,Mathematics > Pure Mathematics > Analysis > Dynamical systems and ergodic analysis > Ergodic theorem,Reference entry
@@ -1956,7 +1956,7 @@ n1954,Affine combination,affine-combination.html,Mathematics > Pure Mathematics 
 n1955,Barycentric coordinate system,barycentric-coordinate-system.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Barycentric coordinate system,Reference entry
 n1956,Parallel projection,parallel-projection.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Parallel projection,Reference entry
 n1957,Affine group,affine-group.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine group,Reference entry
-n1958,Convex hull,convex-hull.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Convex hull,Reference entry
+n1958,Convex hull,convex-hull.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Convex hull,Article
 n1959,Affine independence,affine-independence.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine independence,Reference entry
 n1960,Desargues' theorem,desargues-theorem.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Desargues' theorem,Reference entry
 n1961,Projective geometry,projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Projective geometry,Topic overview
@@ -1975,11 +1975,11 @@ n1973,Differential geometry,differential-geometry--differential-geometry.html,Ma
 n1974,Smooth manifold,smooth-manifold.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold,Topic overview
 n1975,Chart (topology),chart-topology.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Chart (topology),Reference entry
 n1976,Atlas (topology),atlas-topology.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Atlas (topology),Reference entry
-n1977,Tangent space,tangent-space.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Tangent space,Reference entry
+n1977,Tangent space,tangent-space.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Tangent space,Article
 n1978,Cotangent space,cotangent-space.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Cotangent space,Reference entry
-n1979,Immersion (mathematics),immersion-mathematics.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Immersion (mathematics),Reference entry
-n1980,Embedding,embedding.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Embedding,Reference entry
-n1981,Tangent space,tangent-space--differential-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Tangent space,Reference entry
+n1979,Immersion (mathematics),immersion-mathematics.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Immersion (mathematics),Article
+n1980,Embedding,embedding.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Embedding,Article
+n1981,Tangent space,tangent-space--differential-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Tangent space,Article
 n1982,Tangent bundle,tangent-bundle.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Tangent bundle,Reference entry
 n1983,Differential form,differential-form.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Differential form,Reference entry
 n1984,Connection (mathematics),connection-mathematics.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Connection (mathematics),Reference entry
@@ -2130,14 +2130,14 @@ n2128,Geometric Transversals,geometric-transversals.html,Mathematics > Pure Math
 n2129,Distance Geometry,distance-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Distance Geometry,Reference entry
 n2130,Convex geometry,convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry,Topic overview
 n2131,Convex set,convex-set.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set,Topic overview
-n2132,Convex hull,convex-hull--convex-set.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Convex hull,Reference entry
+n2132,Convex hull,convex-hull--convex-set.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Convex hull,Article
 n2133,Extreme point,extreme-point.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Extreme point,Reference entry
 n2134,Supporting hyperplane,supporting-hyperplane.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Supporting hyperplane,Reference entry
 n2135,Convex function,convex-function.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Convex function,Reference entry
 n2136,Separating hyperplane theorem,separating-hyperplane-theorem.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Separating hyperplane theorem,Reference entry
 n2137,Carathéodory's theorem (convex hull),caratheodory-s-theorem-convex-hull.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Carathéodory's theorem (convex hull),Reference entry
 n2138,Convex body,convex-body.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex body,Reference entry
-n2139,Convex hull,convex-hull--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex hull,Reference entry
+n2139,Convex hull,convex-hull--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex hull,Article
 n2140,Supporting hyperplane,supporting-hyperplane--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Supporting hyperplane,Reference entry
 n2141,Minkowski sum,minkowski-sum.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Minkowski sum,Reference entry
 n2142,Brunn–Minkowski theorem,brunnminkowski-theorem.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Brunn–Minkowski theorem,Reference entry
@@ -2424,17 +2424,17 @@ n2422,Differential topology,differential-topology--differential-topology.html,Ma
 n2423,Smooth manifold,smooth-manifold--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold,Topic overview
 n2424,Chart (topology),chart-topology--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Chart (topology),Reference entry
 n2425,Atlas (topology),atlas-topology--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Atlas (topology),Reference entry
-n2426,Tangent space,tangent-space--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Tangent space,Reference entry
+n2426,Tangent space,tangent-space--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Tangent space,Article
 n2427,Cotangent space,cotangent-space--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Cotangent space,Reference entry
-n2428,Immersion (mathematics),immersion-mathematics--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Immersion (mathematics),Reference entry
-n2429,Embedding,embedding--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Embedding,Reference entry
+n2428,Immersion (mathematics),immersion-mathematics--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Immersion (mathematics),Article
+n2429,Embedding,embedding--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Embedding,Article
 n2430,Transversality (mathematics),transversality-mathematics.html,Mathematics > Pure Mathematics > Topology > Differential topology > Transversality (mathematics),Reference entry
 n2431,Sard's theorem,sard-s-theorem.html,Mathematics > Pure Mathematics > Topology > Differential topology > Sard's theorem,Reference entry
 n2432,Morse theory,morse-theory.html,Mathematics > Pure Mathematics > Topology > Differential topology > Morse theory,Reference entry
 n2433,Cobordism,cobordism.html,Mathematics > Pure Mathematics > Topology > Differential topology > Cobordism,Reference entry
 n2434,Isotopy,isotopy.html,Mathematics > Pure Mathematics > Topology > Differential topology > Isotopy,Reference entry
-n2435,Immersion (mathematics),immersion-mathematics--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Immersion (mathematics),Reference entry
-n2436,Embedding,embedding--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Embedding,Reference entry
+n2435,Immersion (mathematics),immersion-mathematics--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Immersion (mathematics),Article
+n2436,Embedding,embedding--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Embedding,Article
 n2437,Surgery theory,surgery-theory.html,Mathematics > Pure Mathematics > Topology > Differential topology > Surgery theory,Reference entry
 n2438,Smooth Manifolds,smooth-manifolds--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth Manifolds,Reference entry
 n2439,Transversality,transversality.html,Mathematics > Pure Mathematics > Topology > Differential topology > Transversality,Reference entry
@@ -2451,7 +2451,7 @@ n2449,Reidemeister move,reidemeister-move.html,Mathematics > Pure Mathematics > 
 n2450,Braid group,braid-group.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Braid group,Reference entry
 n2451,Knot complement,knot-complement--knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Knot complement,Reference entry
 n2452,Link (knot theory),link-knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Link (knot theory),Reference entry
-n2453,Homeomorphism,homeomorphism--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Homeomorphism,Reference entry
+n2453,Homeomorphism,homeomorphism--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Homeomorphism,Article
 n2454,Mapping class group,mapping-class-group--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Mapping class group,Reference entry
 n2455,Geometrization conjecture,geometrization-conjecture--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Geometrization conjecture,Reference entry
 n2456,Dehn surgery,dehn-surgery--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Dehn surgery,Reference entry
@@ -2536,7 +2536,7 @@ n2534,Convergence (mathematics),convergence-mathematics.html,Mathematics > Pure 
 n2535,Uniform space,uniform-space.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Uniform space,Reference entry
 n2536,Separation Axioms,separation-axioms.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Separation Axioms,Reference entry
 n2537,Countability Axioms,countability-axioms.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Countability Axioms,Reference entry
-n2538,Product Topology,product-topology--point-set-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Product Topology,Reference entry
+n2538,Product Topology,product-topology--point-set-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Product Topology,Article
 n2539,Quotient Topology,quotient-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Quotient Topology,Reference entry
 n2540,Metrizability,metrizability.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Metrizability,Reference entry
 n2541,Descriptive topology,descriptive-topology.html,Mathematics > Pure Mathematics > Topology > Descriptive topology,Topic overview
@@ -2936,11 +2936,11 @@ n2934,Number-theoretic transform,number-theoretic-transform.html,Mathematics > P
 n2935,Arithmetic dynamics and special numbers,arithmetic-dynamics-and-special-numbers.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers,Topic overview
 n2936,Arithmetic dynamics,arithmetic-dynamics.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Arithmetic dynamics,Reference entry
 n2937,Dynamical system,dynamical-system--arithmetic-dynamics-and-special-numbers.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system,Topic overview
-n2938,Phase space,phase-space--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Phase space,Reference entry
-n2939,Orbit (dynamics),orbit-dynamics--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Orbit (dynamics),Reference entry
-n2940,Fixed point (mathematics),fixed-point-mathematics--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Fixed point (mathematics),Reference entry
-n2941,Limit cycle,limit-cycle--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Limit cycle,Reference entry
-n2942,Bifurcation,bifurcation--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Bifurcation,Reference entry
+n2938,Phase space,phase-space--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Phase space,Article
+n2939,Orbit (dynamics),orbit-dynamics--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Orbit (dynamics),Article
+n2940,Fixed point (mathematics),fixed-point-mathematics--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Fixed point (mathematics),Article
+n2941,Limit cycle,limit-cycle--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Limit cycle,Article
+n2942,Bifurcation,bifurcation--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Bifurcation,Article
 n2943,Strange attractor,strange-attractor--dynamical-system.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Dynamical system > Strange attractor,Reference entry
 n2944,Canonical height,canonical-height.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Canonical height,Reference entry
 n2945,Mahler measure,mahler-measure.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic dynamics and special numbers > Mahler measure,Reference entry
@@ -3541,11 +3541,11 @@ n3539,Computational statistics,computational-statistics--computational-statistic
 n3540,Bootstrap (statistics),bootstrap-statistics--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Bootstrap (statistics),Reference entry
 n3541,Jackknife resampling,jackknife-resampling.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Jackknife resampling,Reference entry
 n3542,Monte Carlo method,monte-carlo-method--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method,Topic overview
-n3543,Importance sampling,importance-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Importance sampling,Reference entry
-n3544,Rejection sampling,rejection-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Rejection sampling,Reference entry
-n3545,Variance reduction,variance-reduction--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Variance reduction,Reference entry
+n3543,Importance sampling,importance-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Importance sampling,Article
+n3544,Rejection sampling,rejection-sampling--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Rejection sampling,Article
+n3545,Variance reduction,variance-reduction--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Variance reduction,Article
 n3546,Markov chain Monte Carlo,markov-chain-monte-carlo--monte-carlo-method-2.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Markov chain Monte Carlo,Article
-n3547,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Quasi-Monte Carlo method,Reference entry
+n3547,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Quasi-Monte Carlo method,Article
 n3548,Control variate,control-variate--monte-carlo-method.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Monte Carlo method > Control variate,Reference entry
 n3549,Markov chain Monte Carlo,markov-chain-monte-carlo--computational-statistics.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Markov chain Monte Carlo,Article
 n3550,Expectation–maximization algorithm,expectationmaximization-algorithm.html,Mathematics > Applied Mathematics > Statistics > Computational statistics > Expectation–maximization algorithm,Reference entry
@@ -3753,18 +3753,18 @@ n3751,Optimal Control,optimal-control--control-theory.html,Mathematics > Applied
 n3752,State Estimation,state-estimation.html,Mathematics > Applied Mathematics > Control theory > State Estimation,Reference entry
 n3753,Dynamical systems,dynamical-systems--applied-mathematics.html,Mathematics > Applied Mathematics > Dynamical systems,Research note
 n3754,Dynamical system,dynamical-system--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system,Topic overview
-n3755,Phase space,phase-space--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Phase space,Reference entry
-n3756,Orbit (dynamics),orbit-dynamics--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Orbit (dynamics),Reference entry
-n3757,Fixed point (mathematics),fixed-point-mathematics--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Fixed point (mathematics),Reference entry
-n3758,Limit cycle,limit-cycle--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Limit cycle,Reference entry
-n3759,Bifurcation,bifurcation--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Bifurcation,Reference entry
+n3755,Phase space,phase-space--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Phase space,Article
+n3756,Orbit (dynamics),orbit-dynamics--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Orbit (dynamics),Article
+n3757,Fixed point (mathematics),fixed-point-mathematics--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Fixed point (mathematics),Article
+n3758,Limit cycle,limit-cycle--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Limit cycle,Article
+n3759,Bifurcation,bifurcation--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Bifurcation,Article
 n3760,Strange attractor,strange-attractor--dynamical-system-2.html,Mathematics > Applied Mathematics > Dynamical systems > Dynamical system > Strange attractor,Reference entry
 n3761,Nonlinear system,nonlinear-system.html,Mathematics > Applied Mathematics > Dynamical systems > Nonlinear system,Reference entry
 n3762,Chaos theory,chaos-theory--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Chaos theory,Research note
 n3763,Bifurcation theory,bifurcation-theory--dynamical-systems-2.html,Mathematics > Applied Mathematics > Dynamical systems > Bifurcation theory,Reference entry
 n3764,Lyapunov exponent,lyapunov-exponent--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Lyapunov exponent,Reference entry
 n3765,Attractor,attractor--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Attractor,Reference entry
-n3766,Limit cycle,limit-cycle--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Limit cycle,Reference entry
+n3766,Limit cycle,limit-cycle--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Limit cycle,Article
 n3767,Poincaré map,poincare-map.html,Mathematics > Applied Mathematics > Dynamical systems > Poincaré map,Reference entry
 n3768,Logistic map,logistic-map.html,Mathematics > Applied Mathematics > Dynamical systems > Logistic map,Reference entry
 n3769,Strange attractor,strange-attractor--dynamical-systems.html,Mathematics > Applied Mathematics > Dynamical systems > Strange attractor,Reference entry

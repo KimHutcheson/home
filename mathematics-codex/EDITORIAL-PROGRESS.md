@@ -175,3 +175,54 @@ statements or proof sketches are not represented as full formal proofs.
 Full graphical rendering and an exhaustive all-page link audit were not
 performed due to the unavailable local process/browser environment.
 Inherited articles have not received a comprehensive mathematical audit.
+
+## Static Mathematics Codex editorial batch 7: recurring subjects
+
+Baseline: `8e61bfb9dcf05ab49e7884a620fdea26a8040371`. **82** existing reference entries were expanded in
+place; none of their filenames, node identifiers, breadcrumbs, navigation
+links, parent relationships or shared CSS/JavaScript assets were altered.
+Every page is independently accessible. The batch addresses 25 recurring
+subject labels across distinct taxonomy paths, distinguishing weak PDE
+solutions from weak SDE solutions, plus two same-subject topology entries
+(Homeomorphism and Product Topology) expanded using the existing original
+Codex articles and additional context and diagrams where needed.
+
+The new subject-level exposition covers probability measures, measurable
+and simple functions, importance and rejection sampling, variance reduction,
+quasi Monte Carlo, Laplace's equation, maximum principles, Dirichlet
+problems, heat and wave equations, conservation laws, shock waves, weak
+derivatives and weak solutions, phase spaces, dynamical orbits, fixed
+points, bifurcations, limit cycles, convex hulls, tangent spaces, immersions
+and embeddings. Repeated mathematical subjects share their rigorous core
+exposition while retaining their distinct local identities; discipline
+specific context is added where relevant. The SDE weak solution page
+contains a separately authored probabilistic definition and example.
+
+Across the 82 pages, the inserted article text totals approximately
+26,720 words excluding mathematics and SVG, including repeated
+subject exposition. Each page has a definition, worked example, proof or
+derivation, research/application context and relevant academic reading.
+The 82 accessible diagrams and 102 native MathML expressions (all displayed
+equations with LaTeX annotations) were checked structurally. References
+include MIT OpenCourseWare, Art B. Owen's Monte Carlo notes, and standard
+graduate texts. The full proofs are limited to the stated results and
+examples, not every advanced theorem mentioned in further reading.
+
+Current static inventory: 981 articles, 316 short topic overviews,
+2,688 reference entries and 24 research notes. **3,004**
+short reference entries and overviews remain. This completes 82 of the
+requested 1,000-page increment; 918 of that increment remain. The separate
+portal inventory is unchanged.
+
+### Batch verification
+
+All 4,009 manifest, navigation and inventory identities and 4,010 physical
+HTML filenames match the source tree. All 82 pages passed checks of original
+shells and navigation tails, local links (1,796 occurrences), nesting of inserted
+HTML, MathML and SVG, mathematical element arity, annotation grouping and
+displaystyle. The prior navigation implementation was untouched. Calculations
+and proof statements were reviewed for internal consistency; no third-party
+peer review or exhaustive textbook-level proof audit is implied. The local
+process and graphical browser launch were unavailable, so live visual
+equation rendering, device-specific navigation and GitHub Pages publication
+remain unverified.
