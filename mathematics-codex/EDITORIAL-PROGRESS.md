@@ -332,3 +332,10 @@ Completed all 16 previously incomplete Statistics entries, including research fo
 
 Current inventory: **1,179 Article labels, 295 Topic overviews, 2,511 Reference entries, 24 Research notes** (4,009 total). 2,806 reference entries and short overviews remain.
 All 4,009 tree records and 95,412 local references passed structural audit with zero errors.
+
+## Editorial batch 23 — Probability foundations
+
+Completed all 20 incomplete entries in the Probability foundations branch, preserving seven existing articles and distinct taxonomy locations. Content covers probability spaces, measurable events, normalized measures, Kolmogorov axioms, product measures, independence, total probability, Bayes theorem, random variables, distribution functions, densities, moments and sigma-algebras. Four parallel topic entries share the corresponding mathematical exposition. Added 317 MathML expressions and 20 figures, including exact step CDF and shaded density. Checked finite probabilities by enumeration and exact arithmetic, mixed-law moments, geometric sums, Bayes normalization, density integration, and pairwise versus mutual independence. Existing links and navigation preserved; no raw TeX fallback.
+
+Current inventory: **1,199 Article labels, 293 Topic overviews, 2,493 Reference entries, 24 Research notes** (4,009 total). 2,786 reference entries and short overviews remain.
+All 4,009 tree records and 95,412 local references passed structural audit with zero errors.
