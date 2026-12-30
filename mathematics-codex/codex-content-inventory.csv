@@ -802,19 +802,19 @@ n0800,Combinatorial Species,combinatorial-species.html,Mathematics > Pure Mathem
 n0801,Asymptotic Combinatorics,asymptotic-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Asymptotic Combinatorics,Reference entry
 n0802,Partially Ordered Sets,partially-ordered-sets.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Partially Ordered Sets,Article
 n0803,Probability,probability--pure-mathematics.html,Mathematics > Pure Mathematics > Probability,Article
-n0804,Research focus,research-focus--probability.html,Mathematics > Pure Mathematics > Probability > Research focus,Topic overview
-n0805,Independent coin flips,independent-coin-flips.html,Mathematics > Pure Mathematics > Probability > Research focus > Independent coin flips,Reference entry
-n0806,Run length distribution,run-length-distribution.html,Mathematics > Pure Mathematics > Probability > Research focus > Run length distribution,Reference entry
-n0807,Consecutive integer selections,consecutive-integer-selections.html,Mathematics > Pure Mathematics > Probability > Research focus > Consecutive integer selections,Reference entry
-n0808,Exact probability of at least one run,exact-probability-of-at-least-one-run.html,Mathematics > Pure Mathematics > Probability > Research focus > Exact probability of at least one run,Reference entry
-n0809,Dice sum probabilities,dice-sum-probabilities.html,Mathematics > Pure Mathematics > Probability > Research focus > Dice sum probabilities,Reference entry
-n0810,Dice sliding and rigid body motion,dice-sliding-and-rigid-body-motion.html,Mathematics > Pure Mathematics > Probability > Research focus > Dice sliding and rigid body motion,Reference entry
-n0811,Random walks,random-walks.html,Mathematics > Pure Mathematics > Probability > Research focus > Random walks,Reference entry
+n0804,Research focus,research-focus--probability.html,Mathematics > Pure Mathematics > Probability > Research focus,Article
+n0805,Independent coin flips,independent-coin-flips.html,Mathematics > Pure Mathematics > Probability > Research focus > Independent coin flips,Article
+n0806,Run length distribution,run-length-distribution.html,Mathematics > Pure Mathematics > Probability > Research focus > Run length distribution,Article
+n0807,Consecutive integer selections,consecutive-integer-selections.html,Mathematics > Pure Mathematics > Probability > Research focus > Consecutive integer selections,Article
+n0808,Exact probability of at least one run,exact-probability-of-at-least-one-run.html,Mathematics > Pure Mathematics > Probability > Research focus > Exact probability of at least one run,Article
+n0809,Dice sum probabilities,dice-sum-probabilities.html,Mathematics > Pure Mathematics > Probability > Research focus > Dice sum probabilities,Article
+n0810,Dice sliding and rigid body motion,dice-sliding-and-rigid-body-motion.html,Mathematics > Pure Mathematics > Probability > Research focus > Dice sliding and rigid body motion,Article
+n0811,Random walks,random-walks.html,Mathematics > Pure Mathematics > Probability > Research focus > Random walks,Article
 n0812,Conditional probability,conditional-probability--research-focus.html,Mathematics > Pure Mathematics > Probability > Research focus > Conditional probability,Article
-n0813,Bayes theorem,bayes-theorem.html,Mathematics > Pure Mathematics > Probability > Research focus > Bayes theorem,Reference entry
+n0813,Bayes theorem,bayes-theorem.html,Mathematics > Pure Mathematics > Probability > Research focus > Bayes theorem,Article
 n0814,Monte Carlo methods,monte-carlo-methods.html,Mathematics > Pure Mathematics > Probability > Research focus > Monte Carlo methods,Article
 n0815,Hypergeometric distribution,hypergeometric-distribution--research-focus.html,Mathematics > Pure Mathematics > Probability > Research focus > Hypergeometric distribution,Article
-n0816,Birthday problem,birthday-problem.html,Mathematics > Pure Mathematics > Probability > Research focus > Birthday problem,Reference entry
+n0816,Birthday problem,birthday-problem.html,Mathematics > Pure Mathematics > Probability > Research focus > Birthday problem,Article
 n0817,Probability foundations,probability-foundations.html,Mathematics > Pure Mathematics > Probability > Probability foundations,Article
 n0818,Probability space,probability-space.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space,Article
 n0819,Sample space,sample-space--probability-space.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability space > Sample space,Article
@@ -853,20 +853,20 @@ n0851,Gamma distribution,gamma-distribution.html,Mathematics > Pure Mathematics 
 n0852,Beta distribution,beta-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Beta distribution,Article
 n0853,Uniform distribution (continuous),uniform-distribution-continuous.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Uniform distribution (continuous),Article
 n0854,Multivariate normal distribution,multivariate-normal-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Multivariate normal distribution,Article
-n0855,Limit theorems,limit-theorems.html,Mathematics > Pure Mathematics > Probability > Limit theorems,Topic overview
-n0856,Law of large numbers,law-of-large-numbers.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Law of large numbers,Reference entry
-n0857,Central limit theorem,central-limit-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Central limit theorem,Reference entry
-n0858,Slutsky's theorem,slutsky-s-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Slutsky's theorem,Reference entry
-n0859,Continuous mapping theorem,continuous-mapping-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Continuous mapping theorem,Reference entry
-n0860,Berry–Esseen theorem,berryesseen-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Berry–Esseen theorem,Reference entry
-n0861,Law of the iterated logarithm,law-of-the-iterated-logarithm.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Law of the iterated logarithm,Reference entry
-n0862,Large deviations theory,large-deviations-theory.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Large deviations theory,Reference entry
-n0863,Ergodic theorem,ergodic-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Ergodic theorem,Reference entry
-n0864,Lévy's continuity theorem,levy-s-continuity-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Lévy's continuity theorem,Reference entry
-n0865,Donsker's theorem,donsker-s-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Donsker's theorem,Reference entry
-n0866,Convergence In Distribution,convergence-in-distribution.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Convergence In Distribution,Reference entry
-n0867,Convergence In Probability,convergence-in-probability.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Convergence In Probability,Reference entry
-n0868,Functional Limit Theorems,functional-limit-theorems.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Functional Limit Theorems,Reference entry
+n0855,Limit theorems,limit-theorems.html,Mathematics > Pure Mathematics > Probability > Limit theorems,Article
+n0856,Law of large numbers,law-of-large-numbers.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Law of large numbers,Article
+n0857,Central limit theorem,central-limit-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Central limit theorem,Article
+n0858,Slutsky's theorem,slutsky-s-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Slutsky's theorem,Article
+n0859,Continuous mapping theorem,continuous-mapping-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Continuous mapping theorem,Article
+n0860,Berry–Esseen theorem,berryesseen-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Berry–Esseen theorem,Article
+n0861,Law of the iterated logarithm,law-of-the-iterated-logarithm.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Law of the iterated logarithm,Article
+n0862,Large deviations theory,large-deviations-theory.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Large deviations theory,Article
+n0863,Ergodic theorem,ergodic-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Ergodic theorem,Article
+n0864,Lévy's continuity theorem,levy-s-continuity-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Lévy's continuity theorem,Article
+n0865,Donsker's theorem,donsker-s-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Donsker's theorem,Article
+n0866,Convergence In Distribution,convergence-in-distribution.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Convergence In Distribution,Article
+n0867,Convergence In Probability,convergence-in-probability.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Convergence In Probability,Article
+n0868,Functional Limit Theorems,functional-limit-theorems.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Functional Limit Theorems,Article
 n0869,Conditional expectation,conditional-expectation.html,Mathematics > Pure Mathematics > Probability > Conditional expectation,Topic overview
 n0870,Conditional expectation,conditional-expectation--conditional-expectation.html,Mathematics > Pure Mathematics > Probability > Conditional expectation > Conditional expectation,Reference entry
 n0871,Law of total expectation,law-of-total-expectation.html,Mathematics > Pure Mathematics > Probability > Conditional expectation > Law of total expectation,Reference entry

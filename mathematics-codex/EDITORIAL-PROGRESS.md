@@ -346,3 +346,10 @@ Completed all 17 previously incomplete entries in both branches. Authored 15 top
 
 Current inventory: **1,216 Article labels, 291 Topic overviews, 2,478 Reference entries, 24 Research notes** (4,009 total). 2,769 reference entries and short overviews remain.
 All 4,009 tree records and 95,414 local references passed structural audit with zero errors.
+
+## Editorial batch 25 — Probability research focus and limit theorems
+
+Completed all 24 previously incomplete entries in the two branches, preserving three existing articles and reusing the mathematical Bayes exposition in its parallel location. Included exact run recurrence, constrained subsets, dice sums, idealized rigid-body sliding, random walks, collisions, laws of large numbers, CLT, Berry–Esseen, Slutsky, continuous mapping, LIL, large deviations, Birkhoff, Lévy, Donsker, and weak, probability and functional convergence. Added 313 MathML expressions and 24 figures. Independently enumerated runs, subsets, dice and random-walk paths; checked numerical limits and exact comparisons. All figures use theoretical or constructed data; no lottery prediction claims. Preserved existing links and navigation; MathML/SVG passed XML parsing with no raw TeX fallback.
+
+Current inventory: **1,240 Article labels, 289 Topic overviews, 2,456 Reference entries, 24 Research notes** (4,009 total). 2,745 reference entries and short overviews remain.
+All 4,009 tree records and 95,415 local references passed structural audit with zero errors.
