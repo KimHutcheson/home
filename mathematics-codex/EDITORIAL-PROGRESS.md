@@ -339,3 +339,10 @@ Completed all 20 incomplete entries in the Probability foundations branch, prese
 
 Current inventory: **1,199 Article labels, 293 Topic overviews, 2,493 Reference entries, 24 Research notes** (4,009 total). 2,786 reference entries and short overviews remain.
 All 4,009 tree records and 95,412 local references passed structural audit with zero errors.
+
+## Editorial batch 24 — Probability distributions and random variables
+
+Completed all 17 previously incomplete entries in both branches. Authored 15 topic-specific expositions and reused the mathematical bodies of the existing probability distribution and multivariate Gaussian articles at their separate taxonomy locations. Definitions, derivations, worked examples, comparisons, applications and assumptions cover Bernoulli, binomial, Poisson, normal, exponential, gamma, beta, uniform, joint and marginal laws, moment decompositions and characteristic functions. Added 258 MathML expressions and 17 figures, including density curves and shaded probability regions. Exact probability and moment calculations independently checked. Original links retained; MathML/SVG parsed without raw TeX fallback.
+
+Current inventory: **1,216 Article labels, 291 Topic overviews, 2,478 Reference entries, 24 Research notes** (4,009 total). 2,769 reference entries and short overviews remain.
+All 4,009 tree records and 95,414 local references passed structural audit with zero errors.

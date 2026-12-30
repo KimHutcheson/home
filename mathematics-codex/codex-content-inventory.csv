@@ -842,17 +842,17 @@ n0840,Sample Spaces,sample-spaces.html,Mathematics > Pure Mathematics > Probabil
 n0841,Events And Sigma Algebras,events-and-sigma-algebras.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Events And Sigma Algebras,Article
 n0842,Independence,independence.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Independence,Article
 n0843,Probability Measures,probability-measures.html,Mathematics > Pure Mathematics > Probability > Probability foundations > Probability Measures,Article
-n0844,Probability distributions,probability-distributions.html,Mathematics > Pure Mathematics > Probability > Probability distributions,Topic overview
-n0845,Probability distribution,probability-distribution--probability-distributions.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Probability distribution,Reference entry
-n0846,Bernoulli distribution,bernoulli-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Bernoulli distribution,Reference entry
-n0847,Binomial distribution,binomial-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Binomial distribution,Reference entry
-n0848,Poisson distribution,poisson-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Poisson distribution,Reference entry
-n0849,Normal distribution,normal-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Normal distribution,Reference entry
-n0850,Exponential distribution,exponential-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Exponential distribution,Reference entry
-n0851,Gamma distribution,gamma-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Gamma distribution,Reference entry
-n0852,Beta distribution,beta-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Beta distribution,Reference entry
-n0853,Uniform distribution (continuous),uniform-distribution-continuous.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Uniform distribution (continuous),Reference entry
-n0854,Multivariate normal distribution,multivariate-normal-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Multivariate normal distribution,Reference entry
+n0844,Probability distributions,probability-distributions.html,Mathematics > Pure Mathematics > Probability > Probability distributions,Article
+n0845,Probability distribution,probability-distribution--probability-distributions.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Probability distribution,Article
+n0846,Bernoulli distribution,bernoulli-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Bernoulli distribution,Article
+n0847,Binomial distribution,binomial-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Binomial distribution,Article
+n0848,Poisson distribution,poisson-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Poisson distribution,Article
+n0849,Normal distribution,normal-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Normal distribution,Article
+n0850,Exponential distribution,exponential-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Exponential distribution,Article
+n0851,Gamma distribution,gamma-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Gamma distribution,Article
+n0852,Beta distribution,beta-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Beta distribution,Article
+n0853,Uniform distribution (continuous),uniform-distribution-continuous.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Uniform distribution (continuous),Article
+n0854,Multivariate normal distribution,multivariate-normal-distribution.html,Mathematics > Pure Mathematics > Probability > Probability distributions > Multivariate normal distribution,Article
 n0855,Limit theorems,limit-theorems.html,Mathematics > Pure Mathematics > Probability > Limit theorems,Topic overview
 n0856,Law of large numbers,law-of-large-numbers.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Law of large numbers,Reference entry
 n0857,Central limit theorem,central-limit-theorem.html,Mathematics > Pure Mathematics > Probability > Limit theorems > Central limit theorem,Reference entry
@@ -1100,12 +1100,12 @@ n1098,Bootstrap particle filter,bootstrap-particle-filter.html,Mathematics > Pur
 n1099,Metropolis–Hastings algorithm,metropolishastings-algorithm.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Metropolis–Hastings algorithm,Reference entry
 n1100,Gibbs sampling,gibbs-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Gibbs sampling,Reference entry
 n1101,Variance reduction,variance-reduction--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Variance reduction,Reference entry
-n1102,Random Variables,random-variables.html,Mathematics > Pure Mathematics > Probability > Random Variables,Topic overview
-n1103,Discrete Distributions,discrete-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Discrete Distributions,Reference entry
-n1104,Continuous Distributions,continuous-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Continuous Distributions,Reference entry
-n1105,Joint Distributions,joint-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Joint Distributions,Reference entry
-n1106,Expectation And Variance,expectation-and-variance.html,Mathematics > Pure Mathematics > Probability > Random Variables > Expectation And Variance,Reference entry
-n1107,Characteristic Functions,characteristic-functions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Characteristic Functions,Reference entry
+n1102,Random Variables,random-variables.html,Mathematics > Pure Mathematics > Probability > Random Variables,Article
+n1103,Discrete Distributions,discrete-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Discrete Distributions,Article
+n1104,Continuous Distributions,continuous-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Continuous Distributions,Article
+n1105,Joint Distributions,joint-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Joint Distributions,Article
+n1106,Expectation And Variance,expectation-and-variance.html,Mathematics > Pure Mathematics > Probability > Random Variables > Expectation And Variance,Article
+n1107,Characteristic Functions,characteristic-functions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Characteristic Functions,Article
 n1108,Markov Processes,markov-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes,Article
 n1109,Markov Chains,markov-chains--markov-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains,Article
 n1110,Discrete Time Chains,discrete-time-chains.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains > Discrete Time Chains,Reference entry
