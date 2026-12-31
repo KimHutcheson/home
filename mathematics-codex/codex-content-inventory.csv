@@ -1166,7 +1166,7 @@ n1164,Non elementary integrals,non-elementary-integrals.html,Mathematics > Pure 
 n1165,Integration of x to the power x,integration-of-x-to-the-power-x.html,Mathematics > Pure Mathematics > Analysis > Research focus > Integration of x to the power x,Reference entry
 n1166,Residue theorem,residue-theorem.html,Mathematics > Pure Mathematics > Analysis > Research focus > Residue theorem,Reference entry
 n1167,Cauchy integral formula,cauchy-integral-formula.html,Mathematics > Pure Mathematics > Analysis > Research focus > Cauchy integral formula,Reference entry
-n1168,Riemann zeta function,riemann-zeta-function.html,Mathematics > Pure Mathematics > Analysis > Research focus > Riemann zeta function,Reference entry
+n1168,Riemann zeta function,riemann-zeta-function.html,Mathematics > Pure Mathematics > Analysis > Research focus > Riemann zeta function,Article
 n1169,Complex path integrals,complex-path-integrals.html,Mathematics > Pure Mathematics > Analysis > Research focus > Complex path integrals,Reference entry
 n1170,Matrix integrals,matrix-integrals.html,Mathematics > Pure Mathematics > Analysis > Research focus > Matrix integrals,Reference entry
 n1171,Nested radicals,nested-radicals.html,Mathematics > Pure Mathematics > Analysis > Research focus > Nested radicals,Reference entry
@@ -1305,7 +1305,7 @@ n1303,Cauchy's integral theorem,cauchy-s-integral-theorem.html,Mathematics > Pur
 n1304,Cauchy's integral formula,cauchy-s-integral-formula.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Cauchy's integral formula,Reference entry
 n1305,Residue theorem,residue-theorem--complex-analysis.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Residue theorem,Reference entry
 n1306,Laurent series,laurent-series.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Laurent series,Reference entry
-n1307,Analytic continuation,analytic-continuation.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Analytic continuation,Reference entry
+n1307,Analytic continuation,analytic-continuation.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Analytic continuation,Article
 n1308,Conformal map,conformal-map.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Conformal map,Reference entry
 n1309,Riemann surface,riemann-surface.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Riemann surface,Topic overview
 n1310,Genus (mathematics),genus-mathematics.html,Mathematics > Pure Mathematics > Analysis > Complex analysis > Riemann surface > Genus (mathematics),Reference entry
@@ -2093,7 +2093,7 @@ n2091,Torsion point,torsion-point.html,Mathematics > Pure Mathematics > Geometry
 n2092,Elliptic curve cryptography,elliptic-curve-cryptography.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Elliptic curve > Elliptic curve cryptography,Article
 n2093,Hasse's theorem on elliptic curves,hasse-s-theorem-on-elliptic-curves.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Elliptic curve > Hasse's theorem on elliptic curves,Article
 n2094,Arithmetic surface,arithmetic-surface.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Arithmetic surface,Reference entry
-n2095,Rational point,rational-point.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Rational point,Reference entry
+n2095,Rational point,rational-point.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Rational point,Article
 n2096,Height function,height-function.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Height function,Reference entry
 n2097,Arakelov theory,arakelov-theory.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Arakelov theory,Reference entry
 n2098,Mordell–Weil theorem,mordellweil-theorem--arithmetic-geometry.html,Mathematics > Pure Mathematics > Geometry > Arithmetic geometry > Mordell–Weil theorem,Article
@@ -2649,31 +2649,31 @@ n2647,Euclidean algorithm,euclidean-algorithm.html,Mathematics > Pure Mathematic
 n2648,Prime number,prime-number.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number,Topic overview
 n2649,Prime factorization,prime-factorization.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Prime factorization,Reference entry
 n2650,Fundamental theorem of arithmetic,fundamental-theorem-of-arithmetic.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Fundamental theorem of arithmetic,Reference entry
-n2651,Twin prime,twin-prime.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Twin prime,Reference entry
-n2652,Mersenne prime,mersenne-prime.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Mersenne prime,Reference entry
-n2653,Sophie Germain prime,sophie-germain-prime.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Sophie Germain prime,Reference entry
+n2651,Twin prime,twin-prime.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Twin prime,Article
+n2652,Mersenne prime,mersenne-prime.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Mersenne prime,Article
+n2653,Sophie Germain prime,sophie-germain-prime.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Sophie Germain prime,Article
 n2654,Wilson's theorem,wilson-s-theorem.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime number > Wilson's theorem,Reference entry
 n2655,Greatest common divisor,greatest-common-divisor.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Greatest common divisor,Reference entry
 n2656,Least common multiple,least-common-multiple.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Least common multiple,Reference entry
 n2657,Modular arithmetic,modular-arithmetic.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Modular arithmetic,Reference entry
 n2658,Chinese remainder theorem,chinese-remainder-theorem.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Chinese remainder theorem,Reference entry
-n2659,Euler's totient function,euler-s-totient-function.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Euler's totient function,Reference entry
+n2659,Euler's totient function,euler-s-totient-function.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Euler's totient function,Article
 n2660,Fermat's little theorem,fermat-s-little-theorem.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Fermat's little theorem,Reference entry
 n2661,Quadratic residue,quadratic-residue.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Quadratic residue,Reference entry
 n2662,Prime Numbers,prime-numbers.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Prime Numbers,Reference entry
 n2663,Congruences,congruences.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Congruences,Reference entry
 n2664,Arithmetic Functions,arithmetic-functions.html,Mathematics > Pure Mathematics > Number Theory > Elementary number theory > Arithmetic Functions,Reference entry
 n2665,Prime number theory,prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory,Topic overview
-n2666,Prime number theorem,prime-number-theorem.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Prime number theorem,Reference entry
+n2666,Prime number theorem,prime-number-theorem.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Prime number theorem,Article
 n2667,Sieve of Eratosthenes,sieve-of-eratosthenes.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Sieve of Eratosthenes,Reference entry
-n2668,Twin prime,twin-prime--prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Twin prime,Reference entry
-n2669,Goldbach's conjecture,goldbach-s-conjecture.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Goldbach's conjecture,Reference entry
+n2668,Twin prime,twin-prime--prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Twin prime,Article
+n2669,Goldbach's conjecture,goldbach-s-conjecture.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Goldbach's conjecture,Article
 n2670,Dirichlet's theorem on arithmetic progressions,dirichlet-s-theorem-on-arithmetic-progressions.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Dirichlet's theorem on arithmetic progressions,Reference entry
 n2671,Bertrand's postulate,bertrand-s-postulate.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Bertrand's postulate,Reference entry
-n2672,Sophie Germain prime,sophie-germain-prime--prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Sophie Germain prime,Reference entry
-n2673,Mersenne prime,mersenne-prime--prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Mersenne prime,Reference entry
+n2672,Sophie Germain prime,sophie-germain-prime--prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Sophie Germain prime,Article
+n2673,Mersenne prime,mersenne-prime--prime-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Mersenne prime,Article
 n2674,Prime gap,prime-gap.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Prime gap,Reference entry
-n2675,Primality test,primality-test.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Primality test,Reference entry
+n2675,Primality test,primality-test.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Primality test,Article
 n2676,Prime Distribution,prime-distribution.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Prime Distribution,Reference entry
 n2677,Sieves,sieves.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Sieves,Topic overview
 n2678,Brun Sieve,brun-sieve.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Sieves > Brun Sieve,Reference entry
@@ -2681,21 +2681,21 @@ n2679,Large Sieve,large-sieve.html,Mathematics > Pure Mathematics > Number Theor
 n2680,Prime Gaps,prime-gaps.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Prime Gaps,Reference entry
 n2681,Primes In Progressions,primes-in-progressions.html,Mathematics > Pure Mathematics > Number Theory > Prime number theory > Primes In Progressions,Reference entry
 n2682,Analytic number theory,analytic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory,Topic overview
-n2683,Riemann zeta function,riemann-zeta-function--analytic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function,Topic overview
-n2684,Euler product,euler-product.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Euler product,Reference entry
+n2683,Riemann zeta function,riemann-zeta-function--analytic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function,Article
+n2684,Euler product,euler-product.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Euler product,Article
 n2685,Riemann hypothesis,riemann-hypothesis.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Riemann hypothesis,Reference entry
 n2686,Critical strip,critical-strip.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Critical strip,Reference entry
 n2687,Functional equation (L-function),functional-equation-l-function.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Functional equation (L-function),Reference entry
 n2688,Zeta function regularization,zeta-function-regularization.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Zeta function regularization,Reference entry
-n2689,Analytic continuation,analytic-continuation--riemann-zeta-function.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Analytic continuation,Reference entry
+n2689,Analytic continuation,analytic-continuation--riemann-zeta-function.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Riemann zeta function > Analytic continuation,Article
 n2690,Dirichlet L-function,dirichlet-l-function.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Dirichlet L-function,Reference entry
-n2691,Prime number theorem,prime-number-theorem--analytic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Prime number theorem,Reference entry
+n2691,Prime number theorem,prime-number-theorem--analytic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Prime number theorem,Article
 n2692,Explicit formulae for L-functions,explicit-formulae-for-l-functions.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Explicit formulae for L-functions,Reference entry
 n2693,Tauberian theorem,tauberian-theorem.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Tauberian theorem,Reference entry
-n2694,Sieve theory,sieve-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Sieve theory,Reference entry
+n2694,Sieve theory,sieve-theory.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Sieve theory,Article
 n2695,Circle method,circle-method.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Circle method,Reference entry
 n2696,Exponential sum,exponential-sum.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Exponential sum,Reference entry
-n2697,Arithmetic function,arithmetic-function.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Arithmetic function,Reference entry
+n2697,Arithmetic function,arithmetic-function.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Arithmetic function,Article
 n2698,Zero-free region,zero-free-region.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Zero-free region,Reference entry
 n2699,Dirichlet Series,dirichlet-series.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > Dirichlet Series,Reference entry
 n2700,L Functions,l-functions.html,Mathematics > Pure Mathematics > Number Theory > Analytic number theory > L Functions,Reference entry
@@ -2710,7 +2710,7 @@ n2708,Unit group,unit-group.html,Mathematics > Pure Mathematics > Number Theory 
 n2709,Dedekind domain,dedekind-domain.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Dedekind domain,Reference entry
 n2710,Ramification (mathematics),ramification-mathematics.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Ramification (mathematics),Reference entry
 n2711,Local field,local-field.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Local field,Reference entry
-n2712,Algebraic number,algebraic-number.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Algebraic number,Reference entry
+n2712,Algebraic number,algebraic-number.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Algebraic number,Article
 n2713,Algebraic Number Fields,algebraic-number-fields.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Algebraic Number Fields,Reference entry
 n2714,Rings Of Integers,rings-of-integers.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Rings Of Integers,Reference entry
 n2715,Ideal Class Groups,ideal-class-groups.html,Mathematics > Pure Mathematics > Number Theory > Algebraic number theory > Ideal Class Groups,Reference entry
@@ -2748,9 +2748,9 @@ n2746,Khintchine's theorem,khintchine-s-theorem.html,Mathematics > Pure Mathemat
 n2747,Simultaneous Diophantine approximation,simultaneous-diophantine-approximation.html,Mathematics > Pure Mathematics > Number Theory > Diophantine approximation > Simultaneous Diophantine approximation,Reference entry
 n2748,Markov spectrum,markov-spectrum.html,Mathematics > Pure Mathematics > Number Theory > Diophantine approximation > Markov spectrum,Reference entry
 n2749,Badly approximable number,badly-approximable-number.html,Mathematics > Pure Mathematics > Number Theory > Diophantine approximation > Badly approximable number,Reference entry
-n2750,Transcendental number,transcendental-number.html,Mathematics > Pure Mathematics > Number Theory > Diophantine approximation > Transcendental number,Reference entry
+n2750,Transcendental number,transcendental-number.html,Mathematics > Pure Mathematics > Number Theory > Diophantine approximation > Transcendental number,Article
 n2751,Arithmetic geometry,arithmetic-geometry--number-theory.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic geometry,Article
-n2752,Rational point,rational-point--arithmetic-geometry.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic geometry > Rational point,Reference entry
+n2752,Rational point,rational-point--arithmetic-geometry.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic geometry > Rational point,Article
 n2753,Elliptic curve,elliptic-curve--arithmetic-geometry.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic geometry > Elliptic curve,Article
 n2754,Group law on an elliptic curve,group-law-on-an-elliptic-curve--elliptic-curve.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic geometry > Elliptic curve > Group law on an elliptic curve,Article
 n2755,Mordell–Weil theorem,mordellweil-theorem--elliptic-curve.html,Mathematics > Pure Mathematics > Number Theory > Arithmetic geometry > Elliptic curve > Mordell–Weil theorem,Article
@@ -2787,7 +2787,7 @@ n2785,Complex multiplication,complex-multiplication.html,Mathematics > Pure Math
 n2786,Isogeny,isogeny--elliptic-curves-and-abelian-varieties.html,Mathematics > Pure Mathematics > Number Theory > Elliptic curves and abelian varieties > Isogeny,Article
 n2787,Abelian variety,abelian-variety--elliptic-curves-and-abelian-varieties.html,Mathematics > Pure Mathematics > Number Theory > Elliptic curves and abelian varieties > Abelian variety,Article
 n2788,Tate–Shafarevich group,tateshafarevich-group.html,Mathematics > Pure Mathematics > Number Theory > Elliptic curves and abelian varieties > Tate–Shafarevich group,Reference entry
-n2789,L-function,l-function.html,Mathematics > Pure Mathematics > Number Theory > Elliptic curves and abelian varieties > L-function,Reference entry
+n2789,L-function,l-function.html,Mathematics > Pure Mathematics > Number Theory > Elliptic curves and abelian varieties > L-function,Article
 n2790,Modular forms,modular-forms.html,Mathematics > Pure Mathematics > Number Theory > Modular forms,Topic overview
 n2791,Modular form,modular-form.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form,Topic overview
 n2792,Hecke operator,hecke-operator.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form > Hecke operator,Article
@@ -2795,7 +2795,7 @@ n2793,Cusp form,cusp-form.html,Mathematics > Pure Mathematics > Number Theory > 
 n2794,q-expansion,q-expansion.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form > q-expansion,Article
 n2795,Modular curve,modular-curve.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form > Modular curve,Article
 n2796,Eisenstein series,eisenstein-series.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form > Eisenstein series,Article
-n2797,L-function,l-function--modular-form.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form > L-function,Reference entry
+n2797,L-function,l-function--modular-form.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Modular form > L-function,Article
 n2798,Cusp form,cusp-form--modular-forms.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Cusp form,Article
 n2799,Eisenstein series,eisenstein-series--modular-forms.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Eisenstein series,Article
 n2800,Hecke operator,hecke-operator--modular-forms.html,Mathematics > Pure Mathematics > Number Theory > Modular forms > Hecke operator,Article
@@ -2812,7 +2812,7 @@ n2810,Langlands program,langlands-program.html,Mathematics > Pure Mathematics > 
 n2811,Adelic algebraic group,adelic-algebraic-group.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Adelic algebraic group,Reference entry
 n2812,Hecke algebra,hecke-algebra--automorphic-forms.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Hecke algebra,Reference entry
 n2813,Eisenstein series,eisenstein-series--automorphic-forms.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Eisenstein series,Article
-n2814,L-function,l-function--automorphic-forms.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > L-function,Reference entry
+n2814,L-function,l-function--automorphic-forms.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > L-function,Article
 n2815,Trace formula,trace-formula.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Trace formula,Reference entry
 n2816,Maass form,maass-form.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Maass form,Reference entry
 n2817,Modular form,modular-form--automorphic-forms.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Modular form,Topic overview
@@ -2821,7 +2821,7 @@ n2819,Cusp form,cusp-form--modular-form.html,Mathematics > Pure Mathematics > Nu
 n2820,q-expansion,q-expansion--modular-form.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Modular form > q-expansion,Article
 n2821,Modular curve,modular-curve--modular-form.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Modular form > Modular curve,Article
 n2822,Eisenstein series,eisenstein-series--modular-form.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Modular form > Eisenstein series,Article
-n2823,L-function,l-function--modular-form-2.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Modular form > L-function,Reference entry
+n2823,L-function,l-function--modular-form-2.html,Mathematics > Pure Mathematics > Number Theory > Automorphic forms > Modular form > L-function,Article
 n2824,p-adic number theory,p-adic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > p-adic number theory,Topic overview
 n2825,p-adic number,p-adic-number.html,Mathematics > Pure Mathematics > Number Theory > p-adic number theory > p-adic number,Reference entry
 n2826,p-adic analysis,p-adic-analysis.html,Mathematics > Pure Mathematics > Number Theory > p-adic number theory > p-adic analysis,Reference entry
@@ -2848,7 +2848,7 @@ n2846,Chebotarev's density theorem,chebotarev-s-density-theorem.html,Mathematics
 n2847,Reciprocity law,reciprocity-law.html,Mathematics > Pure Mathematics > Number Theory > Algebraic and local class field theory > Reciprocity law,Reference entry
 n2848,Adèle ring,adele-ring.html,Mathematics > Pure Mathematics > Number Theory > Algebraic and local class field theory > Adèle ring,Reference entry
 n2849,Sieve methods,sieve-methods.html,Mathematics > Pure Mathematics > Number Theory > Sieve methods,Topic overview
-n2850,Sieve theory,sieve-theory--sieve-methods.html,Mathematics > Pure Mathematics > Number Theory > Sieve methods > Sieve theory,Reference entry
+n2850,Sieve theory,sieve-theory--sieve-methods.html,Mathematics > Pure Mathematics > Number Theory > Sieve methods > Sieve theory,Article
 n2851,Brun's sieve,brun-s-sieve.html,Mathematics > Pure Mathematics > Number Theory > Sieve methods > Brun's sieve,Reference entry
 n2852,Selberg sieve,selberg-sieve.html,Mathematics > Pure Mathematics > Number Theory > Sieve methods > Selberg sieve,Reference entry
 n2853,Large sieve,large-sieve--sieve-methods.html,Mathematics > Pure Mathematics > Number Theory > Sieve methods > Large sieve,Reference entry
@@ -2861,7 +2861,7 @@ n2859,Smooth number,smooth-number.html,Mathematics > Pure Mathematics > Number T
 n2860,Additive number theory,additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory,Topic overview
 n2861,Additive number theory,additive-number-theory--additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Additive number theory,Reference entry
 n2862,Waring's problem,waring-s-problem.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Waring's problem,Reference entry
-n2863,Goldbach's conjecture,goldbach-s-conjecture--additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Goldbach's conjecture,Reference entry
+n2863,Goldbach's conjecture,goldbach-s-conjecture--additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Goldbach's conjecture,Article
 n2864,Sumset,sumset.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Sumset,Reference entry
 n2865,Schnirelmann density,schnirelmann-density.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Schnirelmann density,Reference entry
 n2866,Cauchy–Davenport theorem,cauchydavenport-theorem.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Cauchy–Davenport theorem,Reference entry
@@ -2876,33 +2876,33 @@ n2874,Zero Sum Problems,zero-sum-problems.html,Mathematics > Pure Mathematics > 
 n2875,Additive Combinatorics,additive-combinatorics--additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Additive Combinatorics,Article
 n2876,Multiplicative number theory,multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory,Topic overview
 n2877,Multiplicative function,multiplicative-function.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Multiplicative function,Reference entry
-n2878,Euler product,euler-product--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Euler product,Reference entry
+n2878,Euler product,euler-product--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Euler product,Article
 n2879,Möbius function,mobius-function.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Möbius function,Reference entry
 n2880,Dirichlet convolution,dirichlet-convolution.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Dirichlet convolution,Reference entry
 n2881,Divisor function,divisor-function.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Divisor function,Reference entry
-n2882,Euler's totient function,euler-s-totient-function--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Euler's totient function,Reference entry
-n2883,Arithmetic function,arithmetic-function--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Arithmetic function,Reference entry
+n2882,Euler's totient function,euler-s-totient-function--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Euler's totient function,Article
+n2883,Arithmetic function,arithmetic-function--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Arithmetic function,Article
 n2884,Dirichlet series,dirichlet-series--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Dirichlet series,Reference entry
 n2885,Average order of an arithmetic function,average-order-of-an-arithmetic-function.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Average order of an arithmetic function,Reference entry
 n2886,Liouville function,liouville-function.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Liouville function,Reference entry
 n2887,Computational number theory,computational-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory,Topic overview
-n2888,Integer factorization,integer-factorization.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Integer factorization,Reference entry
+n2888,Integer factorization,integer-factorization.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Integer factorization,Article
 n2889,Quadratic sieve,quadratic-sieve.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Quadratic sieve,Reference entry
 n2890,General number field sieve,general-number-field-sieve.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > General number field sieve,Reference entry
 n2891,Lenstra elliptic-curve factorization,lenstra-elliptic-curve-factorization.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Lenstra elliptic-curve factorization,Reference entry
 n2892,Miller–Rabin primality test,millerrabin-primality-test.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Miller–Rabin primality test,Reference entry
 n2893,AKS primality test,aks-primality-test.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > AKS primality test,Reference entry
-n2894,Discrete logarithm,discrete-logarithm.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Discrete logarithm,Reference entry
+n2894,Discrete logarithm,discrete-logarithm.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Discrete logarithm,Article
 n2895,Continued fraction algorithm,continued-fraction-algorithm.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Continued fraction algorithm,Reference entry
-n2896,Modular exponentiation,modular-exponentiation.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Modular exponentiation,Reference entry
+n2896,Modular exponentiation,modular-exponentiation.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Modular exponentiation,Article
 n2897,Fast Fourier transform,fast-fourier-transform.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Fast Fourier transform,Reference entry
 n2898,Primality Testing,primality-testing.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Primality Testing,Reference entry
 n2899,Discrete Logarithms,discrete-logarithms.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Discrete Logarithms,Reference entry
 n2900,Computational Modular Forms,computational-modular-forms.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Computational Modular Forms,Reference entry
 n2901,Diophantine Algorithms,diophantine-algorithms.html,Mathematics > Pure Mathematics > Number Theory > Computational number theory > Diophantine Algorithms,Reference entry
 n2902,Transcendence theory,transcendence-theory.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory,Topic overview
-n2903,Transcendental number,transcendental-number--transcendence-theory.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Transcendental number,Reference entry
-n2904,Algebraic number,algebraic-number--transcendence-theory.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Algebraic number,Reference entry
+n2903,Transcendental number,transcendental-number--transcendence-theory.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Transcendental number,Article
+n2904,Algebraic number,algebraic-number--transcendence-theory.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Algebraic number,Article
 n2905,Lindemann–Weierstrass theorem,lindemannweierstrass-theorem.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Lindemann–Weierstrass theorem,Reference entry
 n2906,Gelfond–Schneider theorem,gelfondschneider-theorem.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Gelfond–Schneider theorem,Reference entry
 n2907,Baker's theorem,baker-s-theorem.html,Mathematics > Pure Mathematics > Number Theory > Transcendence theory > Baker's theorem,Reference entry
@@ -2926,10 +2926,10 @@ n2924,Cryptographic number theory,cryptographic-number-theory.html,Mathematics >
 n2925,RSA (cryptosystem),rsa-cryptosystem.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > RSA (cryptosystem),Reference entry
 n2926,Diffie–Hellman key exchange,diffiehellman-key-exchange.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Diffie–Hellman key exchange,Reference entry
 n2927,Elliptic curve cryptography,elliptic-curve-cryptography--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Elliptic curve cryptography,Article
-n2928,Discrete logarithm,discrete-logarithm--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Discrete logarithm,Reference entry
-n2929,Modular exponentiation,modular-exponentiation--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Modular exponentiation,Reference entry
-n2930,Primality test,primality-test--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Primality test,Reference entry
-n2931,Integer factorization,integer-factorization--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Integer factorization,Reference entry
+n2928,Discrete logarithm,discrete-logarithm--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Discrete logarithm,Article
+n2929,Modular exponentiation,modular-exponentiation--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Modular exponentiation,Article
+n2930,Primality test,primality-test--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Primality test,Article
+n2931,Integer factorization,integer-factorization--cryptographic-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Integer factorization,Article
 n2932,Quadratic residuosity problem,quadratic-residuosity-problem.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Quadratic residuosity problem,Reference entry
 n2933,Lattice-based cryptography,lattice-based-cryptography.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Lattice-based cryptography,Reference entry
 n2934,Number-theoretic transform,number-theoretic-transform.html,Mathematics > Pure Mathematics > Number Theory > Cryptographic number theory > Number-theoretic transform,Reference entry
