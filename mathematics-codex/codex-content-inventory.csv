@@ -452,7 +452,7 @@ n0450,Complete graph,complete-graph--turan-s-theorem.html,Mathematics > Pure Mat
 n0451,Clique (graph theory),clique-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán's theorem > Clique (graph theory),Article
 n0452,Extremal graph theory,extremal-graph-theory--turan-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán's theorem > Extremal graph theory,Article
 n0453,Mantel's theorem,mantel-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán's theorem > Mantel's theorem,Article
-n0454,Erdős–Stone theorem,erdosstone-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán's theorem > Erdős–Stone theorem,Reference entry
+n0454,Erdős–Stone theorem,erdosstone-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán's theorem > Erdős–Stone theorem,Article
 n0455,Turán graph,turan-graph--extremal-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Turán graph,Article
 n0456,Ramsey's theorem,ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem,Article
 n0457,Infinite Ramsey theorem,infinite-ramsey-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Infinite Ramsey theorem,Article
@@ -461,7 +461,7 @@ n0459,Ramsey number,ramsey-number.html,Mathematics > Pure Mathematics > Combinat
 n0460,Ramsey theory,ramsey-theory--ramsey-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Ramsey theory,Article
 n0461,Paris–Harrington theorem,parisharrington-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Paris–Harrington theorem,Reference entry
 n0462,Canonical Ramsey theorem,canonical-ramsey-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Ramsey's theorem > Canonical Ramsey theorem,Article
-n0463,Erdős–Stone theorem,erdosstone-theorem--extremal-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Erdős–Stone theorem,Reference entry
+n0463,Erdős–Stone theorem,erdosstone-theorem--extremal-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Erdős–Stone theorem,Article
 n0464,Mantel's theorem,mantel-s-theorem--extremal-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Mantel's theorem,Article
 n0465,Zarankiewicz problem,zarankiewicz-problem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Zarankiewicz problem,Reference entry
 n0466,Extremal combinatorics,extremal-combinatorics--extremal-graph-theory.html,Mathematics > Pure Mathematics > Combinatorics > Extremal graph theory > Extremal combinatorics,Article
@@ -586,14 +586,14 @@ n0584,Matroid duality,matroid-duality--matroid.html,Mathematics > Pure Mathemati
 n0585,Matroid intersection,matroid-intersection--matroid.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Fano plane > Matroid > Matroid intersection,Article
 n0586,Matroid minor,matroid-minor--matroid.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Fano plane > Matroid > Matroid minor,Article
 n0587,Finite affine plane,finite-affine-plane.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Finite affine plane,Article
-n0588,Generalized quadrangle,generalized-quadrangle.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Generalized quadrangle,Reference entry
+n0588,Generalized quadrangle,generalized-quadrangle.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Generalized quadrangle,Article
 n0589,Partial geometry,partial-geometry.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Partial geometry,Reference entry
 n0590,Symmetric design,symmetric-design--finite-incidence-structures.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Symmetric design,Article
 n0591,Fisher's inequality,fisher-s-inequality--finite-incidence-structures.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Fisher's inequality,Article
 n0592,Bruck–Ryser–Chowla theorem,bruckryserchowla-theorem--finite-incidence-structures.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Bruck–Ryser–Chowla theorem,Article
 n0593,Projective plane,projective-plane--finite-incidence-structures.html,Mathematics > Pure Mathematics > Combinatorics > Finite incidence structures > Projective plane,Article
-n0594,Coding theory,coding-theory.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory,Topic overview
-n0595,Coding theory,coding-theory--coding-theory.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory > Coding theory,Reference entry
+n0594,Coding theory,coding-theory.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory,Article
+n0595,Coding theory,coding-theory--coding-theory.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory > Coding theory,Article
 n0596,Error correction code,error-correction-code.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory > Error correction code,Reference entry
 n0597,Linear code,linear-code.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory > Linear code,Reference entry
 n0598,Hamming code,hamming-code.html,Mathematics > Pure Mathematics > Combinatorics > Coding theory > Hamming code,Reference entry
@@ -652,7 +652,7 @@ n0650,First moment method,first-moment-method.html,Mathematics > Pure Mathematic
 n0651,Second moment method,second-moment-method.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Second moment method,Article
 n0652,Random graph,random-graph.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Random graph,Article
 n0653,Erdős–Rényi model,erdosrenyi-model.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Erdős–Rényi model,Article
-n0654,Concentration inequality,concentration-inequality.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Concentration inequality,Reference entry
+n0654,Concentration inequality,concentration-inequality.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Concentration inequality,Article
 n0655,Random hypergraph,random-hypergraph.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Random hypergraph,Reference entry
 n0656,Janson inequality,janson-inequality.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Janson inequality,Reference entry
 n0657,Entropy method,entropy-method.html,Mathematics > Pure Mathematics > Combinatorics > Probabilistic combinatorics > Entropy method,Reference entry
@@ -685,7 +685,7 @@ n0683,Hitting set,hitting-set--set-cover-problem-3.html,Mathematics > Pure Mathe
 n0684,Traveling salesman problem,traveling-salesman-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Traveling salesman problem,Reference entry
 n0685,Knapsack problem,knapsack-problem--combinatorial-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Knapsack problem,Article
 n0686,Maximum cut,maximum-cut.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Maximum cut,Reference entry
-n0687,Assignment problem,assignment-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Assignment problem,Reference entry
+n0687,Assignment problem,assignment-problem.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Assignment problem,Article
 n0688,Branch and bound,branch-and-bound--combinatorial-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Branch and bound,Article
 n0689,Constraint programming,constraint-programming--combinatorial-optimization.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Constraint programming,Article
 n0690,Metaheuristic,metaheuristic.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Metaheuristic,Article
@@ -699,8 +699,8 @@ n0697,Traveling Salesperson Problem,traveling-salesperson-problem.html,Mathemati
 n0698,Metaheuristics,metaheuristics.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Metaheuristics,Article
 n0699,Simulated Annealing,simulated-annealing--metaheuristics.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Metaheuristics > Simulated Annealing,Article
 n0700,Tabu Search,tabu-search--metaheuristics.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorial optimization > Metaheuristics > Tabu Search,Article
-n0701,Algebraic combinatorics,algebraic-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics,Topic overview
-n0702,Algebraic combinatorics,algebraic-combinatorics--algebraic-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics > Algebraic combinatorics,Reference entry
+n0701,Algebraic combinatorics,algebraic-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics,Article
+n0702,Algebraic combinatorics,algebraic-combinatorics--algebraic-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics > Algebraic combinatorics,Article
 n0703,Young tableau,young-tableau.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics > Young tableau,Reference entry
 n0704,Symmetric function,symmetric-function.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics > Symmetric function,Reference entry
 n0705,Schur polynomial,schur-polynomial.html,Mathematics > Pure Mathematics > Combinatorics > Algebraic combinatorics > Schur polynomial,Reference entry
@@ -721,13 +721,13 @@ n0719,Dilworth's theorem,dilworth-s-theorem.html,Mathematics > Pure Mathematics 
 n0720,Sperner's theorem,sperner-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Sperner's theorem,Article
 n0721,Order ideal,order-ideal.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Order ideal,Reference entry
 n0722,Möbius function (combinatorics),mobius-function-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Möbius function (combinatorics),Reference entry
-n0723,Distributive lattice,distributive-lattice.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Distributive lattice,Reference entry
+n0723,Distributive lattice,distributive-lattice.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Distributive lattice,Article
 n0724,Incidence algebra,incidence-algebra.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Incidence algebra,Reference entry
 n0725,Order polynomial,order-polynomial.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Order polynomial,Reference entry
 n0726,Linear extension,linear-extension.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Linear extension,Reference entry
 n0727,Dedekind number,dedekind-number.html,Mathematics > Pure Mathematics > Combinatorics > Posets and lattice combinatorics > Dedekind number,Reference entry
-n0728,Combinatorics on words,combinatorics-on-words.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words,Topic overview
-n0729,Combinatorics on words,combinatorics-on-words--combinatorics-on-words.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words > Combinatorics on words,Reference entry
+n0728,Combinatorics on words,combinatorics-on-words.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words,Article
+n0729,Combinatorics on words,combinatorics-on-words--combinatorics-on-words.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words > Combinatorics on words,Article
 n0730,Formal language,formal-language.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words > Formal language,Reference entry
 n0731,De Bruijn sequence,de-bruijn-sequence.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words > De Bruijn sequence,Reference entry
 n0732,Thue–Morse sequence,thuemorse-sequence.html,Mathematics > Pure Mathematics > Combinatorics > Combinatorics on words > Thue–Morse sequence,Reference entry
@@ -741,8 +741,8 @@ n0739,Discrete probability and random structures,discrete-probability-and-random
 n0740,Random graph,random-graph--discrete-probability-and-random-structures.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Random graph,Article
 n0741,Random permutation,random-permutation.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Random permutation,Reference entry
 n0742,Random tree,random-tree.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Random tree,Reference entry
-n0743,Percolation theory,percolation-theory.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Percolation theory,Reference entry
-n0744,Branching process,branching-process.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Branching process,Reference entry
+n0743,Percolation theory,percolation-theory.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Percolation theory,Article
+n0744,Branching process,branching-process.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Branching process,Article
 n0745,Random walk,random-walk.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Random walk,Article
 n0746,Random matrix,random-matrix.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Random matrix,Reference entry
 n0747,Random geometric graph,random-geometric-graph.html,Mathematics > Pure Mathematics > Combinatorics > Discrete probability and random structures > Random geometric graph,Reference entry
@@ -755,7 +755,7 @@ n0753,Sperner's theorem,sperner-s-theorem--extremal-set-theory-and-geometry.html
 n0754,Sunflower lemma,sunflower-lemma.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Sunflower lemma,Reference entry
 n0755,VC dimension,vc-dimension.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > VC dimension,Reference entry
 n0756,Shattering (mathematics),shattering-mathematics.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Shattering (mathematics),Reference entry
-n0757,Helly's theorem,helly-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Helly's theorem,Reference entry
+n0757,Helly's theorem,helly-s-theorem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Helly's theorem,Article
 n0758,Geometric transversal,geometric-transversal.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Geometric transversal,Reference entry
 n0759,Incidence geometry,incidence-geometry--extremal-set-theory-and-geometry.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Incidence geometry,Article
 n0760,Unit distance problem,unit-distance-problem.html,Mathematics > Pure Mathematics > Combinatorics > Extremal set theory and geometry > Unit distance problem,Reference entry
@@ -796,7 +796,7 @@ n0794,Cyclic Codes,cyclic-codes.html,Mathematics > Pure Mathematics > Combinator
 n0795,Finite Posets,finite-posets.html,Mathematics > Pure Mathematics > Combinatorics > Coding And Finite Structures > Finite Posets,Article
 n0796,Combinatorial Games,combinatorial-games.html,Mathematics > Pure Mathematics > Combinatorics > Coding And Finite Structures > Combinatorial Games,Reference entry
 n0797,Advanced Combinatorics,advanced-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics,Topic overview
-n0798,Additive Combinatorics,additive-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Additive Combinatorics,Reference entry
+n0798,Additive Combinatorics,additive-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Additive Combinatorics,Article
 n0799,Topological Combinatorics,topological-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Topological Combinatorics,Reference entry
 n0800,Combinatorial Species,combinatorial-species.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Combinatorial Species,Reference entry
 n0801,Asymptotic Combinatorics,asymptotic-combinatorics.html,Mathematics > Pure Mathematics > Combinatorics > Advanced Combinatorics > Asymptotic Combinatorics,Reference entry
@@ -941,24 +941,24 @@ n0939,Reflection principle (Wiener process),reflection-principle-wiener-process.
 n0940,Brownian local time,brownian-local-time.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian local time,Reference entry
 n0941,Brownian excursion,brownian-excursion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian excursion,Reference entry
 n0942,Stochastic calculus,stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Stochastic calculus,Article
-n0943,Stopping time,stopping-time--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Stopping time,Reference entry
-n0944,Donsker's theorem,donsker-s-theorem--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Donsker's theorem,Reference entry
+n0943,Stopping time,stopping-time--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Stopping time,Article
+n0944,Donsker's theorem,donsker-s-theorem--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Donsker's theorem,Article
 n0945,Fractional Brownian motion,fractional-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Fractional Brownian motion,Reference entry
 n0946,Stochastic calculus,stochastic-calculus--probability.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus,Article
 n0947,Itô calculus,ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus,Topic overview
-n0948,Itô's lemma,ito-s-lemma.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô's lemma,Reference entry
-n0949,Itô integral,ito-integral.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô integral,Reference entry
-n0950,Stratonovich integral,stratonovich-integral.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Stratonovich integral,Reference entry
-n0951,Girsanov theorem,girsanov-theorem.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Girsanov theorem,Reference entry
+n0948,Itô's lemma,ito-s-lemma.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô's lemma,Article
+n0949,Itô integral,ito-integral.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô integral,Article
+n0950,Stratonovich integral,stratonovich-integral.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Stratonovich integral,Article
+n0951,Girsanov theorem,girsanov-theorem.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Girsanov theorem,Article
 n0952,Stochastic differential equation,stochastic-differential-equation--ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Stochastic differential equation,Article
-n0953,Feynman–Kac formula,feynmankac-formula.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Feynman–Kac formula,Reference entry
-n0954,Itô's lemma,ito-s-lemma--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô's lemma,Reference entry
-n0955,Itô integral,ito-integral--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô integral,Reference entry
-n0956,Stratonovich integral,stratonovich-integral--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stratonovich integral,Reference entry
+n0953,Feynman–Kac formula,feynmankac-formula.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Feynman–Kac formula,Article
+n0954,Itô's lemma,ito-s-lemma--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô's lemma,Article
+n0955,Itô integral,ito-integral--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô integral,Article
+n0956,Stratonovich integral,stratonovich-integral--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stratonovich integral,Article
 n0957,Stochastic differential equation,stochastic-differential-equation--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stochastic differential equation,Article
 n0958,Itô isometry,ito-isometry.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô isometry,Reference entry
-n0959,Girsanov theorem,girsanov-theorem--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Girsanov theorem,Reference entry
-n0960,Feynman–Kac formula,feynmankac-formula--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Feynman–Kac formula,Reference entry
+n0959,Girsanov theorem,girsanov-theorem--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Girsanov theorem,Article
+n0960,Feynman–Kac formula,feynmankac-formula--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Feynman–Kac formula,Article
 n0961,Malliavin calculus,malliavin-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Malliavin calculus,Reference entry
 n0962,Stochastic flow,stochastic-flow.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stochastic flow,Reference entry
 n0963,Stochastic differential equations,stochastic-differential-equations.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations,Article
@@ -1007,7 +1007,7 @@ n1005,Self-avoiding walk,self-avoiding-walk.html,Mathematics > Pure Mathematics 
 n1006,Loop-erased random walk,loop-erased-random-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Loop-erased random walk,Article
 n1007,Brownian motion,brownian-motion--random-walks.html,Mathematics > Pure Mathematics > Probability > Random walks > Brownian motion,Article
 n1008,Percolation and interacting particles,percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles,Topic overview
-n1009,Percolation theory,percolation-theory--percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Percolation theory,Reference entry
+n1009,Percolation theory,percolation-theory--percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Percolation theory,Article
 n1010,Bond percolation,bond-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Bond percolation,Reference entry
 n1011,Site percolation,site-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Site percolation,Reference entry
 n1012,Critical probability,critical-probability.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Critical probability,Reference entry
@@ -1018,23 +1018,23 @@ n1016,Ising model,ising-model.html,Mathematics > Pure Mathematics > Probability 
 n1017,Random-cluster model,random-cluster-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Random-cluster model,Reference entry
 n1018,Directed percolation,directed-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Directed percolation,Reference entry
 n1019,Large deviations,large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations,Topic overview
-n1020,Large deviations theory,large-deviations-theory--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Large deviations theory,Reference entry
+n1020,Large deviations theory,large-deviations-theory--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Large deviations theory,Article
 n1021,Cramér's theorem (large deviations),cramer-s-theorem-large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Cramér's theorem (large deviations),Reference entry
 n1022,Sanov's theorem,sanov-s-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Sanov's theorem,Reference entry
 n1023,Rate function,rate-function.html,Mathematics > Pure Mathematics > Probability > Large deviations > Rate function,Reference entry
 n1024,Varadhan's lemma,varadhan-s-lemma.html,Mathematics > Pure Mathematics > Probability > Large deviations > Varadhan's lemma,Reference entry
 n1025,Gärtner–Ellis theorem,gartnerellis-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Gärtner–Ellis theorem,Reference entry
 n1026,Freidlin–Wentzell theorem,freidlinwentzell-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Freidlin–Wentzell theorem,Reference entry
-n1027,Concentration inequality,concentration-inequality--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Concentration inequality,Reference entry
-n1028,Chernoff bound,chernoff-bound.html,Mathematics > Pure Mathematics > Probability > Large deviations > Chernoff bound,Reference entry
+n1027,Concentration inequality,concentration-inequality--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Concentration inequality,Article
+n1028,Chernoff bound,chernoff-bound.html,Mathematics > Pure Mathematics > Probability > Large deviations > Chernoff bound,Article
 n1029,Entropy method,entropy-method--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Entropy method,Reference entry
-n1030,Concentration of measure,concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure,Topic overview
-n1031,Concentration of measure,concentration-of-measure--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Concentration of measure,Reference entry
+n1030,Concentration of measure,concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure,Article
+n1031,Concentration of measure,concentration-of-measure--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Concentration of measure,Article
 n1032,Hoeffding's inequality,hoeffding-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Hoeffding's inequality,Reference entry
 n1033,Azuma's inequality,azuma-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Azuma's inequality,Reference entry
 n1034,Bernstein inequality,bernstein-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Bernstein inequality,Reference entry
 n1035,McDiarmid's inequality,mcdiarmid-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > McDiarmid's inequality,Reference entry
-n1036,Chernoff bound,chernoff-bound--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Chernoff bound,Reference entry
+n1036,Chernoff bound,chernoff-bound--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Chernoff bound,Article
 n1037,Talagrand's concentration inequality,talagrand-s-concentration-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Talagrand's concentration inequality,Reference entry
 n1038,Gaussian concentration inequality,gaussian-concentration-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Gaussian concentration inequality,Reference entry
 n1039,Logarithmic Sobolev inequality,logarithmic-sobolev-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Logarithmic Sobolev inequality,Reference entry
@@ -1062,14 +1062,14 @@ n1060,Operator-valued free probability,operator-valued-free-probability.html,Mat
 n1061,Quantum stochastic calculus,quantum-stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Quantum stochastic calculus,Reference entry
 n1062,Fock space,fock-space.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Fock space,Reference entry
 n1063,Queueing and renewal theory,queueing-and-renewal-theory.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory,Topic overview
-n1064,Queueing theory,queueing-theory.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Queueing theory,Reference entry
+n1064,Queueing theory,queueing-theory.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Queueing theory,Article
 n1065,M/M/1 queue,m-m-1-queue.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > M/M/1 queue,Reference entry
 n1066,M/M/c queue,m-m-c-queue.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > M/M/c queue,Reference entry
 n1067,Little's law,little-s-law.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Little's law,Reference entry
 n1068,Renewal theory,renewal-theory.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Renewal theory,Reference entry
 n1069,Renewal reward process,renewal-reward-process.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Renewal reward process,Reference entry
 n1070,Poisson process,poisson-process.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Poisson process,Reference entry
-n1071,Birth–death process,birthdeath-process--queueing-and-renewal-theory.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Birth–death process,Reference entry
+n1071,Birth–death process,birthdeath-process--queueing-and-renewal-theory.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Birth–death process,Article
 n1072,Kendall's notation,kendall-s-notation.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Kendall's notation,Reference entry
 n1073,Waiting time,waiting-time.html,Mathematics > Pure Mathematics > Probability > Queueing and renewal theory > Waiting time,Reference entry
 n1074,Information and entropy,information-and-entropy.html,Mathematics > Pure Mathematics > Probability > Information and entropy,Topic overview
@@ -1081,24 +1081,24 @@ n1079,Cross-entropy,cross-entropy.html,Mathematics > Pure Mathematics > Probabil
 n1080,Relative entropy,relative-entropy.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Relative entropy,Reference entry
 n1081,Shannon's source coding theorem,shannon-s-source-coding-theorem.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Shannon's source coding theorem,Reference entry
 n1082,Maximum entropy principle,maximum-entropy-principle.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Maximum entropy principle,Reference entry
-n1083,Rate–distortion theory,ratedistortion-theory.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Rate–distortion theory,Reference entry
+n1083,Rate–distortion theory,ratedistortion-theory.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Rate–distortion theory,Article
 n1084,Conditional entropy,conditional-entropy.html,Mathematics > Pure Mathematics > Probability > Information and entropy > Conditional entropy,Reference entry
 n1085,Monte Carlo and simulation,monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation,Article
-n1086,Monte Carlo method,monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method,Topic overview
+n1086,Monte Carlo method,monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method,Article
 n1087,Importance sampling,importance-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Importance sampling,Article
 n1088,Rejection sampling,rejection-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Rejection sampling,Article
 n1089,Variance reduction,variance-reduction.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Variance reduction,Article
 n1090,Markov chain Monte Carlo,markov-chain-monte-carlo--monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Markov chain Monte Carlo,Article
 n1091,Quasi-Monte Carlo method,quasi-monte-carlo-method.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Quasi-Monte Carlo method,Article
-n1092,Control variate,control-variate.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Control variate,Reference entry
+n1092,Control variate,control-variate.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Monte Carlo method > Control variate,Article
 n1093,Markov chain Monte Carlo,markov-chain-monte-carlo--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Markov chain Monte Carlo,Article
 n1094,Importance sampling,importance-sampling--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Importance sampling,Article
 n1095,Rejection sampling,rejection-sampling--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Rejection sampling,Article
 n1096,Quasi-Monte Carlo method,quasi-monte-carlo-method--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Quasi-Monte Carlo method,Article
-n1097,Sequential Monte Carlo,sequential-monte-carlo.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Sequential Monte Carlo,Reference entry
+n1097,Sequential Monte Carlo,sequential-monte-carlo.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Sequential Monte Carlo,Article
 n1098,Bootstrap particle filter,bootstrap-particle-filter.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Bootstrap particle filter,Reference entry
-n1099,Metropolis–Hastings algorithm,metropolishastings-algorithm.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Metropolis–Hastings algorithm,Reference entry
-n1100,Gibbs sampling,gibbs-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Gibbs sampling,Reference entry
+n1099,Metropolis–Hastings algorithm,metropolishastings-algorithm.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Metropolis–Hastings algorithm,Article
+n1100,Gibbs sampling,gibbs-sampling.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Gibbs sampling,Article
 n1101,Variance reduction,variance-reduction--monte-carlo-and-simulation.html,Mathematics > Pure Mathematics > Probability > Monte Carlo and simulation > Variance reduction,Article
 n1102,Random Variables,random-variables.html,Mathematics > Pure Mathematics > Probability > Random Variables,Article
 n1103,Discrete Distributions,discrete-distributions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Discrete Distributions,Article
@@ -1885,7 +1885,7 @@ n1883,Order and lattice theory,order-and-lattice-theory.html,Mathematics > Pure 
 n1884,Partially ordered set,partially-ordered-set--order-and-lattice-theory.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Partially ordered set,Article
 n1885,Lattice (order),lattice-order.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Lattice (order),Reference entry
 n1886,Boolean algebra (structure),boolean-algebra-structure.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Boolean algebra (structure),Reference entry
-n1887,Distributive lattice,distributive-lattice--order-and-lattice-theory.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Distributive lattice,Reference entry
+n1887,Distributive lattice,distributive-lattice--order-and-lattice-theory.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Distributive lattice,Article
 n1888,Complete lattice,complete-lattice.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Complete lattice,Reference entry
 n1889,Heyting algebra,heyting-algebra.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Heyting algebra,Reference entry
 n1890,Galois connection,galois-connection.html,Mathematics > Pure Mathematics > Algebra > Order and lattice theory > Galois connection,Reference entry
@@ -2120,7 +2120,7 @@ n2118,Sphere packing,sphere-packing.html,Mathematics > Pure Mathematics > Geomet
 n2119,Lattice (group),lattice-group.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Lattice (group),Reference entry
 n2120,Voronoi diagram,voronoi-diagram.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Voronoi diagram,Reference entry
 n2121,Delaunay triangulation,delaunay-triangulation.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Delaunay triangulation,Reference entry
-n2122,Helly's theorem,helly-s-theorem--discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Helly's theorem,Reference entry
+n2122,Helly's theorem,helly-s-theorem--discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Helly's theorem,Article
 n2123,Packings And Coverings,packings-and-coverings.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Packings And Coverings,Topic overview
 n2124,Sphere Packings,sphere-packings.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Packings And Coverings > Sphere Packings,Reference entry
 n2125,Tiling Problems,tiling-problems.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Packings And Coverings > Tiling Problems,Reference entry
@@ -2185,7 +2185,7 @@ n2183,Matroid duality,matroid-duality--matroid-4.html,Mathematics > Pure Mathema
 n2184,Matroid intersection,matroid-intersection--matroid-4.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Fano plane > Matroid > Matroid intersection,Article
 n2185,Matroid minor,matroid-minor--matroid-4.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Fano plane > Matroid > Matroid minor,Article
 n2186,Finite affine plane,finite-affine-plane--finite-geometry.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Finite affine plane,Article
-n2187,Generalized quadrangle,generalized-quadrangle--finite-geometry.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Generalized quadrangle,Reference entry
+n2187,Generalized quadrangle,generalized-quadrangle--finite-geometry.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Generalized quadrangle,Article
 n2188,Incidence structure,incidence-structure--finite-geometry.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Incidence structure,Article
 n2189,Blocking set,blocking-set--finite-geometry.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Blocking set,Article
 n2190,Ovoid (projective geometry),ovoid-projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Finite geometry > Ovoid (projective geometry),Reference entry
@@ -2873,7 +2873,7 @@ n2871,Sumsets,sumsets.html,Mathematics > Pure Mathematics > Number Theory > Addi
 n2872,Additive Bases,additive-bases.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Additive Bases,Reference entry
 n2873,Waring Problem,waring-problem.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Waring Problem,Reference entry
 n2874,Zero Sum Problems,zero-sum-problems.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Zero Sum Problems,Reference entry
-n2875,Additive Combinatorics,additive-combinatorics--additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Additive Combinatorics,Reference entry
+n2875,Additive Combinatorics,additive-combinatorics--additive-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Additive number theory > Additive Combinatorics,Article
 n2876,Multiplicative number theory,multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory,Topic overview
 n2877,Multiplicative function,multiplicative-function.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Multiplicative function,Reference entry
 n2878,Euler product,euler-product--multiplicative-number-theory.html,Mathematics > Pure Mathematics > Number Theory > Multiplicative number theory > Euler product,Reference entry
@@ -3693,7 +3693,7 @@ n3691,Lagrange multiplier,lagrange-multiplier--optimization.html,Mathematics > A
 n3692,Combinatorial and heuristic optimization,combinatorial-and-heuristic-optimization.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization,Article
 n3693,Combinatorial optimization,combinatorial-optimization--combinatorial-and-heuristic-optimization.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Combinatorial optimization,Article
 n3694,Simulated annealing,simulated-annealing--combinatorial-and-heuristic-optimization.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Simulated annealing,Article
-n3695,Metropolis–Hastings algorithm,metropolishastings-algorithm--simulated-annealing.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Simulated annealing > Metropolis–Hastings algorithm,Reference entry
+n3695,Metropolis–Hastings algorithm,metropolishastings-algorithm--simulated-annealing.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Simulated annealing > Metropolis–Hastings algorithm,Article
 n3696,Cooling schedule,cooling-schedule.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Simulated annealing > Cooling schedule,Reference entry
 n3697,Global optimization,global-optimization--simulated-annealing.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Simulated annealing > Global optimization,Article
 n3698,Metaheuristic,metaheuristic--simulated-annealing.html,Mathematics > Applied Mathematics > Combinatorial and heuristic optimization > Simulated annealing > Metaheuristic,Article
@@ -3716,11 +3716,11 @@ n3714,Greedy algorithm,greedy-algorithm--combinatorial-and-heuristic-optimizatio
 n3715,Operations research,operations-research.html,Mathematics > Applied Mathematics > Operations research,Topic overview
 n3716,Operations research,operations-research--operations-research.html,Mathematics > Applied Mathematics > Operations research > Operations research,Reference entry
 n3717,Transportation problem,transportation-problem.html,Mathematics > Applied Mathematics > Operations research > Transportation problem,Reference entry
-n3718,Assignment problem,assignment-problem--operations-research.html,Mathematics > Applied Mathematics > Operations research > Assignment problem,Reference entry
+n3718,Assignment problem,assignment-problem--operations-research.html,Mathematics > Applied Mathematics > Operations research > Assignment problem,Article
 n3719,Facility location problem,facility-location-problem.html,Mathematics > Applied Mathematics > Operations research > Facility location problem,Reference entry
 n3720,Vehicle routing problem,vehicle-routing-problem.html,Mathematics > Applied Mathematics > Operations research > Vehicle routing problem,Reference entry
 n3721,Inventory theory,inventory-theory.html,Mathematics > Applied Mathematics > Operations research > Inventory theory,Reference entry
-n3722,Queueing theory,queueing-theory--operations-research.html,Mathematics > Applied Mathematics > Operations research > Queueing theory,Reference entry
+n3722,Queueing theory,queueing-theory--operations-research.html,Mathematics > Applied Mathematics > Operations research > Queueing theory,Article
 n3723,Scheduling (production processes),scheduling-production-processes.html,Mathematics > Applied Mathematics > Operations research > Scheduling (production processes),Reference entry
 n3724,Network flow problem,network-flow-problem.html,Mathematics > Applied Mathematics > Operations research > Network flow problem,Reference entry
 n3725,Decision analysis,decision-analysis.html,Mathematics > Applied Mathematics > Operations research > Decision analysis,Reference entry
@@ -3881,7 +3881,7 @@ n3879,Shannon entropy,shannon-entropy.html,Mathematics > Applied Mathematics > I
 n3880,Channel capacity,channel-capacity.html,Mathematics > Applied Mathematics > Information theory and communications > Channel capacity,Reference entry
 n3881,Error-correcting code,error-correcting-code.html,Mathematics > Applied Mathematics > Information theory and communications > Error-correcting code,Reference entry
 n3882,Source coding,source-coding.html,Mathematics > Applied Mathematics > Information theory and communications > Source coding,Reference entry
-n3883,Rate–distortion theory,ratedistortion-theory--information-theory-and-communications.html,Mathematics > Applied Mathematics > Information theory and communications > Rate–distortion theory,Reference entry
+n3883,Rate–distortion theory,ratedistortion-theory--information-theory-and-communications.html,Mathematics > Applied Mathematics > Information theory and communications > Rate–distortion theory,Article
 n3884,Mutual information,mutual-information--information-theory-and-communications.html,Mathematics > Applied Mathematics > Information theory and communications > Mutual information,Article
 n3885,Digital signal processing,digital-signal-processing.html,Mathematics > Applied Mathematics > Information theory and communications > Digital signal processing,Reference entry
 n3886,Channel coding,channel-coding.html,Mathematics > Applied Mathematics > Information theory and communications > Channel coding,Reference entry
