@@ -897,20 +897,20 @@ n0895,Stationary Processes,stationary-processes.html,Mathematics > Pure Mathemat
 n0896,Markov chains,markov-chains.html,Mathematics > Pure Mathematics > Probability > Markov chains,Article
 n0897,Markov chain,markov-chain.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain,Article
 n0898,Transition matrix,transition-matrix.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > Transition matrix,Article
-n0899,State space,state-space.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > State space,Reference entry
+n0899,State space,state-space.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > State space,Article
 n0900,Stationary distribution,stationary-distribution.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > Stationary distribution,Article
 n0901,Absorbing Markov chain,absorbing-markov-chain.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > Absorbing Markov chain,Article
-n0902,Ergodicity,ergodicity.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > Ergodicity,Reference entry
+n0902,Ergodicity,ergodicity.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > Ergodicity,Article
 n0903,Detailed balance,detailed-balance.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain > Detailed balance,Article
 n0904,Transition matrix,transition-matrix--markov-chains.html,Mathematics > Pure Mathematics > Probability > Markov chains > Transition matrix,Article
 n0905,Stationary distribution,stationary-distribution--markov-chains.html,Mathematics > Pure Mathematics > Probability > Markov chains > Stationary distribution,Article
 n0906,Detailed balance,detailed-balance--markov-chains.html,Mathematics > Pure Mathematics > Probability > Markov chains > Detailed balance,Article
-n0907,Recurrent state,recurrent-state.html,Mathematics > Pure Mathematics > Probability > Markov chains > Recurrent state,Reference entry
+n0907,Recurrent state,recurrent-state.html,Mathematics > Pure Mathematics > Probability > Markov chains > Recurrent state,Article
 n0908,Absorbing Markov chain,absorbing-markov-chain--markov-chains.html,Mathematics > Pure Mathematics > Probability > Markov chains > Absorbing Markov chain,Article
-n0909,Ergodic Markov chain,ergodic-markov-chain.html,Mathematics > Pure Mathematics > Probability > Markov chains > Ergodic Markov chain,Reference entry
+n0909,Ergodic Markov chain,ergodic-markov-chain.html,Mathematics > Pure Mathematics > Probability > Markov chains > Ergodic Markov chain,Article
 n0910,Markov chain Monte Carlo,markov-chain-monte-carlo.html,Mathematics > Pure Mathematics > Probability > Markov chains > Markov chain Monte Carlo,Article
-n0911,Hidden Markov model,hidden-markov-model.html,Mathematics > Pure Mathematics > Probability > Markov chains > Hidden Markov model,Reference entry
-n0912,Coupling (probability),coupling-probability.html,Mathematics > Pure Mathematics > Probability > Markov chains > Coupling (probability),Reference entry
+n0911,Hidden Markov model,hidden-markov-model.html,Mathematics > Pure Mathematics > Probability > Markov chains > Hidden Markov model,Article
+n0912,Coupling (probability),coupling-probability.html,Mathematics > Pure Mathematics > Probability > Markov chains > Coupling (probability),Article
 n0913,Martingale theory,martingale-theory.html,Mathematics > Pure Mathematics > Probability > Martingale theory,Article
 n0914,Martingale (probability theory),martingale-probability-theory.html,Mathematics > Pure Mathematics > Probability > Martingale theory > Martingale (probability theory),Article
 n0915,Filtration (probability theory),filtration-probability-theory.html,Mathematics > Pure Mathematics > Probability > Martingale theory > Martingale (probability theory) > Filtration (probability theory),Article
@@ -995,16 +995,16 @@ n0993,Regularity structure,regularity-structure--stochastic-pdes.html,Mathematic
 n0994,Paracontrolled distribution,paracontrolled-distribution.html,Mathematics > Pure Mathematics > Probability > Stochastic PDEs > Paracontrolled distribution,Topic overview
 n0995,Interacting particle system,interacting-particle-system.html,Mathematics > Pure Mathematics > Probability > Stochastic PDEs > Interacting particle system,Reference entry
 n0996,Stochastic Burgers' equation,stochastic-burgers-equation--stochastic-pdes.html,Mathematics > Pure Mathematics > Probability > Stochastic PDEs > Stochastic Burgers' equation,Reference entry
-n0997,Random walks,random-walks--probability.html,Mathematics > Pure Mathematics > Probability > Random walks,Topic overview
+n0997,Random walks,random-walks--probability.html,Mathematics > Pure Mathematics > Probability > Random walks,Article
 n0998,Random walk,random-walk--random-walks.html,Mathematics > Pure Mathematics > Probability > Random walks > Random walk,Article
-n0999,Random walk on a graph,random-walk-on-a-graph.html,Mathematics > Pure Mathematics > Probability > Random walks > Random walk on a graph,Reference entry
-n1000,Simple random walk,simple-random-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Simple random walk,Reference entry
-n1001,Gambler's ruin,gambler-s-ruin.html,Mathematics > Pure Mathematics > Probability > Random walks > Gambler's ruin,Reference entry
-n1002,First passage time,first-passage-time.html,Mathematics > Pure Mathematics > Probability > Random walks > First passage time,Reference entry
-n1003,Recurrence (mathematics),recurrence-mathematics.html,Mathematics > Pure Mathematics > Probability > Random walks > Recurrence (mathematics),Reference entry
-n1004,Random walk in random environment,random-walk-in-random-environment.html,Mathematics > Pure Mathematics > Probability > Random walks > Random walk in random environment,Reference entry
-n1005,Self-avoiding walk,self-avoiding-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Self-avoiding walk,Reference entry
-n1006,Loop-erased random walk,loop-erased-random-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Loop-erased random walk,Reference entry
+n0999,Random walk on a graph,random-walk-on-a-graph.html,Mathematics > Pure Mathematics > Probability > Random walks > Random walk on a graph,Article
+n1000,Simple random walk,simple-random-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Simple random walk,Article
+n1001,Gambler's ruin,gambler-s-ruin.html,Mathematics > Pure Mathematics > Probability > Random walks > Gambler's ruin,Article
+n1002,First passage time,first-passage-time.html,Mathematics > Pure Mathematics > Probability > Random walks > First passage time,Article
+n1003,Recurrence (mathematics),recurrence-mathematics.html,Mathematics > Pure Mathematics > Probability > Random walks > Recurrence (mathematics),Article
+n1004,Random walk in random environment,random-walk-in-random-environment.html,Mathematics > Pure Mathematics > Probability > Random walks > Random walk in random environment,Article
+n1005,Self-avoiding walk,self-avoiding-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Self-avoiding walk,Article
+n1006,Loop-erased random walk,loop-erased-random-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Loop-erased random walk,Article
 n1007,Brownian motion,brownian-motion--random-walks.html,Mathematics > Pure Mathematics > Probability > Random walks > Brownian motion,Article
 n1008,Percolation and interacting particles,percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles,Topic overview
 n1009,Percolation theory,percolation-theory--percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Percolation theory,Reference entry
@@ -1108,8 +1108,8 @@ n1106,Expectation And Variance,expectation-and-variance.html,Mathematics > Pure 
 n1107,Characteristic Functions,characteristic-functions.html,Mathematics > Pure Mathematics > Probability > Random Variables > Characteristic Functions,Article
 n1108,Markov Processes,markov-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes,Article
 n1109,Markov Chains,markov-chains--markov-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains,Article
-n1110,Discrete Time Chains,discrete-time-chains.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains > Discrete Time Chains,Reference entry
-n1111,Continuous Time Chains,continuous-time-chains.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains > Continuous Time Chains,Reference entry
+n1110,Discrete Time Chains,discrete-time-chains.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains > Discrete Time Chains,Article
+n1111,Continuous Time Chains,continuous-time-chains.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Chains > Continuous Time Chains,Article
 n1112,Transition Kernels,transition-kernels.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Transition Kernels,Reference entry
 n1113,Stationary Distributions,stationary-distributions.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Stationary Distributions,Reference entry
 n1114,Ergodic Markov Processes,ergodic-markov-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Ergodic Markov Processes,Reference entry
