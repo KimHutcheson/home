@@ -279,3 +279,16 @@ and JavaScript navigation were not changed. Full graphical rendering,
 external reference availability, and live GitHub Pages deployment
 have not been independently confirmed. Top-level illustrations are
 deferred until the requested editorial increment is completed.
+
+
+## Static Mathematics Codex editorial batch 9: foundations, probability, analysis, algebra and geometry
+
+Baseline: `3deb5c5082277891a7883691c26698c8f7432809`. Expanded exactly **200** previously unfinished dedicated HTML pages, comprising 179 reference entries and 21 topic overviews, across 105 distinct subject labels. These include the 11 propositional-logic entries (n2971–n2981) and recurring subjects across combinatorics, probability and stochastic analysis, real and complex analysis, algebra, geometry, topology and number theory. Related occurrences share the mathematical core while preserving their individual taxonomy contexts, titles, URLs, breadcrumbs and navigation tails.
+
+Each page now contains original introductory exposition, a mathematical result and reasoning or a stated advanced theorem, a worked example, an accessible SVG illustration and a native displayed MathML expression with a LaTeX annotation. Suggested academic reading and original external references are retained; the bibliography is a reading guide, not an independently verified page-level citation audit. The original shared CSS and JavaScript navigation links are untouched. All 200 pages retain the original tree IDs and existing local links. No new topic nodes or files were needed because the original placeholders already occupied individual HTML routes.
+
+Current static inventory: **1,334 articles**, 278 short topic overviews, 2,373 reference entries and 24 research notes (4,009 distinct records). **2,651** reference entries and overviews remain. Of the 1,000-page editorial increment, 435 have been authored and 565 remain, assuming the continued numerical target. The separate portal inventory is unchanged.
+
+### Verification
+
+Compared all 200 source and output files. The original titles, body identifiers, heading titles, local link destinations, sidebar selectors and existing shared asset links were preserved. All 200 inserted MathML and SVG fragments passed XML parsing; MathML subscript/superscript and fraction arity and annotation grouping checks passed. Local links on changed pages were checked against the known topic registry and existing assets (4,462 local link occurrences); the full repository physical target and external link audit is not claimed. Shared navigation and tree-data JavaScript passed syntax checks; all 4,009 registry identities remain unchanged. The local browser executable was unavailable, so graphical rendering, device-specific tree interactions and live GitHub Pages deployment require subsequent verification. Independent peer review and exhaustive textbook-level proof audits remain outstanding. No protected existing articles were rewritten.
