@@ -934,16 +934,16 @@ n0932,Optional Stopping,optional-stopping.html,Mathematics > Pure Mathematics > 
 n0933,Martingale Convergence,martingale-convergence.html,Mathematics > Pure Mathematics > Probability > Martingale theory > Martingale Convergence,Article
 n0934,Doob Decomposition,doob-decomposition.html,Mathematics > Pure Mathematics > Probability > Martingale theory > Doob Decomposition,Article
 n0935,Brownian motion,brownian-motion--probability.html,Mathematics > Pure Mathematics > Probability > Brownian motion,Article
-n0936,Wiener process,wiener-process.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Wiener process,Reference entry
+n0936,Wiener process,wiener-process.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Wiener process,Article
 n0937,Brownian motion,brownian-motion--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian motion,Article
-n0938,Brownian bridge,brownian-bridge.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian bridge,Reference entry
-n0939,Reflection principle (Wiener process),reflection-principle-wiener-process.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Reflection principle (Wiener process),Reference entry
-n0940,Brownian local time,brownian-local-time.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian local time,Reference entry
-n0941,Brownian excursion,brownian-excursion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian excursion,Reference entry
+n0938,Brownian bridge,brownian-bridge.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian bridge,Article
+n0939,Reflection principle (Wiener process),reflection-principle-wiener-process.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Reflection principle (Wiener process),Article
+n0940,Brownian local time,brownian-local-time.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian local time,Article
+n0941,Brownian excursion,brownian-excursion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Brownian excursion,Article
 n0942,Stochastic calculus,stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Stochastic calculus,Article
 n0943,Stopping time,stopping-time--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Stopping time,Article
 n0944,Donsker's theorem,donsker-s-theorem--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Donsker's theorem,Article
-n0945,Fractional Brownian motion,fractional-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Fractional Brownian motion,Reference entry
+n0945,Fractional Brownian motion,fractional-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Fractional Brownian motion,Article
 n0946,Stochastic calculus,stochastic-calculus--probability.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus,Article
 n0947,Itô calculus,ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus,Topic overview
 n0948,Itô's lemma,ito-s-lemma.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô's lemma,Article
@@ -1598,7 +1598,7 @@ n1596,Eigenvalues and eigenvectors,eigenvalues-and-eigenvectors.html,Mathematics
 n1597,Determinant,determinant.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Determinant,Reference entry
 n1598,Rank (linear algebra),rank-linear-algebra.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Rank (linear algebra),Reference entry
 n1599,Jordan normal form,jordan-normal-form.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Jordan normal form,Reference entry
-n1600,Singular value decomposition,singular-value-decomposition.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Singular value decomposition,Reference entry
+n1600,Singular value decomposition,singular-value-decomposition.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Singular value decomposition,Article
 n1601,Inner product space,inner-product-space.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Inner product space,Reference entry
 n1602,Tensor product,tensor-product.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Tensor product,Reference entry
 n1603,Vector Spaces,vector-spaces.html,Mathematics > Pure Mathematics > Algebra > Linear algebra > Vector Spaces,Topic overview
@@ -1632,7 +1632,7 @@ n1630,Congruence relation,congruence-relation.html,Mathematics > Pure Mathematic
 n1631,Free object,free-object.html,Mathematics > Pure Mathematics > Algebra > Abstract algebra > Free object,Reference entry
 n1632,Quotient algebra,quotient-algebra.html,Mathematics > Pure Mathematics > Algebra > Abstract algebra > Quotient algebra,Reference entry
 n1633,Direct product,direct-product.html,Mathematics > Pure Mathematics > Algebra > Abstract algebra > Direct product,Reference entry
-n1634,Universal algebra,universal-algebra.html,Mathematics > Pure Mathematics > Algebra > Abstract algebra > Universal algebra,Reference entry
+n1634,Universal algebra,universal-algebra.html,Mathematics > Pure Mathematics > Algebra > Abstract algebra > Universal algebra,Article
 n1635,Group theory,group-theory.html,Mathematics > Pure Mathematics > Algebra > Group theory,Topic overview
 n1636,Group (mathematics),group-mathematics.html,Mathematics > Pure Mathematics > Algebra > Group theory > Group (mathematics),Topic overview
 n1637,Cyclic group,cyclic-group.html,Mathematics > Pure Mathematics > Algebra > Group theory > Group (mathematics) > Cyclic group,Reference entry
@@ -1691,21 +1691,21 @@ n1689,Ring theory,ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ri
 n1690,Ring (mathematics),ring-mathematics.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics),Topic overview
 n1691,Commutative ring,commutative-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Commutative ring,Reference entry
 n1692,Division ring,division-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Division ring,Reference entry
-n1693,Noetherian ring,noetherian-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Noetherian ring,Reference entry
-n1694,Ideal (ring theory),ideal-ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Ideal (ring theory),Reference entry
+n1693,Noetherian ring,noetherian-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Noetherian ring,Article
+n1694,Ideal (ring theory),ideal-ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Ideal (ring theory),Article
 n1695,Ring homomorphism,ring-homomorphism.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Ring homomorphism,Reference entry
-n1696,Polynomial ring,polynomial-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Polynomial ring,Reference entry
-n1697,Ideal (ring theory),ideal-ring-theory--ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ideal (ring theory),Reference entry
+n1696,Polynomial ring,polynomial-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ring (mathematics) > Polynomial ring,Article
+n1697,Ideal (ring theory),ideal-ring-theory--ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Ideal (ring theory),Article
 n1698,Quotient ring,quotient-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Quotient ring,Reference entry
 n1699,Integral domain,integral-domain.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Integral domain,Reference entry
 n1700,Principal ideal domain,principal-ideal-domain.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Principal ideal domain,Reference entry
 n1701,Unique factorization domain,unique-factorization-domain.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Unique factorization domain,Reference entry
-n1702,Polynomial ring,polynomial-ring--ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Polynomial ring,Reference entry
+n1702,Polynomial ring,polynomial-ring--ring-theory.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Polynomial ring,Article
 n1703,Jacobson radical,jacobson-radical.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Jacobson radical,Reference entry
 n1704,Noncommutative ring,noncommutative-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Noncommutative ring,Reference entry
 n1705,Artinian ring,artinian-ring.html,Mathematics > Pure Mathematics > Algebra > Ring theory > Artinian ring,Reference entry
 n1706,Commutative algebra,commutative-algebra.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra,Topic overview
-n1707,Noetherian ring,noetherian-ring--commutative-algebra.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Noetherian ring,Reference entry
+n1707,Noetherian ring,noetherian-ring--commutative-algebra.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Noetherian ring,Article
 n1708,Localization (commutative algebra),localization-commutative-algebra.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Localization (commutative algebra),Reference entry
 n1709,Krull dimension,krull-dimension.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Krull dimension,Reference entry
 n1710,Prime ideal,prime-ideal.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Prime ideal,Reference entry
@@ -1714,7 +1714,7 @@ n1712,Regular local ring,regular-local-ring.html,Mathematics > Pure Mathematics 
 n1713,Cohen–Macaulay ring,cohenmacaulay-ring.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Cohen–Macaulay ring,Reference entry
 n1714,Completion (ring theory),completion-ring-theory.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Completion (ring theory),Reference entry
 n1715,Hilbert's basis theorem,hilbert-s-basis-theorem.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Hilbert's basis theorem,Reference entry
-n1716,Gröbner basis,grobner-basis.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Gröbner basis,Reference entry
+n1716,Gröbner basis,grobner-basis.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Gröbner basis,Article
 n1717,Noetherian Rings,noetherian-rings.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Noetherian Rings,Reference entry
 n1718,Prime And Maximal Ideals,prime-and-maximal-ideals.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Prime And Maximal Ideals,Reference entry
 n1719,Localization,localization.html,Mathematics > Pure Mathematics > Algebra > Commutative algebra > Localization,Reference entry
@@ -1765,7 +1765,7 @@ n1763,Simple module,simple-module.html,Mathematics > Pure Mathematics > Algebra 
 n1764,Homological algebra,homological-algebra.html,Mathematics > Pure Mathematics > Algebra > Homological algebra,Topic overview
 n1765,Chain complex,chain-complex.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Chain complex,Reference entry
 n1766,Chain homotopy,chain-homotopy.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Chain homotopy,Reference entry
-n1767,Exact functor,exact-functor.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Exact functor,Reference entry
+n1767,Exact functor,exact-functor.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Exact functor,Article
 n1768,Derived functor,derived-functor.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Derived functor,Reference entry
 n1769,Ext functor,ext-functor.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Ext functor,Reference entry
 n1770,Tor functor,tor-functor.html,Mathematics > Pure Mathematics > Algebra > Homological algebra > Tor functor,Reference entry
@@ -1786,7 +1786,7 @@ n1784,Small category,small-category.html,Mathematics > Pure Mathematics > Algebr
 n1785,Opposite category,opposite-category.html,Mathematics > Pure Mathematics > Algebra > Category theory > Category (mathematics) > Opposite category,Reference entry
 n1786,Product category,product-category.html,Mathematics > Pure Mathematics > Algebra > Category theory > Category (mathematics) > Product category,Reference entry
 n1787,Functor category,functor-category.html,Mathematics > Pure Mathematics > Algebra > Category theory > Category (mathematics) > Functor category,Reference entry
-n1788,Natural transformation,natural-transformation.html,Mathematics > Pure Mathematics > Algebra > Category theory > Category (mathematics) > Natural transformation,Reference entry
+n1788,Natural transformation,natural-transformation.html,Mathematics > Pure Mathematics > Algebra > Category theory > Category (mathematics) > Natural transformation,Article
 n1789,Yoneda embedding,yoneda-embedding.html,Mathematics > Pure Mathematics > Algebra > Category theory > Category (mathematics) > Yoneda embedding,Reference entry
 n1790,Functor,functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor,Topic overview
 n1791,Covariant functor,covariant-functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor > Covariant functor,Reference entry
@@ -1794,8 +1794,8 @@ n1792,Contravariant functor,contravariant-functor.html,Mathematics > Pure Mathem
 n1793,Faithful functor,faithful-functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor > Faithful functor,Reference entry
 n1794,Full functor,full-functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor > Full functor,Reference entry
 n1795,Representable functor,representable-functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor > Representable functor,Reference entry
-n1796,Exact functor,exact-functor--functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor > Exact functor,Reference entry
-n1797,Natural transformation,natural-transformation--category-theory.html,Mathematics > Pure Mathematics > Algebra > Category theory > Natural transformation,Reference entry
+n1796,Exact functor,exact-functor--functor.html,Mathematics > Pure Mathematics > Algebra > Category theory > Functor > Exact functor,Article
+n1797,Natural transformation,natural-transformation--category-theory.html,Mathematics > Pure Mathematics > Algebra > Category theory > Natural transformation,Article
 n1798,Adjunction (category theory),adjunction-category-theory.html,Mathematics > Pure Mathematics > Algebra > Category theory > Adjunction (category theory),Reference entry
 n1799,Limit (category theory),limit-category-theory.html,Mathematics > Pure Mathematics > Algebra > Category theory > Limit (category theory),Reference entry
 n1800,Colimit,colimit.html,Mathematics > Pure Mathematics > Algebra > Category theory > Colimit,Reference entry
@@ -1865,8 +1865,8 @@ n1863,Leibniz algebra,leibniz-algebra.html,Mathematics > Pure Mathematics > Alge
 n1864,Vertex operator algebra,vertex-operator-algebra.html,Mathematics > Pure Mathematics > Algebra > Nonassociative algebra > Vertex operator algebra,Reference entry
 n1865,Composition algebra,composition-algebra.html,Mathematics > Pure Mathematics > Algebra > Nonassociative algebra > Composition algebra,Reference entry
 n1866,Quasigroup,quasigroup.html,Mathematics > Pure Mathematics > Algebra > Nonassociative algebra > Quasigroup,Reference entry
-n1867,Universal algebra,universal-algebra--algebra.html,Mathematics > Pure Mathematics > Algebra > Universal algebra,Topic overview
-n1868,Universal algebra,universal-algebra--universal-algebra.html,Mathematics > Pure Mathematics > Algebra > Universal algebra > Universal algebra,Reference entry
+n1867,Universal algebra,universal-algebra--algebra.html,Mathematics > Pure Mathematics > Algebra > Universal algebra,Article
+n1868,Universal algebra,universal-algebra--universal-algebra.html,Mathematics > Pure Mathematics > Algebra > Universal algebra > Universal algebra,Article
 n1869,Signature (logic),signature-logic.html,Mathematics > Pure Mathematics > Algebra > Universal algebra > Signature (logic),Reference entry
 n1870,Term algebra,term-algebra.html,Mathematics > Pure Mathematics > Algebra > Universal algebra > Term algebra,Reference entry
 n1871,Variety (universal algebra),variety-universal-algebra.html,Mathematics > Pure Mathematics > Algebra > Universal algebra > Variety (universal algebra),Reference entry
@@ -1897,7 +1897,7 @@ n1895,Computer algebra system,computer-algebra-system.html,Mathematics > Pure Ma
 n1896,Symbolic computation,symbolic-computation.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Symbolic computation,Reference entry
 n1897,Polynomial factorization,polynomial-factorization.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Polynomial factorization,Reference entry
 n1898,Buchberger's algorithm,buchberger-s-algorithm.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Buchberger's algorithm,Reference entry
-n1899,Gröbner basis,grobner-basis--computational-algebra.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Gröbner basis,Reference entry
+n1899,Gröbner basis,grobner-basis--computational-algebra.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Gröbner basis,Article
 n1900,Resultant,resultant.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Resultant,Reference entry
 n1901,Elimination theory,elimination-theory.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Elimination theory,Reference entry
 n1902,Computational group theory,computational-group-theory.html,Mathematics > Pure Mathematics > Algebra > Computational algebra > Computational group theory,Reference entry
@@ -3629,7 +3629,7 @@ n3627,Conjugate gradient method,conjugate-gradient-method.html,Mathematics > App
 n3628,Krylov subspace,krylov-subspace.html,Mathematics > Applied Mathematics > Numerical linear algebra > Krylov subspace,Reference entry
 n3629,Lanczos algorithm,lanczos-algorithm.html,Mathematics > Applied Mathematics > Numerical linear algebra > Lanczos algorithm,Reference entry
 n3630,Power iteration,power-iteration.html,Mathematics > Applied Mathematics > Numerical linear algebra > Power iteration,Reference entry
-n3631,Singular value decomposition,singular-value-decomposition--numerical-linear-algebra.html,Mathematics > Applied Mathematics > Numerical linear algebra > Singular value decomposition,Reference entry
+n3631,Singular value decomposition,singular-value-decomposition--numerical-linear-algebra.html,Mathematics > Applied Mathematics > Numerical linear algebra > Singular value decomposition,Article
 n3632,Numerical PDEs,numerical-pdes.html,Mathematics > Applied Mathematics > Numerical PDEs,Topic overview
 n3633,Numerical partial differential equations,numerical-partial-differential-equations.html,Mathematics > Applied Mathematics > Numerical PDEs > Numerical partial differential equations,Reference entry
 n3634,Finite element method,finite-element-method.html,Mathematics > Applied Mathematics > Numerical PDEs > Finite element method,Topic overview
@@ -3778,7 +3778,7 @@ n3776,Statistical mechanics,statistical-mechanics.html,Mathematics > Applied Mat
 n3777,Thermodynamics,thermodynamics.html,Mathematics > Applied Mathematics > Mathematical physics > Thermodynamics,Reference entry
 n3778,Electromagnetism,electromagnetism.html,Mathematics > Applied Mathematics > Mathematical physics > Electromagnetism,Reference entry
 n3779,General relativity,general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity,Topic overview
-n3780,Einstein field equations,einstein-field-equations.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Einstein field equations,Reference entry
+n3780,Einstein field equations,einstein-field-equations.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Einstein field equations,Article
 n3781,Metric tensor,metric-tensor--general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Metric tensor,Article
 n3782,Riemann curvature tensor,riemann-curvature-tensor--general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor,Article
 n3783,Christoffel symbols,christoffel-symbols--riemann-curvature-tensor-2.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor > Christoffel symbols,Article
@@ -3788,8 +3788,8 @@ n3786,Sectional curvature,sectional-curvature--riemann-curvature-tensor-3.html,M
 n3787,Bianchi identity,bianchi-identity--riemann-curvature-tensor-2.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor > Bianchi identity,Article
 n3788,Curvature operator,curvature-operator--riemann-curvature-tensor-2.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor > Curvature operator,Article
 n3789,Stress–energy tensor,stressenergy-tensor.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Stress–energy tensor,Reference entry
-n3790,Schwarzschild metric,schwarzschild-metric.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Schwarzschild metric,Reference entry
-n3791,Gravitational wave,gravitational-wave.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Gravitational wave,Reference entry
+n3790,Schwarzschild metric,schwarzschild-metric.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Schwarzschild metric,Article
+n3791,Gravitational wave,gravitational-wave.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Gravitational wave,Article
 n3792,Quantum field theory,quantum-field-theory.html,Mathematics > Applied Mathematics > Mathematical physics > Quantum field theory,Reference entry
 n3793,Quantum Mathematics,quantum-mathematics.html,Mathematics > Applied Mathematics > Mathematical physics > Quantum Mathematics,Reference entry
 n3794,Relativity And Gravitation,relativity-and-gravitation.html,Mathematics > Applied Mathematics > Mathematical physics > Relativity And Gravitation,Reference entry
@@ -3813,7 +3813,7 @@ n3811,Heat Transfer,heat-transfer.html,Mathematics > Applied Mathematics > Conti
 n3812,Relativity and gravitation,relativity-and-gravitation--applied-mathematics.html,Mathematics > Applied Mathematics > Relativity and gravitation,Topic overview
 n3813,Special relativity,special-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > Special relativity,Reference entry
 n3814,General relativity,general-relativity--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity,Topic overview
-n3815,Einstein field equations,einstein-field-equations--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Einstein field equations,Reference entry
+n3815,Einstein field equations,einstein-field-equations--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Einstein field equations,Article
 n3816,Metric tensor,metric-tensor--general-relativity-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Metric tensor,Article
 n3817,Riemann curvature tensor,riemann-curvature-tensor--general-relativity-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor,Article
 n3818,Christoffel symbols,christoffel-symbols--riemann-curvature-tensor-3.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor > Christoffel symbols,Article
@@ -3823,12 +3823,12 @@ n3821,Sectional curvature,sectional-curvature--riemann-curvature-tensor-4.html,M
 n3822,Bianchi identity,bianchi-identity--riemann-curvature-tensor-3.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor > Bianchi identity,Article
 n3823,Curvature operator,curvature-operator--riemann-curvature-tensor-3.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor > Curvature operator,Article
 n3824,Stress–energy tensor,stressenergy-tensor--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Stress–energy tensor,Reference entry
-n3825,Schwarzschild metric,schwarzschild-metric--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Schwarzschild metric,Reference entry
-n3826,Gravitational wave,gravitational-wave--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Gravitational wave,Reference entry
+n3825,Schwarzschild metric,schwarzschild-metric--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Schwarzschild metric,Article
+n3826,Gravitational wave,gravitational-wave--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Gravitational wave,Article
 n3827,Minkowski spacetime,minkowski-spacetime.html,Mathematics > Applied Mathematics > Relativity and gravitation > Minkowski spacetime,Reference entry
 n3828,Lorentz transformation,lorentz-transformation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Lorentz transformation,Reference entry
-n3829,Einstein field equations,einstein-field-equations--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Einstein field equations,Reference entry
-n3830,Schwarzschild metric,schwarzschild-metric--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Schwarzschild metric,Reference entry
+n3829,Einstein field equations,einstein-field-equations--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Einstein field equations,Article
+n3830,Schwarzschild metric,schwarzschild-metric--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Schwarzschild metric,Article
 n3831,Geodesic,geodesic--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic,Article
 n3832,Geodesic equation,geodesic-equation--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Geodesic equation,Article
 n3833,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Exponential map (Riemannian geometry),Article
@@ -3836,7 +3836,7 @@ n3834,Geodesic completeness,geodesic-completeness--geodesic-2.html,Mathematics >
 n3835,Cut locus,cut-locus--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Cut locus,Article
 n3836,Jacobi field,jacobi-field--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Jacobi field,Article
 n3837,Hopf–Rinow theorem,hopfrinow-theorem--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Hopf–Rinow theorem,Article
-n3838,Gravitational wave,gravitational-wave--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Gravitational wave,Reference entry
+n3838,Gravitational wave,gravitational-wave--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Gravitational wave,Article
 n3839,Differential geometry,differential-geometry--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Differential geometry,Article
 n3840,Cosmology,cosmology.html,Mathematics > Applied Mathematics > Relativity and gravitation > Cosmology,Reference entry
 n3841,Quantum mathematics,quantum-mathematics--applied-mathematics.html,Mathematics > Applied Mathematics > Quantum mathematics,Topic overview
@@ -3899,7 +3899,7 @@ n3897,Transformer (deep learning architecture),transformer-deep-learning-archite
 n3898,Universal approximation theorem,universal-approximation-theorem.html,Mathematics > Applied Mathematics > Machine learning mathematics > Neural network (machine learning) > Universal approximation theorem,Reference entry
 n3899,Backpropagation,backpropagation--machine-learning-mathematics.html,Mathematics > Applied Mathematics > Machine learning mathematics > Backpropagation,Reference entry
 n3900,Kernel method,kernel-method.html,Mathematics > Applied Mathematics > Machine learning mathematics > Kernel method,Reference entry
-n3901,Gaussian process,gaussian-process--machine-learning-mathematics.html,Mathematics > Applied Mathematics > Machine learning mathematics > Gaussian process,Reference entry
+n3901,Gaussian process,gaussian-process--machine-learning-mathematics.html,Mathematics > Applied Mathematics > Machine learning mathematics > Gaussian process,Article
 n3902,Reinforcement learning,reinforcement-learning.html,Mathematics > Applied Mathematics > Machine learning mathematics > Reinforcement learning,Reference entry
 n3903,Probabilistic graphical model,probabilistic-graphical-model.html,Mathematics > Applied Mathematics > Machine learning mathematics > Probabilistic graphical model,Reference entry
 n3904,Deep learning,deep-learning.html,Mathematics > Applied Mathematics > Machine learning mathematics > Deep learning,Reference entry
