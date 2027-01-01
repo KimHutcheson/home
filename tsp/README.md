@@ -1,4 +1,4 @@
-# Travelling Saleman Solver — browser edition
+# Travelling Salesman Solver — browser edition
 
 Static GitHub Pages project. No Python, build step or server required. Serve the folder through HTTPS (or localhost for testing); direct file opening is not supported by Web Workers and fetch. Uses CesiumJS 1.127, Esri World Imagery with visible attribution, and the optional Google Maps Photorealistic 3D Tiles API. Google mode needs the user's restricted billing-enabled Map Tiles API key; no key is included or stored. Internet and WebGL are required. Detailed imagery and meter-scale viewing depend on the source resolution; magnification does not create additional geographic detail. For larger-scale usage review imagery provider terms and licensing.
 
