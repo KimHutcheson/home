@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Travelling Saleman Solver</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Travelling Salesman Solver</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.127.0/Build/Cesium/Widgets/widgets.css">
 <script>window.CESIUM_BASE_URL="https://cdn.jsdelivr.net/npm/cesium@1.127.0/Build/Cesium/";</script>
 <script defer src="https://cdn.jsdelivr.net/npm/cesium@1.127.0/Build/Cesium/Cesium.js"></script>
 <link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body><header><div><div class="kicker">GEOGRAPHIC OPTIMIZATION LAB</div><h1>Travelling Saleman Solver</h1><p>Choose locations on Earth. Watch a closed tour converge.</p></div><div class="header-actions"><button id="undo" class="secondary" disabled>↶ UNDO</button><button id="reset" class="secondary">↻ RESET</button><button id="export" class="secondary" disabled>↓ Export</button><button id="solve" class="primary" disabled>▶ SOLVE</button></div></header>
+<body><header><div><div class="kicker">GEOGRAPHIC OPTIMIZATION LAB</div><h1>Travelling Salesman Solver</h1><p>Choose locations on Earth. Watch a closed tour converge.</p></div><div class="header-actions"><button id="undo" class="secondary" disabled>↶ UNDO</button><button id="reset" class="secondary">↻ RESET</button><button id="export" class="secondary" disabled>↓ Export</button><button id="solve" class="primary" disabled>▶ SOLVE</button></div></header>
 <main><section class="workspace"><div class="section-head"><div><h2>Interactive Earth</h2><small id="mapstatus">Loading satellite globe…</small></div><div class="map-switch"><button id="world">Globe</button><button id="fit">Fit points</button></div></div>
 <div class="searchbar"><div class="searchwrap"><input id="search" placeholder="Search 34,323 cities or countries" autocomplete="off" aria-label="Search worldwide city catalog"><div id="results" hidden></div></div><button id="addcity" disabled>Add city</button></div>
 <div class="globe-wrap"><div id="globe"></div><div id="maperror" hidden></div><div class="map-controls"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="north" aria-label="Reset tilt and north">N</button></div><div class="legend"><span class="origin-marker"></span> Origin <span class="dot-marker"></span> Town <span class="line candidate"></span> Candidate <span class="line best"></span> Best</div></div>
@@ -12,9 +12,9 @@
 <div class="controls"><button id="clear">Clear points</button><button id="sample">Load example</button><details class="provider"><summary>Imagery settings</summary><div><p>Default: Esri World Imagery. Optional Google Photorealistic 3D Tiles needs a Maps Platform API key with billing and Map Tiles API enabled.</p><input id="googlekey" type="password" placeholder="Google Maps API key" aria-label="Google Maps API key"><button id="google">Enable Google 3D</button><button id="satellite">Use satellite globe</button><small>Key stays in browser memory and is sent only to Google’s API. Restrict it to your website; never commit the key.</small></div></details></div></section>
 <aside><section class="camera-panel"><div class="section-head"><div><h2>Camera controls</h2><small>Navigate the Earth</small></div><button id="cameraReset">↻ North / top</button></div>
 <div class="sliders">
-<label for="zoomSlider">Zoom <output id="zoomOut">19,000 km</output></label><input id="zoomSlider" type="range" min="0" max="1000" value="72" aria-label="Zoom from globe to meter level">
-<label for="lonSlider">Pan east / west <output id="lonOut">35.00° E</output></label><input id="lonSlider" type="range" min="-180" max="180" step=".001" value="35">
-<label for="latSlider">Pan north / south <output id="latOut">17.00° N</output></label><input id="latSlider" type="range" min="-89.9" max="89.9" step=".001" value="17">
+<label for="zoomSlider">Zoom <output id="zoomOut">Full globe</output></label><input id="zoomSlider" type="range" min="0" max="1000" value="72" aria-label="Zoom from globe to meter level">
+<label for="lonSlider">Pan east / west <output id="lonOut">75.00° E</output></label><input id="lonSlider" type="range" min="-180" max="180" step=".001" value="75">
+<label for="latSlider">Pan north / south <output id="latOut">25.00° N</output></label><input id="latSlider" type="range" min="-89.9" max="89.9" step=".001" value="25">
 <label for="tiltSlider">Tilt <output id="tiltOut">0°</output></label><input id="tiltSlider" type="range" min="0" max="80" step="1" value="0">
 <label for="headingSlider">Rotate <output id="headingOut">0°</output></label><input id="headingSlider" type="range" min="0" max="360" step="1" value="0">
 </div></section><div class="section-head"><div><h2>Simulated annealing</h2><small id="state">Ready to place towns</small></div><div class="tabs"><button id="liveTab" class="active">Live</button><button id="demoTab">MP4 demo</button></div></div>
