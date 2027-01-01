@@ -1835,9 +1835,9 @@ n1833,Sheaf (mathematics),sheaf-mathematics.html,Mathematics > Pure Mathematics 
 n1834,Morphism of schemes,morphism-of-schemes.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Morphism of schemes,Reference entry
 n1835,Spectrum of a ring,spectrum-of-a-ring.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Spectrum of a ring,Reference entry
 n1836,Zariski topology,zariski-topology.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Zariski topology,Reference entry
-n1837,Algebraic curve,algebraic-curve.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Algebraic curve,Reference entry
-n1838,Algebraic surface,algebraic-surface.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Algebraic surface,Reference entry
-n1839,Moduli space,moduli-space.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Moduli space,Reference entry
+n1837,Algebraic curve,algebraic-curve.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Algebraic curve,Article
+n1838,Algebraic surface,algebraic-surface.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Algebraic surface,Article
+n1839,Moduli space,moduli-space.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Moduli space,Article
 n1840,Algebraic K theory,algebraic-k-theory.html,Mathematics > Pure Mathematics > Algebra > Algebraic K theory,Topic overview
 n1841,Algebraic K-theory,algebraic-k-theory--algebraic-k-theory.html,Mathematics > Pure Mathematics > Algebra > Algebraic K theory > Algebraic K-theory,Reference entry
 n1842,Grothendieck group,grothendieck-group.html,Mathematics > Pure Mathematics > Algebra > Algebraic K theory > Grothendieck group,Reference entry
@@ -1931,9 +1931,9 @@ n1929,Coin rotation paradox,coin-rotation-paradox.html,Mathematics > Pure Mathem
 n1930,n dimensional cube,n-dimensional-cube.html,Mathematics > Pure Mathematics > Geometry > Research focus > n dimensional cube,Reference entry
 n1931,Projective planes,projective-planes--research-focus.html,Mathematics > Pure Mathematics > Geometry > Research focus > Projective planes,Article
 n1932,Tessellations,tessellations.html,Mathematics > Pure Mathematics > Geometry > Research focus > Tessellations,Reference entry
-n1933,Fractal geometry,fractal-geometry.html,Mathematics > Pure Mathematics > Geometry > Research focus > Fractal geometry,Reference entry
-n1934,Euclidean geometry,euclidean-geometry.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry,Topic overview
-n1935,Euclidean geometry,euclidean-geometry--euclidean-geometry.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Euclidean geometry,Reference entry
+n1933,Fractal geometry,fractal-geometry.html,Mathematics > Pure Mathematics > Geometry > Research focus > Fractal geometry,Article
+n1934,Euclidean geometry,euclidean-geometry.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry,Article
+n1935,Euclidean geometry,euclidean-geometry--euclidean-geometry.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Euclidean geometry,Article
 n1936,Euclidean space,euclidean-space.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Euclidean space,Reference entry
 n1937,Triangle,triangle.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Triangle,Reference entry
 n1938,Circle,circle.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Circle,Reference entry
@@ -1948,8 +1948,8 @@ n1946,Solid Geometry,solid-geometry.html,Mathematics > Pure Mathematics > Geomet
 n1947,Congruence And Similarity,congruence-and-similarity.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Congruence And Similarity,Reference entry
 n1948,Circles And Conics,circles-and-conics.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Circles And Conics,Reference entry
 n1949,Classical Constructions,classical-constructions.html,Mathematics > Pure Mathematics > Geometry > Euclidean geometry > Classical Constructions,Reference entry
-n1950,Affine geometry,affine-geometry.html,Mathematics > Pure Mathematics > Geometry > Affine geometry,Topic overview
-n1951,Affine geometry,affine-geometry--affine-geometry.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine geometry,Reference entry
+n1950,Affine geometry,affine-geometry.html,Mathematics > Pure Mathematics > Geometry > Affine geometry,Article
+n1951,Affine geometry,affine-geometry--affine-geometry.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine geometry,Article
 n1952,Affine space,affine-space.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine space,Reference entry
 n1953,Affine transformation,affine-transformation.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine transformation,Reference entry
 n1954,Affine combination,affine-combination.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine combination,Reference entry
@@ -1959,8 +1959,8 @@ n1957,Affine group,affine-group.html,Mathematics > Pure Mathematics > Geometry >
 n1958,Convex hull,convex-hull.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Convex hull,Article
 n1959,Affine independence,affine-independence.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Affine independence,Reference entry
 n1960,Desargues' theorem,desargues-theorem.html,Mathematics > Pure Mathematics > Geometry > Affine geometry > Desargues' theorem,Reference entry
-n1961,Projective geometry,projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Projective geometry,Topic overview
-n1962,Projective geometry,projective-geometry--projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Projective geometry > Projective geometry,Reference entry
+n1961,Projective geometry,projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Projective geometry,Article
+n1962,Projective geometry,projective-geometry--projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Projective geometry > Projective geometry,Article
 n1963,Projective plane,projective-plane--projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Projective geometry > Projective plane,Article
 n1964,Projective space,projective-space.html,Mathematics > Pure Mathematics > Geometry > Projective geometry > Projective space,Reference entry
 n1965,Homogeneous coordinates,homogeneous-coordinates.html,Mathematics > Pure Mathematics > Geometry > Projective geometry > Homogeneous coordinates,Reference entry
@@ -1987,15 +1987,15 @@ n1985,Curvature,curvature.html,Mathematics > Pure Mathematics > Geometry > Diffe
 n1986,Gaussian curvature,gaussian-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Gaussian curvature,Reference entry
 n1987,Mean curvature,mean-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Mean curvature,Reference entry
 n1988,Sectional curvature,sectional-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Sectional curvature,Article
-n1989,Ricci curvature,ricci-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Ricci curvature,Reference entry
-n1990,Scalar curvature,scalar-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Scalar curvature,Reference entry
+n1989,Ricci curvature,ricci-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Ricci curvature,Article
+n1990,Scalar curvature,scalar-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Scalar curvature,Article
 n1991,Principal curvature,principal-curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature > Principal curvature,Reference entry
 n1992,Geodesic,geodesic.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic,Article
 n1993,Geodesic equation,geodesic-equation.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Geodesic equation,Article
-n1994,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Exponential map (Riemannian geometry),Reference entry
+n1994,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Exponential map (Riemannian geometry),Article
 n1995,Geodesic completeness,geodesic-completeness.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Geodesic completeness,Article
-n1996,Cut locus,cut-locus.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Cut locus,Reference entry
-n1997,Jacobi field,jacobi-field.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Jacobi field,Reference entry
+n1996,Cut locus,cut-locus.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Cut locus,Article
+n1997,Jacobi field,jacobi-field.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Jacobi field,Article
 n1998,Hopf–Rinow theorem,hopfrinow-theorem.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Geodesic > Hopf–Rinow theorem,Article
 n1999,Exterior derivative,exterior-derivative.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Exterior derivative,Reference entry
 n2000,Differential geometry of curves,differential-geometry-of-curves.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Differential geometry of curves,Reference entry
@@ -2008,8 +2008,8 @@ n2006,Geodesics,geodesics.html,Mathematics > Pure Mathematics > Geometry > Diffe
 n2007,Submanifold Geometry,submanifold-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Submanifold Geometry,Reference entry
 n2008,Riemannian geometry,riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry,Article
 n2009,Riemannian manifold,riemannian-manifold.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold,Topic overview
-n2010,Riemannian metric,riemannian-metric.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Riemannian metric,Reference entry
-n2011,Levi-Civita connection,levi-civita-connection.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Levi-Civita connection,Reference entry
+n2010,Riemannian metric,riemannian-metric.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Riemannian metric,Article
+n2011,Levi-Civita connection,levi-civita-connection.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Levi-Civita connection,Article
 n2012,Riemann curvature tensor,riemann-curvature-tensor.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Riemann curvature tensor,Article
 n2013,Christoffel symbols,christoffel-symbols.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Riemann curvature tensor > Christoffel symbols,Article
 n2014,Ricci tensor,ricci-tensor.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Riemann curvature tensor > Ricci tensor,Article
@@ -2019,15 +2019,15 @@ n2017,Bianchi identity,bianchi-identity.html,Mathematics > Pure Mathematics > Ge
 n2018,Curvature operator,curvature-operator.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Riemann curvature tensor > Curvature operator,Article
 n2019,Geodesic,geodesic--riemannian-manifold.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic,Article
 n2020,Geodesic equation,geodesic-equation--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Geodesic equation,Article
-n2021,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Exponential map (Riemannian geometry),Reference entry
+n2021,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Exponential map (Riemannian geometry),Article
 n2022,Geodesic completeness,geodesic-completeness--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Geodesic completeness,Article
-n2023,Cut locus,cut-locus--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Cut locus,Reference entry
-n2024,Jacobi field,jacobi-field--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Jacobi field,Reference entry
+n2023,Cut locus,cut-locus--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Cut locus,Article
+n2024,Jacobi field,jacobi-field--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Jacobi field,Article
 n2025,Hopf–Rinow theorem,hopfrinow-theorem--geodesic.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Geodesic > Hopf–Rinow theorem,Article
 n2026,Sectional curvature,sectional-curvature--riemannian-manifold.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Sectional curvature,Article
-n2027,Ricci curvature,ricci-curvature--riemannian-manifold.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Ricci curvature,Reference entry
-n2028,Riemannian metric,riemannian-metric--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian metric,Reference entry
-n2029,Levi-Civita connection,levi-civita-connection--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Levi-Civita connection,Reference entry
+n2027,Ricci curvature,ricci-curvature--riemannian-manifold.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian manifold > Ricci curvature,Article
+n2028,Riemannian metric,riemannian-metric--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemannian metric,Article
+n2029,Levi-Civita connection,levi-civita-connection--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Levi-Civita connection,Article
 n2030,Riemann curvature tensor,riemann-curvature-tensor--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemann curvature tensor,Article
 n2031,Christoffel symbols,christoffel-symbols--riemann-curvature-tensor.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemann curvature tensor > Christoffel symbols,Article
 n2032,Ricci tensor,ricci-tensor--riemann-curvature-tensor.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemann curvature tensor > Ricci tensor,Article
@@ -2035,8 +2035,8 @@ n2033,Ricci scalar,ricci-scalar--riemann-curvature-tensor.html,Mathematics > Pur
 n2034,Sectional curvature,sectional-curvature--riemann-curvature-tensor-2.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemann curvature tensor > Sectional curvature,Article
 n2035,Bianchi identity,bianchi-identity--riemann-curvature-tensor.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemann curvature tensor > Bianchi identity,Article
 n2036,Curvature operator,curvature-operator--riemann-curvature-tensor.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Riemann curvature tensor > Curvature operator,Article
-n2037,Ricci curvature,ricci-curvature--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Ricci curvature,Reference entry
-n2038,Scalar curvature,scalar-curvature--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Scalar curvature,Reference entry
+n2037,Ricci curvature,ricci-curvature--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Ricci curvature,Article
+n2038,Scalar curvature,scalar-curvature--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Scalar curvature,Article
 n2039,Geodesic completeness,geodesic-completeness--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Geodesic completeness,Article
 n2040,Hopf–Rinow theorem,hopfrinow-theorem--riemannian-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Hopf–Rinow theorem,Article
 n2041,Comparison geometry,comparison-geometry.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Comparison geometry,Reference entry
@@ -2046,24 +2046,24 @@ n2044,Geodesic Flow,geodesic-flow.html,Mathematics > Pure Mathematics > Geometry
 n2045,Ricci Flow,ricci-flow.html,Mathematics > Pure Mathematics > Geometry > Riemannian geometry > Ricci Flow,Reference entry
 n2046,Symplectic geometry,symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry,Topic overview
 n2047,Symplectic manifold,symplectic-manifold.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold,Topic overview
-n2048,Symplectic form,symplectic-form.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Symplectic form,Reference entry
-n2049,Lagrangian submanifold,lagrangian-submanifold.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Lagrangian submanifold,Reference entry
-n2050,Hamiltonian vector field,hamiltonian-vector-field.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Hamiltonian vector field,Reference entry
+n2048,Symplectic form,symplectic-form.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Symplectic form,Article
+n2049,Lagrangian submanifold,lagrangian-submanifold.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Lagrangian submanifold,Article
+n2050,Hamiltonian vector field,hamiltonian-vector-field.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Hamiltonian vector field,Article
 n2051,Moment map,moment-map.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Moment map,Reference entry
-n2052,Darboux's theorem,darboux-s-theorem.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Darboux's theorem,Reference entry
+n2052,Darboux's theorem,darboux-s-theorem.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Darboux's theorem,Article
 n2053,Floer homology,floer-homology.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic manifold > Floer homology,Reference entry
-n2054,Symplectic form,symplectic-form--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic form,Reference entry
-n2055,Hamiltonian vector field,hamiltonian-vector-field--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Hamiltonian vector field,Reference entry
-n2056,Darboux's theorem,darboux-s-theorem--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Darboux's theorem,Reference entry
+n2054,Symplectic form,symplectic-form--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectic form,Article
+n2055,Hamiltonian vector field,hamiltonian-vector-field--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Hamiltonian vector field,Article
+n2056,Darboux's theorem,darboux-s-theorem--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Darboux's theorem,Article
 n2057,Moment map,moment-map--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Moment map,Reference entry
-n2058,Lagrangian submanifold,lagrangian-submanifold--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Lagrangian submanifold,Reference entry
+n2058,Lagrangian submanifold,lagrangian-submanifold--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Lagrangian submanifold,Article
 n2059,Poisson manifold,poisson-manifold.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Poisson manifold,Reference entry
 n2060,Symplectomorphism,symplectomorphism.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Symplectomorphism,Reference entry
 n2061,Floer homology,floer-homology--symplectic-geometry.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Floer homology,Reference entry
 n2062,Gromov's nonsqueezing theorem,gromov-s-nonsqueezing-theorem.html,Mathematics > Pure Mathematics > Geometry > Symplectic geometry > Gromov's nonsqueezing theorem,Reference entry
 n2063,Algebraic geometry,algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry,Topic overview
 n2064,Algebraic variety,algebraic-variety.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic variety,Reference entry
-n2065,Algebraic curve,algebraic-curve--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic curve,Reference entry
+n2065,Algebraic curve,algebraic-curve--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic curve,Article
 n2066,Scheme (mathematics),scheme-mathematics--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Scheme (mathematics),Topic overview
 n2067,Affine scheme,affine-scheme--scheme-mathematics.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Scheme (mathematics) > Affine scheme,Reference entry
 n2068,Projective scheme,projective-scheme--scheme-mathematics.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Scheme (mathematics) > Projective scheme,Reference entry
@@ -2074,9 +2074,9 @@ n2072,Étale morphism,etale-morphism--scheme-mathematics.html,Mathematics > Pure
 n2073,Divisor (algebraic geometry),divisor-algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Divisor (algebraic geometry),Reference entry
 n2074,Sheaf cohomology,sheaf-cohomology.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Sheaf cohomology,Article
 n2075,Intersection theory,intersection-theory.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Intersection theory,Reference entry
-n2076,Algebraic surface,algebraic-surface--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic surface,Reference entry
+n2076,Algebraic surface,algebraic-surface--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic surface,Article
 n2077,Abelian variety,abelian-variety.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Abelian variety,Article
-n2078,Moduli space,moduli-space--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Moduli space,Reference entry
+n2078,Moduli space,moduli-space--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Moduli space,Article
 n2079,Birational geometry,birational-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Birational geometry,Reference entry
 n2080,Algebraic Varieties,algebraic-varieties.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic Varieties,Reference entry
 n2081,Schemes,schemes.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Schemes,Reference entry
@@ -2110,16 +2110,16 @@ n2108,Hodge theory,hodge-theory.html,Mathematics > Pure Mathematics > Geometry >
 n2109,Calabi–Yau manifold,calabiyau-manifold.html,Mathematics > Pure Mathematics > Geometry > Complex geometry > Calabi–Yau manifold,Reference entry
 n2110,Complex surface,complex-surface.html,Mathematics > Pure Mathematics > Geometry > Complex geometry > Complex surface,Reference entry
 n2111,Twistor theory,twistor-theory.html,Mathematics > Pure Mathematics > Geometry > Complex geometry > Twistor theory,Reference entry
-n2112,Discrete geometry,discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry,Topic overview
-n2113,Discrete geometry,discrete-geometry--discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Discrete geometry,Reference entry
+n2112,Discrete geometry,discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry,Article
+n2113,Discrete geometry,discrete-geometry--discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Discrete geometry,Article
 n2114,Polytope,polytope.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Polytope,Reference entry
 n2115,Convex polytope,convex-polytope.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Convex polytope,Reference entry
 n2116,Polyhedron,polyhedron.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Polyhedron,Reference entry
 n2117,Tilings and tessellations,tilings-and-tessellations.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Tilings and tessellations,Reference entry
 n2118,Sphere packing,sphere-packing.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Sphere packing,Reference entry
 n2119,Lattice (group),lattice-group.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Lattice (group),Reference entry
-n2120,Voronoi diagram,voronoi-diagram.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Voronoi diagram,Reference entry
-n2121,Delaunay triangulation,delaunay-triangulation.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Delaunay triangulation,Reference entry
+n2120,Voronoi diagram,voronoi-diagram.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Voronoi diagram,Article
+n2121,Delaunay triangulation,delaunay-triangulation.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Delaunay triangulation,Article
 n2122,Helly's theorem,helly-s-theorem--discrete-geometry.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Helly's theorem,Article
 n2123,Packings And Coverings,packings-and-coverings.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Packings And Coverings,Topic overview
 n2124,Sphere Packings,sphere-packings.html,Mathematics > Pure Mathematics > Geometry > Discrete geometry > Packings And Coverings > Sphere Packings,Reference entry
@@ -2132,16 +2132,16 @@ n2130,Convex geometry,convex-geometry.html,Mathematics > Pure Mathematics > Geom
 n2131,Convex set,convex-set.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set,Topic overview
 n2132,Convex hull,convex-hull--convex-set.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Convex hull,Article
 n2133,Extreme point,extreme-point.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Extreme point,Reference entry
-n2134,Supporting hyperplane,supporting-hyperplane.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Supporting hyperplane,Reference entry
-n2135,Convex function,convex-function.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Convex function,Reference entry
+n2134,Supporting hyperplane,supporting-hyperplane.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Supporting hyperplane,Article
+n2135,Convex function,convex-function.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Convex function,Article
 n2136,Separating hyperplane theorem,separating-hyperplane-theorem.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Separating hyperplane theorem,Reference entry
-n2137,Carathéodory's theorem (convex hull),caratheodory-s-theorem-convex-hull.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Carathéodory's theorem (convex hull),Reference entry
+n2137,Carathéodory's theorem (convex hull),caratheodory-s-theorem-convex-hull.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex set > Carathéodory's theorem (convex hull),Article
 n2138,Convex body,convex-body.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex body,Reference entry
 n2139,Convex hull,convex-hull--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Convex hull,Article
-n2140,Supporting hyperplane,supporting-hyperplane--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Supporting hyperplane,Reference entry
+n2140,Supporting hyperplane,supporting-hyperplane--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Supporting hyperplane,Article
 n2141,Minkowski sum,minkowski-sum.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Minkowski sum,Reference entry
 n2142,Brunn–Minkowski theorem,brunnminkowski-theorem.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Brunn–Minkowski theorem,Reference entry
-n2143,Carathéodory's theorem (convex hull),caratheodory-s-theorem-convex-hull--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Carathéodory's theorem (convex hull),Reference entry
+n2143,Carathéodory's theorem (convex hull),caratheodory-s-theorem-convex-hull--convex-geometry.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Carathéodory's theorem (convex hull),Article
 n2144,Radon's theorem,radon-s-theorem.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Radon's theorem,Reference entry
 n2145,John ellipsoid,john-ellipsoid.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > John ellipsoid,Reference entry
 n2146,Mixed volume,mixed-volume.html,Mathematics > Pure Mathematics > Geometry > Convex geometry > Mixed volume,Reference entry
@@ -2212,7 +2212,7 @@ n2210,Alexandrov space,alexandrov-space.html,Mathematics > Pure Mathematics > Ge
 n2211,Geometric group theory,geometric-group-theory.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Geometric group theory,Reference entry
 n2212,Quasi-isometry,quasi-isometry.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Quasi-isometry,Reference entry
 n2213,Isoperimetric inequality,isoperimetric-inequality.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Isoperimetric inequality,Reference entry
-n2214,Metric tensor,metric-tensor.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Metric tensor,Reference entry
+n2214,Metric tensor,metric-tensor.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Metric tensor,Article
 n2215,Integral geometry,integral-geometry.html,Mathematics > Pure Mathematics > Geometry > Integral geometry,Topic overview
 n2216,Integral geometry,integral-geometry--integral-geometry.html,Mathematics > Pure Mathematics > Geometry > Integral geometry > Integral geometry,Reference entry
 n2217,Crofton's formula,crofton-s-formula.html,Mathematics > Pure Mathematics > Geometry > Integral geometry > Crofton's formula,Reference entry
@@ -2226,7 +2226,7 @@ n2224,Valuation (geometry),valuation-geometry.html,Mathematics > Pure Mathematic
 n2225,Geometric measure theory,geometric-measure-theory.html,Mathematics > Pure Mathematics > Geometry > Integral geometry > Geometric measure theory,Reference entry
 n2226,Geometric measure theory,geometric-measure-theory--geometry.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory,Topic overview
 n2227,Hausdorff measure,hausdorff-measure.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Hausdorff measure,Reference entry
-n2228,Hausdorff dimension,hausdorff-dimension.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Hausdorff dimension,Reference entry
+n2228,Hausdorff dimension,hausdorff-dimension.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Hausdorff dimension,Article
 n2229,Rectifiable set,rectifiable-set.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Rectifiable set,Reference entry
 n2230,Current (mathematics),current-mathematics.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Current (mathematics),Reference entry
 n2231,Varifold,varifold.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Varifold,Reference entry
@@ -2235,12 +2235,12 @@ n2233,Plateau's problem,plateau-s-problem.html,Mathematics > Pure Mathematics > 
 n2234,Federer–Fleming theorem,federerfleming-theorem.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Federer–Fleming theorem,Reference entry
 n2235,Perimeter (measure theory),perimeter-measure-theory.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Perimeter (measure theory),Reference entry
 n2236,Mean curvature flow,mean-curvature-flow.html,Mathematics > Pure Mathematics > Geometry > Geometric measure theory > Mean curvature flow,Reference entry
-n2237,Computational geometry,computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry,Topic overview
-n2238,Computational geometry,computational-geometry--computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Computational geometry,Reference entry
+n2237,Computational geometry,computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry,Article
+n2238,Computational geometry,computational-geometry--computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Computational geometry,Article
 n2239,Convex hull algorithms,convex-hull-algorithms.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Convex hull algorithms,Reference entry
 n2240,Line segment intersection,line-segment-intersection.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Line segment intersection,Reference entry
-n2241,Voronoi diagram,voronoi-diagram--computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Voronoi diagram,Reference entry
-n2242,Delaunay triangulation,delaunay-triangulation--computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Delaunay triangulation,Reference entry
+n2241,Voronoi diagram,voronoi-diagram--computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Voronoi diagram,Article
+n2242,Delaunay triangulation,delaunay-triangulation--computational-geometry.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Delaunay triangulation,Article
 n2243,Polygon triangulation,polygon-triangulation.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Polygon triangulation,Reference entry
 n2244,Point location,point-location.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Point location,Reference entry
 n2245,Arrangements of lines,arrangements-of-lines.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Arrangements of lines,Reference entry
@@ -2251,9 +2251,9 @@ n2249,Voronoi Diagrams,voronoi-diagrams.html,Mathematics > Pure Mathematics > Ge
 n2250,Delaunay Triangulations,delaunay-triangulations.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Delaunay Triangulations,Reference entry
 n2251,Geometric Algorithms,geometric-algorithms.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Geometric Algorithms,Reference entry
 n2252,Geometric Optimization,geometric-optimization.html,Mathematics > Pure Mathematics > Geometry > Computational geometry > Geometric Optimization,Reference entry
-n2253,Fractal geometry,fractal-geometry--geometry.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry,Topic overview
+n2253,Fractal geometry,fractal-geometry--geometry.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry,Article
 n2254,Fractal,fractal.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry > Fractal,Reference entry
-n2255,Hausdorff dimension,hausdorff-dimension--fractal-geometry.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry > Hausdorff dimension,Reference entry
+n2255,Hausdorff dimension,hausdorff-dimension--fractal-geometry.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry > Hausdorff dimension,Article
 n2256,Self-similarity,self-similarity.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry > Self-similarity,Reference entry
 n2257,Iterated function system,iterated-function-system.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry > Iterated function system,Reference entry
 n2258,Mandelbrot set,mandelbrot-set.html,Mathematics > Pure Mathematics > Geometry > Fractal geometry > Mandelbrot set,Reference entry
@@ -3670,7 +3670,7 @@ n3668,Lagrange multiplier,lagrange-multiplier--mathematical-optimization.html,Ma
 n3669,Karush–Kuhn–Tucker conditions,karushkuhntucker-conditions.html,Mathematics > Applied Mathematics > Optimization > Mathematical optimization > Karush–Kuhn–Tucker conditions,Reference entry
 n3670,Duality (optimization),duality-optimization.html,Mathematics > Applied Mathematics > Optimization > Mathematical optimization > Duality (optimization),Reference entry
 n3671,Convex optimization,convex-optimization.html,Mathematics > Applied Mathematics > Optimization > Convex optimization,Topic overview
-n3672,Convex function,convex-function--convex-optimization.html,Mathematics > Applied Mathematics > Optimization > Convex optimization > Convex function,Reference entry
+n3672,Convex function,convex-function--convex-optimization.html,Mathematics > Applied Mathematics > Optimization > Convex optimization > Convex function,Article
 n3673,Karush–Kuhn–Tucker conditions,karushkuhntucker-conditions--convex-optimization.html,Mathematics > Applied Mathematics > Optimization > Convex optimization > Karush–Kuhn–Tucker conditions,Reference entry
 n3674,Convex duality,convex-duality.html,Mathematics > Applied Mathematics > Optimization > Convex optimization > Convex duality,Reference entry
 n3675,Interior-point method,interior-point-method.html,Mathematics > Applied Mathematics > Optimization > Convex optimization > Interior-point method,Reference entry
@@ -3779,7 +3779,7 @@ n3777,Thermodynamics,thermodynamics.html,Mathematics > Applied Mathematics > Mat
 n3778,Electromagnetism,electromagnetism.html,Mathematics > Applied Mathematics > Mathematical physics > Electromagnetism,Reference entry
 n3779,General relativity,general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity,Topic overview
 n3780,Einstein field equations,einstein-field-equations.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Einstein field equations,Reference entry
-n3781,Metric tensor,metric-tensor--general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Metric tensor,Reference entry
+n3781,Metric tensor,metric-tensor--general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Metric tensor,Article
 n3782,Riemann curvature tensor,riemann-curvature-tensor--general-relativity.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor,Article
 n3783,Christoffel symbols,christoffel-symbols--riemann-curvature-tensor-2.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor > Christoffel symbols,Article
 n3784,Ricci tensor,ricci-tensor--riemann-curvature-tensor-2.html,Mathematics > Applied Mathematics > Mathematical physics > General relativity > Riemann curvature tensor > Ricci tensor,Article
@@ -3814,7 +3814,7 @@ n3812,Relativity and gravitation,relativity-and-gravitation--applied-mathematics
 n3813,Special relativity,special-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > Special relativity,Reference entry
 n3814,General relativity,general-relativity--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity,Topic overview
 n3815,Einstein field equations,einstein-field-equations--general-relativity.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Einstein field equations,Reference entry
-n3816,Metric tensor,metric-tensor--general-relativity-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Metric tensor,Reference entry
+n3816,Metric tensor,metric-tensor--general-relativity-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Metric tensor,Article
 n3817,Riemann curvature tensor,riemann-curvature-tensor--general-relativity-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor,Article
 n3818,Christoffel symbols,christoffel-symbols--riemann-curvature-tensor-3.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor > Christoffel symbols,Article
 n3819,Ricci tensor,ricci-tensor--riemann-curvature-tensor-3.html,Mathematics > Applied Mathematics > Relativity and gravitation > General relativity > Riemann curvature tensor > Ricci tensor,Article
@@ -3831,10 +3831,10 @@ n3829,Einstein field equations,einstein-field-equations--relativity-and-gravitat
 n3830,Schwarzschild metric,schwarzschild-metric--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Schwarzschild metric,Reference entry
 n3831,Geodesic,geodesic--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic,Article
 n3832,Geodesic equation,geodesic-equation--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Geodesic equation,Article
-n3833,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Exponential map (Riemannian geometry),Reference entry
+n3833,Exponential map (Riemannian geometry),exponential-map-riemannian-geometry--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Exponential map (Riemannian geometry),Article
 n3834,Geodesic completeness,geodesic-completeness--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Geodesic completeness,Article
-n3835,Cut locus,cut-locus--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Cut locus,Reference entry
-n3836,Jacobi field,jacobi-field--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Jacobi field,Reference entry
+n3835,Cut locus,cut-locus--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Cut locus,Article
+n3836,Jacobi field,jacobi-field--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Jacobi field,Article
 n3837,Hopf–Rinow theorem,hopfrinow-theorem--geodesic-2.html,Mathematics > Applied Mathematics > Relativity and gravitation > Geodesic > Hopf–Rinow theorem,Article
 n3838,Gravitational wave,gravitational-wave--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Gravitational wave,Reference entry
 n3839,Differential geometry,differential-geometry--relativity-and-gravitation.html,Mathematics > Applied Mathematics > Relativity and gravitation > Differential geometry,Article
