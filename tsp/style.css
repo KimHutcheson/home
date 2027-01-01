@@ -8,3 +8,12 @@ section.workspace,aside{border-radius:0;border:0}section.workspace{position:stic
 .section-head{border-bottom:1px solid #333638;padding:14px 17px}.searchbar{padding-top:12px}.map-switch button,.tabs button,.controls button,.header-actions button.secondary{background:#222628;border-color:#44474b}.tabs .active{color:#ff9a67;border-color:#ff9a67}button.primary{background:#ff9a67;color:#201811}button:hover:not(:disabled){background:#424448;border-color:#ff9a67}button.primary:hover:not(:disabled){background:#ffb68e}.header-actions{flex-wrap:wrap;justify-content:flex-end}
 .globe-wrap{height:clamp(500px,73vh,950px);min-height:500px}.legend{background:#151819e8;border-color:#3d4144}.map-controls button{background:#1a1d20d9;border-color:#42464a}.mapfooter{background:#17191b}.visual{height:250px}.camera-panel{border:0;border-radius:0;border-bottom:1px solid #393b3e;background:#1b1d1f}.camera-panel .section-head{border:0;padding-bottom:5px}.camera-panel h2{color:#ff9a67}.camera-panel .section-head button{font-size:11px;padding:7px}.sliders{padding:5px 17px 12px;display:grid;grid-template-columns:1fr;gap:3px}.sliders label{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#e7e7e7;margin-top:6px}.sliders output{color:#dfe2e4;background:#282b2d;border:1px solid #3d4043;padding:3px 7px;border-radius:5px;font-variant-numeric:tabular-nums;font-size:11px}.sliders input[type=range]{width:100%;height:14px;padding:0;margin:2px 0 4px;accent-color:#ff9a67;background:transparent;cursor:pointer}.sliders input[type=range]:focus-visible{outline:2px solid #ff9a67;outline-offset:3px}.bestmetric strong{color:#5de3e1}.progress div{background:#ff9a67}#points .num{color:#ff9a67}.point-head h3{color:#ff9a67}
 @media(max-width:900px){main{grid-template-columns:1fr;gap:1px}section.workspace{position:static}.globe-wrap{height:60vh;min-height:370px}.header-actions{flex-direction:row}.header-actions button{font-size:12px;padding:8px}.visual{height:320px}aside{border:0}}
+
+/* Main globe on the right, with the RIDGE-inspired control rail on the left. */
+@media(min-width:901px){
+main{grid-template-columns:minmax(320px,1fr) minmax(0,2.15fr);grid-template-areas:"controls globe"}
+main>section.workspace{grid-area:globe;position:sticky;top:0}
+main>aside{grid-area:controls;border-left:0;border-right:1px solid #383b3d}
+.globe-wrap{height:clamp(520px,77vh,1000px)}
+}
+header h1{text-transform:none;letter-spacing:-.9px}
