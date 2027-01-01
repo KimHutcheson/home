@@ -1757,7 +1757,7 @@ n1755,Free module,free-module.html,Mathematics > Pure Mathematics > Algebra > Mo
 n1756,Projective module,projective-module.html,Mathematics > Pure Mathematics > Algebra > Module theory > Projective module,Reference entry
 n1757,Injective module,injective-module.html,Mathematics > Pure Mathematics > Algebra > Module theory > Injective module,Reference entry
 n1758,Flat module,flat-module.html,Mathematics > Pure Mathematics > Algebra > Module theory > Flat module,Reference entry
-n1759,Exact sequence,exact-sequence.html,Mathematics > Pure Mathematics > Algebra > Module theory > Exact sequence,Reference entry
+n1759,Exact sequence,exact-sequence.html,Mathematics > Pure Mathematics > Algebra > Module theory > Exact sequence,Article
 n1760,Tensor product of modules,tensor-product-of-modules.html,Mathematics > Pure Mathematics > Algebra > Module theory > Tensor product of modules,Reference entry
 n1761,Nakayama's lemma,nakayama-s-lemma.html,Mathematics > Pure Mathematics > Algebra > Module theory > Nakayama's lemma,Reference entry
 n1762,Structure theorem for finitely generated modules over a principal ideal domain,structure-theorem-for-finitely-generated-modules-over-a-principal-ideal-domain.html,Mathematics > Pure Mathematics > Algebra > Module theory > Structure theorem for finitely generated modules over a principal ideal domain,Reference entry
@@ -1812,7 +1812,7 @@ n1810,Kleisli Categories,kleisli-categories.html,Mathematics > Pure Mathematics 
 n1811,Higher Categories,higher-categories.html,Mathematics > Pure Mathematics > Algebra > Category theory > Higher Categories,Reference entry
 n1812,Lie theory,lie-theory.html,Mathematics > Pure Mathematics > Algebra > Lie theory,Topic overview
 n1813,Lie algebra,lie-algebra.html,Mathematics > Pure Mathematics > Algebra > Lie theory > Lie algebra,Reference entry
-n1814,Lie group,lie-group.html,Mathematics > Pure Mathematics > Algebra > Lie theory > Lie group,Reference entry
+n1814,Lie group,lie-group.html,Mathematics > Pure Mathematics > Algebra > Lie theory > Lie group,Article
 n1815,Lie bracket,lie-bracket.html,Mathematics > Pure Mathematics > Algebra > Lie theory > Lie bracket,Reference entry
 n1816,Root system,root-system.html,Mathematics > Pure Mathematics > Algebra > Lie theory > Root system,Reference entry
 n1817,Cartan subalgebra,cartan-subalgebra.html,Mathematics > Pure Mathematics > Algebra > Lie theory > Cartan subalgebra,Reference entry
@@ -1972,15 +1972,15 @@ n1970,Pascal's theorem,pascal-s-theorem.html,Mathematics > Pure Mathematics > Ge
 n1971,Pappus's hexagon theorem,pappus-s-hexagon-theorem.html,Mathematics > Pure Mathematics > Geometry > Projective geometry > Pappus's hexagon theorem,Reference entry
 n1972,Differential geometry,differential-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry,Article
 n1973,Differential geometry,differential-geometry--differential-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Differential geometry,Article
-n1974,Smooth manifold,smooth-manifold.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold,Topic overview
-n1975,Chart (topology),chart-topology.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Chart (topology),Reference entry
-n1976,Atlas (topology),atlas-topology.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Atlas (topology),Reference entry
+n1974,Smooth manifold,smooth-manifold.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold,Article
+n1975,Chart (topology),chart-topology.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Chart (topology),Article
+n1976,Atlas (topology),atlas-topology.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Atlas (topology),Article
 n1977,Tangent space,tangent-space.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Tangent space,Article
-n1978,Cotangent space,cotangent-space.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Cotangent space,Reference entry
+n1978,Cotangent space,cotangent-space.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Cotangent space,Article
 n1979,Immersion (mathematics),immersion-mathematics.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Immersion (mathematics),Article
 n1980,Embedding,embedding.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Smooth manifold > Embedding,Article
 n1981,Tangent space,tangent-space--differential-geometry.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Tangent space,Article
-n1982,Tangent bundle,tangent-bundle.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Tangent bundle,Reference entry
+n1982,Tangent bundle,tangent-bundle.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Tangent bundle,Article
 n1983,Differential form,differential-form.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Differential form,Reference entry
 n1984,Connection (mathematics),connection-mathematics.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Connection (mathematics),Reference entry
 n1985,Curvature,curvature.html,Mathematics > Pure Mathematics > Geometry > Differential geometry > Curvature,Topic overview
@@ -2072,7 +2072,7 @@ n2070,Fiber product of schemes,fiber-product-of-schemes--scheme-mathematics.html
 n2071,Noetherian scheme,noetherian-scheme--scheme-mathematics.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Scheme (mathematics) > Noetherian scheme,Reference entry
 n2072,Étale morphism,etale-morphism--scheme-mathematics.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Scheme (mathematics) > Étale morphism,Reference entry
 n2073,Divisor (algebraic geometry),divisor-algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Divisor (algebraic geometry),Reference entry
-n2074,Sheaf cohomology,sheaf-cohomology.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Sheaf cohomology,Reference entry
+n2074,Sheaf cohomology,sheaf-cohomology.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Sheaf cohomology,Article
 n2075,Intersection theory,intersection-theory.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Intersection theory,Reference entry
 n2076,Algebraic surface,algebraic-surface--algebraic-geometry.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Algebraic surface,Reference entry
 n2077,Abelian variety,abelian-variety.html,Mathematics > Pure Mathematics > Geometry > Algebraic geometry > Abelian variety,Article
@@ -2203,7 +2203,7 @@ n2201,Parallel postulate,parallel-postulate.html,Mathematics > Pure Mathematics 
 n2202,Hyperbolic triangle,hyperbolic-triangle.html,Mathematics > Pure Mathematics > Geometry > Non-Euclidean geometry > Hyperbolic triangle,Reference entry
 n2203,Hyperbolic manifold,hyperbolic-manifold.html,Mathematics > Pure Mathematics > Geometry > Non-Euclidean geometry > Hyperbolic manifold,Reference entry
 n2204,Metric geometry,metric-geometry.html,Mathematics > Pure Mathematics > Geometry > Metric geometry,Topic overview
-n2205,Metric space,metric-space.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Metric space,Reference entry
+n2205,Metric space,metric-space.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Metric space,Article
 n2206,Length space,length-space.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Length space,Reference entry
 n2207,Geodesic metric space,geodesic-metric-space.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Geodesic metric space,Reference entry
 n2208,Gromov–Hausdorff distance,gromovhausdorff-distance.html,Mathematics > Pure Mathematics > Geometry > Metric geometry > Gromov–Hausdorff distance,Reference entry
@@ -2274,14 +2274,14 @@ n2272,Fisher information metric,fisher-information-metric.html,Mathematics > Pur
 n2273,Statistical manifold,statistical-manifold.html,Mathematics > Pure Mathematics > Geometry > Information and noncommutative geometry > Statistical manifold,Reference entry
 n2274,Contact geometry,contact-geometry.html,Mathematics > Pure Mathematics > Geometry > Information and noncommutative geometry > Contact geometry,Reference entry
 n2275,Geometric topology and low dimensions,geometric-topology-and-low-dimensions.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions,Topic overview
-n2276,3-manifold,3-manifold.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > 3-manifold,Reference entry
-n2277,4-manifold,4-manifold.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > 4-manifold,Reference entry
+n2276,3-manifold,3-manifold.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > 3-manifold,Article
+n2277,4-manifold,4-manifold.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > 4-manifold,Article
 n2278,Hyperbolic 3-manifold,hyperbolic-3-manifold.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Hyperbolic 3-manifold,Reference entry
 n2279,Geometrization conjecture,geometrization-conjecture.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Geometrization conjecture,Reference entry
 n2280,Heegaard splitting,heegaard-splitting.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Heegaard splitting,Reference entry
 n2281,Thurston geometrization conjecture,thurston-geometrization-conjecture.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Thurston geometrization conjecture,Reference entry
 n2282,Dehn surgery,dehn-surgery.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Dehn surgery,Reference entry
-n2283,Knot complement,knot-complement.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Knot complement,Reference entry
+n2283,Knot complement,knot-complement.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Knot complement,Article
 n2284,Mapping class group,mapping-class-group.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Mapping class group,Reference entry
 n2285,Handlebody,handlebody.html,Mathematics > Pure Mathematics > Geometry > Geometric topology and low dimensions > Handlebody,Reference entry
 n2286,Affine And Projective Geometry,affine-and-projective-geometry.html,Mathematics > Pure Mathematics > Geometry > Affine And Projective Geometry,Topic overview
@@ -2361,71 +2361,71 @@ n2359,Continuum (topology),continuum-topology.html,Mathematics > Pure Mathematic
 n2360,Topologist's sine curve,topologist-s-sine-curve.html,Mathematics > Pure Mathematics > Topology > Connectedness and dimension > Topologist's sine curve,Article
 n2361,Algebraic topology,algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology,Topic overview
 n2362,Homotopy,homotopy.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy,Topic overview
-n2363,Homotopy equivalence,homotopy-equivalence.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Homotopy equivalence,Reference entry
-n2364,Fundamental group,fundamental-group.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Fundamental group,Reference entry
-n2365,Homotopy group,homotopy-group.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Homotopy group,Reference entry
+n2363,Homotopy equivalence,homotopy-equivalence.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Homotopy equivalence,Article
+n2364,Fundamental group,fundamental-group.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Fundamental group,Article
+n2365,Homotopy group,homotopy-group.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Homotopy group,Article
 n2366,Null-homotopy,null-homotopy.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Null-homotopy,Reference entry
-n2367,Loop space,loop-space.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Loop space,Reference entry
+n2367,Loop space,loop-space.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Loop space,Article
 n2368,Contractible space,contractible-space.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy > Contractible space,Reference entry
-n2369,Homotopy group,homotopy-group--algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy group,Reference entry
-n2370,Fundamental group,fundamental-group--algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Fundamental group,Reference entry
+n2369,Homotopy group,homotopy-group--algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homotopy group,Article
+n2370,Fundamental group,fundamental-group--algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Fundamental group,Article
 n2371,Covering space,covering-space.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Covering space,Reference entry
 n2372,Singular homology,singular-homology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Singular homology,Reference entry
 n2373,Simplicial homology,simplicial-homology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Simplicial homology,Reference entry
-n2374,Cohomology,cohomology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology,Topic overview
-n2375,Cohomology group,cohomology-group.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Cohomology group,Reference entry
-n2376,Cup product,cup-product.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Cup product,Reference entry
-n2377,Poincaré duality,poincare-duality.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Poincaré duality,Reference entry
+n2374,Cohomology,cohomology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology,Article
+n2375,Cohomology group,cohomology-group.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Cohomology group,Article
+n2376,Cup product,cup-product.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Cup product,Article
+n2377,Poincaré duality,poincare-duality.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Poincaré duality,Article
 n2378,Universal coefficient theorem,universal-coefficient-theorem.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Universal coefficient theorem,Reference entry
-n2379,Sheaf cohomology,sheaf-cohomology--cohomology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Sheaf cohomology,Reference entry
-n2380,de Rham cohomology,de-rham-cohomology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > de Rham cohomology,Reference entry
+n2379,Sheaf cohomology,sheaf-cohomology--cohomology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Sheaf cohomology,Article
+n2380,de Rham cohomology,de-rham-cohomology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > de Rham cohomology,Article
 n2381,Cup Products,cup-products.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Cup Products,Reference entry
 n2382,Cohomology Rings,cohomology-rings.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cohomology > Cohomology Rings,Reference entry
 n2383,Cellular homology,cellular-homology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Cellular homology,Reference entry
-n2384,Exact sequence,exact-sequence--algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Exact sequence,Reference entry
+n2384,Exact sequence,exact-sequence--algebraic-topology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Exact sequence,Article
 n2385,CW complex,cw-complex.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > CW complex,Reference entry
 n2386,Covering Spaces,covering-spaces.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Covering Spaces,Reference entry
 n2387,Homology,homology.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Homology,Reference entry
 n2388,Spectral Sequences,spectral-sequences.html,Mathematics > Pure Mathematics > Topology > Algebraic topology > Spectral Sequences,Reference entry
-n2389,Homotopy theory,homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory,Topic overview
-n2390,Homotopy theory,homotopy-theory--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Homotopy theory,Reference entry
-n2391,Homotopy equivalence,homotopy-equivalence--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Homotopy equivalence,Reference entry
+n2389,Homotopy theory,homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory,Article
+n2390,Homotopy theory,homotopy-theory--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Homotopy theory,Article
+n2391,Homotopy equivalence,homotopy-equivalence--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Homotopy equivalence,Article
 n2392,Homotopy category,homotopy-category.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Homotopy category,Reference entry
 n2393,Fibration,fibration.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Fibration,Reference entry
 n2394,Cofibration,cofibration.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Cofibration,Reference entry
-n2395,Fiber bundle,fiber-bundle.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Fiber bundle,Reference entry
+n2395,Fiber bundle,fiber-bundle.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Fiber bundle,Article
 n2396,Spectral sequence,spectral-sequence--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Spectral sequence,Reference entry
 n2397,Postnikov system,postnikov-system.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Postnikov system,Reference entry
-n2398,Loop space,loop-space--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Loop space,Reference entry
+n2398,Loop space,loop-space--homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Loop space,Article
 n2399,Stable homotopy theory,stable-homotopy-theory.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Stable homotopy theory,Reference entry
 n2400,Homotopy Groups,homotopy-groups.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Homotopy Groups,Reference entry
 n2401,Fibrations And Cofibrations,fibrations-and-cofibrations.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Fibrations And Cofibrations,Reference entry
 n2402,Stable Homotopy,stable-homotopy.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Stable Homotopy,Reference entry
 n2403,Spectra,spectra.html,Mathematics > Pure Mathematics > Topology > Homotopy theory > Spectra,Reference entry
 n2404,Cohomology theories,cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories,Topic overview
-n2405,Cohomology,cohomology--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology,Topic overview
-n2406,Cohomology group,cohomology-group--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Cohomology group,Reference entry
-n2407,Cup product,cup-product--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Cup product,Reference entry
-n2408,Poincaré duality,poincare-duality--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Poincaré duality,Reference entry
+n2405,Cohomology,cohomology--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology,Article
+n2406,Cohomology group,cohomology-group--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Cohomology group,Article
+n2407,Cup product,cup-product--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Cup product,Article
+n2408,Poincaré duality,poincare-duality--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Poincaré duality,Article
 n2409,Universal coefficient theorem,universal-coefficient-theorem--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Universal coefficient theorem,Reference entry
-n2410,Sheaf cohomology,sheaf-cohomology--cohomology-2.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Sheaf cohomology,Reference entry
-n2411,de Rham cohomology,de-rham-cohomology--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > de Rham cohomology,Reference entry
+n2410,Sheaf cohomology,sheaf-cohomology--cohomology-2.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > Sheaf cohomology,Article
+n2411,de Rham cohomology,de-rham-cohomology--cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology > de Rham cohomology,Article
 n2412,Čech cohomology,cech-cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Čech cohomology,Reference entry
-n2413,de Rham cohomology,de-rham-cohomology--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > de Rham cohomology,Reference entry
+n2413,de Rham cohomology,de-rham-cohomology--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > de Rham cohomology,Article
 n2414,Alexander–Spanier cohomology,alexanderspanier-cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Alexander–Spanier cohomology,Reference entry
-n2415,Sheaf cohomology,sheaf-cohomology--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Sheaf cohomology,Reference entry
+n2415,Sheaf cohomology,sheaf-cohomology--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Sheaf cohomology,Article
 n2416,Group cohomology,group-cohomology.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Group cohomology,Reference entry
 n2417,Extraordinary cohomology theory,extraordinary-cohomology-theory.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Extraordinary cohomology theory,Reference entry
 n2418,Cohomology operation,cohomology-operation.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cohomology operation,Reference entry
-n2419,Cup product,cup-product--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cup product,Reference entry
-n2420,Poincaré duality,poincare-duality--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Poincaré duality,Reference entry
-n2421,Differential topology,differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology,Topic overview
-n2422,Differential topology,differential-topology--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Differential topology,Reference entry
-n2423,Smooth manifold,smooth-manifold--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold,Topic overview
-n2424,Chart (topology),chart-topology--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Chart (topology),Reference entry
-n2425,Atlas (topology),atlas-topology--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Atlas (topology),Reference entry
+n2419,Cup product,cup-product--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Cup product,Article
+n2420,Poincaré duality,poincare-duality--cohomology-theories.html,Mathematics > Pure Mathematics > Topology > Cohomology theories > Poincaré duality,Article
+n2421,Differential topology,differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology,Article
+n2422,Differential topology,differential-topology--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Differential topology,Article
+n2423,Smooth manifold,smooth-manifold--differential-topology.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold,Article
+n2424,Chart (topology),chart-topology--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Chart (topology),Article
+n2425,Atlas (topology),atlas-topology--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Atlas (topology),Article
 n2426,Tangent space,tangent-space--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Tangent space,Article
-n2427,Cotangent space,cotangent-space--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Cotangent space,Reference entry
+n2427,Cotangent space,cotangent-space--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Cotangent space,Article
 n2428,Immersion (mathematics),immersion-mathematics--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Immersion (mathematics),Article
 n2429,Embedding,embedding--smooth-manifold.html,Mathematics > Pure Mathematics > Topology > Differential topology > Smooth manifold > Embedding,Article
 n2430,Transversality (mathematics),transversality-mathematics.html,Mathematics > Pure Mathematics > Topology > Differential topology > Transversality (mathematics),Reference entry
@@ -2441,15 +2441,15 @@ n2439,Transversality,transversality.html,Mathematics > Pure Mathematics > Topolo
 n2440,Handle Decompositions,handle-decompositions.html,Mathematics > Pure Mathematics > Topology > Differential topology > Handle Decompositions,Reference entry
 n2441,Geometric topology,geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology,Topic overview
 n2442,Geometric topology,geometric-topology--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Geometric topology,Reference entry
-n2443,3-manifold,3-manifold--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > 3-manifold,Reference entry
-n2444,4-manifold,4-manifold--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > 4-manifold,Reference entry
-n2445,Knot theory,knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory,Topic overview
-n2446,Knot invariant,knot-invariant.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Knot invariant,Reference entry
+n2443,3-manifold,3-manifold--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > 3-manifold,Article
+n2444,4-manifold,4-manifold--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > 4-manifold,Article
+n2445,Knot theory,knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory,Article
+n2446,Knot invariant,knot-invariant.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Knot invariant,Article
 n2447,Jones polynomial,jones-polynomial.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Jones polynomial,Reference entry
 n2448,Alexander polynomial,alexander-polynomial.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Alexander polynomial,Reference entry
-n2449,Reidemeister move,reidemeister-move.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Reidemeister move,Reference entry
-n2450,Braid group,braid-group.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Braid group,Reference entry
-n2451,Knot complement,knot-complement--knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Knot complement,Reference entry
+n2449,Reidemeister move,reidemeister-move.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Reidemeister move,Article
+n2450,Braid group,braid-group.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Braid group,Article
+n2451,Knot complement,knot-complement--knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot theory > Knot complement,Article
 n2452,Link (knot theory),link-knot-theory.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Link (knot theory),Reference entry
 n2453,Homeomorphism,homeomorphism--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Homeomorphism,Article
 n2454,Mapping class group,mapping-class-group--geometric-topology.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Mapping class group,Reference entry
@@ -2463,21 +2463,21 @@ n2461,Knot Polynomials,knot-polynomials.html,Mathematics > Pure Mathematics > To
 n2462,Braid Groups,braid-groups.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Knot And Link Theory > Braid Groups,Reference entry
 n2463,Three Manifolds,three-manifolds.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Three Manifolds,Reference entry
 n2464,Four Manifolds,four-manifolds.html,Mathematics > Pure Mathematics > Topology > Geometric topology > Four Manifolds,Reference entry
-n2465,Knot theory,knot-theory--topology.html,Mathematics > Pure Mathematics > Topology > Knot theory,Topic overview
+n2465,Knot theory,knot-theory--topology.html,Mathematics > Pure Mathematics > Topology > Knot theory,Article
 n2466,Knot (mathematics),knot-mathematics.html,Mathematics > Pure Mathematics > Topology > Knot theory > Knot (mathematics),Reference entry
-n2467,Knot invariant,knot-invariant--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Knot invariant,Reference entry
+n2467,Knot invariant,knot-invariant--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Knot invariant,Article
 n2468,Jones polynomial,jones-polynomial--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Jones polynomial,Reference entry
 n2469,Alexander polynomial,alexander-polynomial--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Alexander polynomial,Reference entry
-n2470,Reidemeister move,reidemeister-move--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Reidemeister move,Reference entry
-n2471,Braid group,braid-group--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Braid group,Reference entry
+n2470,Reidemeister move,reidemeister-move--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Reidemeister move,Article
+n2471,Braid group,braid-group--knot-theory.html,Mathematics > Pure Mathematics > Topology > Knot theory > Braid group,Article
 n2472,Torus knot,torus-knot.html,Mathematics > Pure Mathematics > Topology > Knot theory > Torus knot,Reference entry
 n2473,Hyperbolic knot,hyperbolic-knot.html,Mathematics > Pure Mathematics > Topology > Knot theory > Hyperbolic knot,Reference entry
 n2474,Seifert surface,seifert-surface.html,Mathematics > Pure Mathematics > Topology > Knot theory > Seifert surface,Reference entry
-n2475,Knot complement,knot-complement--knot-theory-2.html,Mathematics > Pure Mathematics > Topology > Knot theory > Knot complement,Reference entry
+n2475,Knot complement,knot-complement--knot-theory-2.html,Mathematics > Pure Mathematics > Topology > Knot theory > Knot complement,Article
 n2476,Low-dimensional topology,low-dimensional-topology--topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology,Topic overview
 n2477,Low-dimensional topology,low-dimensional-topology--low-dimensional-topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > Low-dimensional topology,Reference entry
-n2478,3-manifold,3-manifold--low-dimensional-topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > 3-manifold,Reference entry
-n2479,4-manifold,4-manifold--low-dimensional-topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > 4-manifold,Reference entry
+n2478,3-manifold,3-manifold--low-dimensional-topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > 3-manifold,Article
+n2479,4-manifold,4-manifold--low-dimensional-topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > 4-manifold,Article
 n2480,Contact topology,contact-topology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > Contact topology,Reference entry
 n2481,Heegaard Floer homology,heegaard-floer-homology.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > Heegaard Floer homology,Reference entry
 n2482,Seiberg–Witten invariant,seibergwitten-invariant.html,Mathematics > Pure Mathematics > Topology > Low-dimensional topology > Seiberg–Witten invariant,Reference entry
@@ -2488,17 +2488,17 @@ n2486,Dehn filling,dehn-filling.html,Mathematics > Pure Mathematics > Topology >
 n2487,Manifolds and bundles,manifolds-and-bundles.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles,Topic overview
 n2488,Topological manifold,topological-manifold.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Topological manifold,Reference entry
 n2489,Smooth structure,smooth-structure.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Smooth structure,Reference entry
-n2490,Tangent bundle,tangent-bundle--manifolds-and-bundles.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Tangent bundle,Reference entry
+n2490,Tangent bundle,tangent-bundle--manifolds-and-bundles.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Tangent bundle,Article
 n2491,Vector bundle,vector-bundle.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Vector bundle,Reference entry
 n2492,Principal bundle,principal-bundle.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Principal bundle,Reference entry
-n2493,Fiber bundle,fiber-bundle--manifolds-and-bundles.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Fiber bundle,Reference entry
+n2493,Fiber bundle,fiber-bundle--manifolds-and-bundles.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Fiber bundle,Article
 n2494,Characteristic class,characteristic-class.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Characteristic class,Reference entry
 n2495,Stiefel–Whitney class,stiefelwhitney-class.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Stiefel–Whitney class,Reference entry
 n2496,Chern class,chern-class.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Chern class,Reference entry
 n2497,Euler class,euler-class.html,Mathematics > Pure Mathematics > Topology > Manifolds and bundles > Euler class,Reference entry
 n2498,Topological groups,topological-groups.html,Mathematics > Pure Mathematics > Topology > Topological groups,Topic overview
 n2499,Topological group,topological-group.html,Mathematics > Pure Mathematics > Topology > Topological groups > Topological group,Reference entry
-n2500,Lie group,lie-group--topological-groups.html,Mathematics > Pure Mathematics > Topology > Topological groups > Lie group,Reference entry
+n2500,Lie group,lie-group--topological-groups.html,Mathematics > Pure Mathematics > Topology > Topological groups > Lie group,Article
 n2501,Locally compact group,locally-compact-group.html,Mathematics > Pure Mathematics > Topology > Topological groups > Locally compact group,Reference entry
 n2502,Compact group,compact-group.html,Mathematics > Pure Mathematics > Topology > Topological groups > Compact group,Reference entry
 n2503,Haar measure,haar-measure--topological-groups.html,Mathematics > Pure Mathematics > Topology > Topological groups > Haar measure,Article
@@ -2525,7 +2525,7 @@ n2523,Stationary set,stationary-set.html,Mathematics > Pure Mathematics > Topolo
 n2524,Clubs and stationary sets,clubs-and-stationary-sets.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Clubs and stationary sets,Reference entry
 n2525,Point-set topology,point-set-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology,Topic overview
 n2526,Point-set topology,point-set-topology--point-set-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Point-set topology,Reference entry
-n2527,Metric space,metric-space--point-set-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Metric space,Reference entry
+n2527,Metric space,metric-space--point-set-topology.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Metric space,Article
 n2528,Metrizable space,metrizable-space.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Metrizable space,Reference entry
 n2529,First-countable space,first-countable-space.html,Mathematics > Pure Mathematics > Topology > Point-set topology > First-countable space,Reference entry
 n2530,Second-countable space,second-countable-space.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Second-countable space,Reference entry
@@ -2550,8 +2550,8 @@ n2548,Cantor space,cantor-space.html,Mathematics > Pure Mathematics > Topology >
 n2549,Borel equivalence relation,borel-equivalence-relation.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Borel equivalence relation,Reference entry
 n2550,Perfect set property,perfect-set-property.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Perfect set property,Reference entry
 n2551,Lusin's theorem,lusin-s-theorem.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Lusin's theorem,Reference entry
-n2552,Topological dynamics,topological-dynamics--topology.html,Mathematics > Pure Mathematics > Topology > Topological dynamics,Topic overview
-n2553,Topological dynamics,topological-dynamics--topological-dynamics.html,Mathematics > Pure Mathematics > Topology > Topological dynamics > Topological dynamics,Reference entry
+n2552,Topological dynamics,topological-dynamics--topology.html,Mathematics > Pure Mathematics > Topology > Topological dynamics,Article
+n2553,Topological dynamics,topological-dynamics--topological-dynamics.html,Mathematics > Pure Mathematics > Topology > Topological dynamics > Topological dynamics,Article
 n2554,Topological entropy,topological-entropy.html,Mathematics > Pure Mathematics > Topology > Topological dynamics > Topological entropy,Reference entry
 n2555,Minimal dynamical system,minimal-dynamical-system.html,Mathematics > Pure Mathematics > Topology > Topological dynamics > Minimal dynamical system,Reference entry
 n2556,Symbolic dynamics,symbolic-dynamics.html,Mathematics > Pure Mathematics > Topology > Topological dynamics > Symbolic dynamics,Reference entry
@@ -2568,14 +2568,14 @@ n2566,Persistence module,persistence-module.html,Mathematics > Pure Mathematics 
 n2567,Barcode (topology),barcode-topology.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent homology > Barcode (topology),Article
 n2568,Vietoris–Rips complex,vietorisrips-complex.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent homology > Vietoris–Rips complex,Article
 n2569,Stability theorem,stability-theorem.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent homology > Stability theorem,Reference entry
-n2570,Persistence diagram,persistence-diagram.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent homology > Persistence diagram,Reference entry
+n2570,Persistence diagram,persistence-diagram.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent homology > Persistence diagram,Article
 n2571,Persistent landscape,persistent-landscape.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent homology > Persistent landscape,Article
 n2572,Topological data analysis,topological-data-analysis.html,Mathematics > Pure Mathematics > Topology > Applied topology > Topological data analysis,Article
 n2573,Mapper algorithm,mapper-algorithm.html,Mathematics > Pure Mathematics > Topology > Applied topology > Mapper algorithm,Reference entry
-n2574,Reeb graph,reeb-graph.html,Mathematics > Pure Mathematics > Topology > Applied topology > Reeb graph,Reference entry
+n2574,Reeb graph,reeb-graph.html,Mathematics > Pure Mathematics > Topology > Applied topology > Reeb graph,Article
 n2575,Vietoris–Rips complex,vietorisrips-complex--applied-topology.html,Mathematics > Pure Mathematics > Topology > Applied topology > Vietoris–Rips complex,Article
 n2576,Čech complex,cech-complex.html,Mathematics > Pure Mathematics > Topology > Applied topology > Čech complex,Reference entry
-n2577,Simplicial complex,simplicial-complex.html,Mathematics > Pure Mathematics > Topology > Applied topology > Simplicial complex,Reference entry
+n2577,Simplicial complex,simplicial-complex.html,Mathematics > Pure Mathematics > Topology > Applied topology > Simplicial complex,Article
 n2578,Persistent landscape,persistent-landscape--applied-topology.html,Mathematics > Pure Mathematics > Topology > Applied topology > Persistent landscape,Article
 n2579,Barcode (topology),barcode-topology--applied-topology.html,Mathematics > Pure Mathematics > Topology > Applied topology > Barcode (topology),Article
 n2580,Reconstruction Of Shapes,reconstruction-of-shapes.html,Mathematics > Pure Mathematics > Topology > Applied topology > Reconstruction Of Shapes,Reference entry
@@ -2605,9 +2605,9 @@ n2603,Frame (mathematics),frame-mathematics.html,Mathematics > Pure Mathematics 
 n2604,Stone duality,stone-duality.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Stone duality,Reference entry
 n2605,Compactly generated space,compactly-generated-space.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Compactly generated space,Reference entry
 n2606,Cartesian closed category,cartesian-closed-category.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Cartesian closed category,Reference entry
-n2607,Computational topology,computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology,Topic overview
-n2608,Computational topology,computational-topology--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Computational topology,Reference entry
-n2609,Simplicial complex,simplicial-complex--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Simplicial complex,Reference entry
+n2607,Computational topology,computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology,Article
+n2608,Computational topology,computational-topology--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Computational topology,Article
+n2609,Simplicial complex,simplicial-complex--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Simplicial complex,Article
 n2610,Alpha complex,alpha-complex.html,Mathematics > Pure Mathematics > Topology > Computational topology > Alpha complex,Reference entry
 n2611,Discrete Morse theory,discrete-morse-theory.html,Mathematics > Pure Mathematics > Topology > Computational topology > Discrete Morse theory,Reference entry
 n2612,Persistent homology,persistent-homology--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology,Article
@@ -2615,12 +2615,12 @@ n2613,Persistence module,persistence-module--persistent-homology.html,Mathematic
 n2614,Barcode (topology),barcode-topology--persistent-homology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology > Barcode (topology),Article
 n2615,Vietoris–Rips complex,vietorisrips-complex--persistent-homology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology > Vietoris–Rips complex,Article
 n2616,Stability theorem,stability-theorem--persistent-homology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology > Stability theorem,Reference entry
-n2617,Persistence diagram,persistence-diagram--persistent-homology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology > Persistence diagram,Reference entry
+n2617,Persistence diagram,persistence-diagram--persistent-homology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology > Persistence diagram,Article
 n2618,Persistent landscape,persistent-landscape--persistent-homology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Persistent homology > Persistent landscape,Article
 n2619,Homology computation,homology-computation.html,Mathematics > Pure Mathematics > Topology > Computational topology > Homology computation,Reference entry
 n2620,Mesh generation,mesh-generation.html,Mathematics > Pure Mathematics > Topology > Computational topology > Mesh generation,Reference entry
 n2621,Topological simplification,topological-simplification.html,Mathematics > Pure Mathematics > Topology > Computational topology > Topological simplification,Reference entry
-n2622,Reeb graph,reeb-graph--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Reeb graph,Reference entry
+n2622,Reeb graph,reeb-graph--computational-topology.html,Mathematics > Pure Mathematics > Topology > Computational topology > Reeb graph,Article
 n2623,Contour tree,contour-tree.html,Mathematics > Pure Mathematics > Topology > Computational topology > Contour tree,Reference entry
 n2624,Manifold Theory,manifold-theory.html,Mathematics > Pure Mathematics > Topology > Manifold Theory,Topic overview
 n2625,Topological Manifolds,topological-manifolds.html,Mathematics > Pure Mathematics > Topology > Manifold Theory > Topological Manifolds,Reference entry
