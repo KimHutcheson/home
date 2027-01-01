@@ -1831,7 +1831,7 @@ n1829,Structure sheaf,structure-sheaf.html,Mathematics > Pure Mathematics > Alge
 n1830,Fiber product of schemes,fiber-product-of-schemes.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Scheme (mathematics) > Fiber product of schemes,Reference entry
 n1831,Noetherian scheme,noetherian-scheme.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Scheme (mathematics) > Noetherian scheme,Reference entry
 n1832,Étale morphism,etale-morphism.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Scheme (mathematics) > Étale morphism,Reference entry
-n1833,Sheaf (mathematics),sheaf-mathematics.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Sheaf (mathematics),Reference entry
+n1833,Sheaf (mathematics),sheaf-mathematics.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Sheaf (mathematics),Article
 n1834,Morphism of schemes,morphism-of-schemes.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Morphism of schemes,Reference entry
 n1835,Spectrum of a ring,spectrum-of-a-ring.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Spectrum of a ring,Reference entry
 n1836,Zariski topology,zariski-topology.html,Mathematics > Pure Mathematics > Algebra > Algebraic geometry foundations > Zariski topology,Reference entry
@@ -2515,7 +2515,7 @@ n2513,Homogeneous Spaces,homogeneous-spaces.html,Mathematics > Pure Mathematics 
 n2514,Set-theoretic topology,set-theoretic-topology.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology,Topic overview
 n2515,Set-theoretic topology,set-theoretic-topology--set-theoretic-topology.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Set-theoretic topology,Reference entry
 n2516,Forcing (mathematics),forcing-mathematics.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Forcing (mathematics),Reference entry
-n2517,Continuum hypothesis,continuum-hypothesis.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Continuum hypothesis,Reference entry
+n2517,Continuum hypothesis,continuum-hypothesis.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Continuum hypothesis,Article
 n2518,Suslin line,suslin-line.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Suslin line,Reference entry
 n2519,Normal Moore space conjecture,normal-moore-space-conjecture.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Normal Moore space conjecture,Reference entry
 n2520,Ostaszewski space,ostaszewski-space.html,Mathematics > Pure Mathematics > Topology > Set-theoretic topology > Ostaszewski space,Reference entry
@@ -2541,7 +2541,7 @@ n2539,Quotient Topology,quotient-topology.html,Mathematics > Pure Mathematics > 
 n2540,Metrizability,metrizability.html,Mathematics > Pure Mathematics > Topology > Point-set topology > Metrizability,Reference entry
 n2541,Descriptive topology,descriptive-topology.html,Mathematics > Pure Mathematics > Topology > Descriptive topology,Topic overview
 n2542,Descriptive set theory,descriptive-set-theory.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Descriptive set theory,Reference entry
-n2543,Polish space,polish-space.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Polish space,Reference entry
+n2543,Polish space,polish-space.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Polish space,Article
 n2544,Borel set,borel-set.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Borel set,Reference entry
 n2545,Analytic set,analytic-set.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Analytic set,Reference entry
 n2546,Projective hierarchy,projective-hierarchy.html,Mathematics > Pure Mathematics > Topology > Descriptive topology > Projective hierarchy,Reference entry
@@ -2598,7 +2598,7 @@ n2596,Categorical topology,categorical-topology.html,Mathematics > Pure Mathemat
 n2597,Topos,topos.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Topos,Reference entry
 n2598,Grothendieck topology,grothendieck-topology.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Grothendieck topology,Reference entry
 n2599,Site (mathematics),site-mathematics.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Site (mathematics),Reference entry
-n2600,Sheaf (mathematics),sheaf-mathematics--categorical-topology.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Sheaf (mathematics),Reference entry
+n2600,Sheaf (mathematics),sheaf-mathematics--categorical-topology.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Sheaf (mathematics),Article
 n2601,Locale (mathematics),locale-mathematics.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Locale (mathematics),Reference entry
 n2602,Pointless topology,pointless-topology.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Pointless topology,Reference entry
 n2603,Frame (mathematics),frame-mathematics.html,Mathematics > Pure Mathematics > Topology > Categorical topology > Frame (mathematics),Reference entry
@@ -2969,36 +2969,36 @@ n2967,Dynamics In Number Theory,dynamics-in-number-theory.html,Mathematics > Pur
 n2968,Arithmetic Statistics,arithmetic-statistics.html,Mathematics > Pure Mathematics > Number Theory > Number Theoretic Structures > Arithmetic Statistics,Reference entry
 n2969,Cryptographic Number Theory,cryptographic-number-theory--number-theoretic-structures.html,Mathematics > Pure Mathematics > Number Theory > Number Theoretic Structures > Cryptographic Number Theory,Reference entry
 n2970,Mathematical Logic,mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic,Article
-n2971,Propositional logic,propositional-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic,Topic overview
-n2972,Propositional calculus,propositional-calculus.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Propositional calculus,Reference entry
-n2973,Logical connective,logical-connective.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Logical connective,Reference entry
-n2974,Truth table,truth-table.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Truth table,Reference entry
-n2975,Tautology (logic),tautology-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Tautology (logic),Reference entry
-n2976,Normal form (logic),normal-form-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Normal form (logic),Reference entry
-n2977,Boolean satisfiability problem,boolean-satisfiability-problem.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Boolean satisfiability problem,Reference entry
-n2978,Resolution (logic),resolution-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Resolution (logic),Reference entry
-n2979,Logical equivalence,logical-equivalence.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Logical equivalence,Reference entry
-n2980,Material implication,material-implication.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Material implication,Reference entry
-n2981,Boolean algebra,boolean-algebra.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Boolean algebra,Reference entry
-n2982,First-order logic,first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic,Topic overview
-n2983,First-order logic,first-order-logic--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic,Topic overview
-n2984,Predicate (mathematical logic),predicate-mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Predicate (mathematical logic),Reference entry
+n2971,Propositional logic,propositional-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic,Article
+n2972,Propositional calculus,propositional-calculus.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Propositional calculus,Article
+n2973,Logical connective,logical-connective.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Logical connective,Article
+n2974,Truth table,truth-table.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Truth table,Article
+n2975,Tautology (logic),tautology-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Tautology (logic),Article
+n2976,Normal form (logic),normal-form-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Normal form (logic),Article
+n2977,Boolean satisfiability problem,boolean-satisfiability-problem.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Boolean satisfiability problem,Article
+n2978,Resolution (logic),resolution-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Resolution (logic),Article
+n2979,Logical equivalence,logical-equivalence.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Logical equivalence,Article
+n2980,Material implication,material-implication.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Material implication,Article
+n2981,Boolean algebra,boolean-algebra.html,Mathematics > Pure Mathematics > Mathematical Logic > Propositional logic > Boolean algebra,Article
+n2982,First-order logic,first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic,Article
+n2983,First-order logic,first-order-logic--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic,Article
+n2984,Predicate (mathematical logic),predicate-mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Predicate (mathematical logic),Article
 n2985,Universal quantification,universal-quantification.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Universal quantification,Reference entry
 n2986,Existential quantification,existential-quantification.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Existential quantification,Reference entry
 n2987,Logical connective,logical-connective--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Logical connective,Reference entry
 n2988,Interpretation (logic),interpretation-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Interpretation (logic),Reference entry
-n2989,Gödel's completeness theorem,godel-s-completeness-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Gödel's completeness theorem,Reference entry
-n2990,Predicate (mathematical logic),predicate-mathematical-logic--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Predicate (mathematical logic),Reference entry
+n2989,Gödel's completeness theorem,godel-s-completeness-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > First-order logic > Gödel's completeness theorem,Article
+n2990,Predicate (mathematical logic),predicate-mathematical-logic--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Predicate (mathematical logic),Article
 n2991,Quantifier (logic),quantifier-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Quantifier (logic),Reference entry
 n2992,Syntax (logic),syntax-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Syntax (logic),Reference entry
 n2993,Semantics (logic),semantics-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Semantics (logic),Reference entry
 n2994,Soundness theorem,soundness-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Soundness theorem,Reference entry
-n2995,Gödel's completeness theorem,godel-s-completeness-theorem--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Gödel's completeness theorem,Reference entry
+n2995,Gödel's completeness theorem,godel-s-completeness-theorem--first-order-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Gödel's completeness theorem,Article
 n2996,Compactness theorem,compactness-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Compactness theorem,Reference entry
 n2997,Löwenheim–Skolem theorem,lowenheimskolem-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Löwenheim–Skolem theorem,Reference entry
 n2998,Skolem normal form,skolem-normal-form.html,Mathematics > Pure Mathematics > Mathematical Logic > First-order logic > Skolem normal form,Reference entry
-n2999,Proof theory,proof-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory,Topic overview
-n3000,Proof theory,proof-theory--proof-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Proof theory,Reference entry
+n2999,Proof theory,proof-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory,Article
+n3000,Proof theory,proof-theory--proof-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Proof theory,Article
 n3001,Natural deduction,natural-deduction.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Natural deduction,Reference entry
 n3002,Sequent calculus,sequent-calculus.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Sequent calculus,Reference entry
 n3003,Cut-elimination theorem,cut-elimination-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Cut-elimination theorem,Reference entry
@@ -3010,8 +3010,8 @@ n3008,Proof complexity,proof-complexity.html,Mathematics > Pure Mathematics > Ma
 n3009,Ordinal analysis,ordinal-analysis.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Ordinal analysis,Reference entry
 n3010,Formal Proof Systems,formal-proof-systems.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Formal Proof Systems,Reference entry
 n3011,Cut Elimination,cut-elimination.html,Mathematics > Pure Mathematics > Mathematical Logic > Proof theory > Cut Elimination,Reference entry
-n3012,Model theory,model-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory,Topic overview
-n3013,Model theory,model-theory--model-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Model theory,Reference entry
+n3012,Model theory,model-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory,Article
+n3013,Model theory,model-theory--model-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Model theory,Article
 n3014,Structure (mathematical logic),structure-mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Structure (mathematical logic),Reference entry
 n3015,Elementary equivalence,elementary-equivalence.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Elementary equivalence,Reference entry
 n3016,Elementary embedding,elementary-embedding.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Elementary embedding,Reference entry
@@ -3023,20 +3023,20 @@ n3021,Ultraproduct,ultraproduct.html,Mathematics > Pure Mathematics > Mathematic
 n3022,Quantifier elimination,quantifier-elimination.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Quantifier elimination,Reference entry
 n3023,First Order Structures,first-order-structures.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > First Order Structures,Reference entry
 n3024,Compactness Theorem,compactness-theorem--model-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Model theory > Compactness Theorem,Reference entry
-n3025,Set theory,set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory,Topic overview
-n3026,Set theory,set-theory--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory,Topic overview
+n3025,Set theory,set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory,Article
+n3026,Set theory,set-theory--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory,Article
 n3027,Zermelo–Fraenkel set theory,zermelofraenkel-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Zermelo–Fraenkel set theory,Reference entry
-n3028,Axiom of choice,axiom-of-choice.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Axiom of choice,Reference entry
-n3029,Ordinal number,ordinal-number.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Ordinal number,Reference entry
-n3030,Cardinal number,cardinal-number.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Cardinal number,Reference entry
-n3031,Power set,power-set.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Power set,Reference entry
-n3032,Continuum hypothesis,continuum-hypothesis--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Continuum hypothesis,Reference entry
+n3028,Axiom of choice,axiom-of-choice.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Axiom of choice,Article
+n3029,Ordinal number,ordinal-number.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Ordinal number,Article
+n3030,Cardinal number,cardinal-number.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Cardinal number,Article
+n3031,Power set,power-set.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Power set,Article
+n3032,Continuum hypothesis,continuum-hypothesis--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Set theory > Continuum hypothesis,Article
 n3033,Zermelo–Fraenkel set theory,zermelofraenkel-set-theory--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Zermelo–Fraenkel set theory,Reference entry
-n3034,Axiom of choice,axiom-of-choice--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Axiom of choice,Reference entry
-n3035,Ordinal number,ordinal-number--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Ordinal number,Reference entry
-n3036,Cardinal number,cardinal-number--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Cardinal number,Reference entry
+n3034,Axiom of choice,axiom-of-choice--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Axiom of choice,Article
+n3035,Ordinal number,ordinal-number--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Ordinal number,Article
+n3036,Cardinal number,cardinal-number--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Cardinal number,Article
 n3037,Axiom of infinity,axiom-of-infinity.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Axiom of infinity,Reference entry
-n3038,Power set,power-set--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Power set,Reference entry
+n3038,Power set,power-set--set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Power set,Article
 n3039,Cumulative hierarchy,cumulative-hierarchy.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Cumulative hierarchy,Reference entry
 n3040,Well-order,well-order.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Well-order,Reference entry
 n3041,Axiom of regularity,axiom-of-regularity.html,Mathematics > Pure Mathematics > Mathematical Logic > Set theory > Axiom of regularity,Reference entry
@@ -3049,7 +3049,7 @@ n3047,Descriptive set theory,descriptive-set-theory--mathematical-logic.html,Mat
 n3048,Borel hierarchy,borel-hierarchy.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Borel hierarchy,Reference entry
 n3049,Projective hierarchy,projective-hierarchy--descriptive-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Projective hierarchy,Reference entry
 n3050,Analytic set,analytic-set--descriptive-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Analytic set,Reference entry
-n3051,Polish space,polish-space--descriptive-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Polish space,Reference entry
+n3051,Polish space,polish-space--descriptive-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Polish space,Article
 n3052,Borel determinacy theorem,borel-determinacy-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Borel determinacy theorem,Reference entry
 n3053,Borel equivalence relation,borel-equivalence-relation--descriptive-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Borel equivalence relation,Reference entry
 n3054,Perfect set property,perfect-set-property--descriptive-set-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Descriptive set theory > Perfect set property,Reference entry
@@ -3063,7 +3063,7 @@ n3061,Forcing and independence,forcing-and-independence.html,Mathematics > Pure 
 n3062,Forcing (mathematics),forcing-mathematics--forcing-and-independence.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Forcing (mathematics),Reference entry
 n3063,Generic filter,generic-filter.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Generic filter,Reference entry
 n3064,Cohen forcing,cohen-forcing.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Cohen forcing,Reference entry
-n3065,Continuum hypothesis,continuum-hypothesis--forcing-and-independence.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Continuum hypothesis,Reference entry
+n3065,Continuum hypothesis,continuum-hypothesis--forcing-and-independence.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Continuum hypothesis,Article
 n3066,Martin's axiom,martin-s-axiom--forcing-and-independence.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Martin's axiom,Reference entry
 n3067,Independence (mathematical logic),independence-mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Independence (mathematical logic),Reference entry
 n3068,Boolean-valued model,boolean-valued-model.html,Mathematics > Pure Mathematics > Mathematical Logic > Forcing and independence > Boolean-valued model,Reference entry
@@ -3081,19 +3081,19 @@ n3079,Huge cardinal,huge-cardinal.html,Mathematics > Pure Mathematics > Mathemat
 n3080,Woodin cardinal,woodin-cardinal.html,Mathematics > Pure Mathematics > Mathematical Logic > Large cardinals > Woodin cardinal,Reference entry
 n3081,Reinhardt cardinal,reinhardt-cardinal.html,Mathematics > Pure Mathematics > Mathematical Logic > Large cardinals > Reinhardt cardinal,Reference entry
 n3082,Elementary embedding,elementary-embedding--large-cardinals.html,Mathematics > Pure Mathematics > Mathematical Logic > Large cardinals > Elementary embedding,Reference entry
-n3083,Computability theory,computability-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory,Topic overview
-n3084,Computability theory,computability-theory--computability-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Computability theory,Reference entry
+n3083,Computability theory,computability-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory,Article
+n3084,Computability theory,computability-theory--computability-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Computability theory,Article
 n3085,Turing machine,turing-machine.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine,Topic overview
 n3086,Universal Turing machine,universal-turing-machine.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Universal Turing machine,Reference entry
-n3087,Halting problem,halting-problem.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Halting problem,Reference entry
+n3087,Halting problem,halting-problem.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Halting problem,Article
 n3088,Turing completeness,turing-completeness.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Turing completeness,Reference entry
-n3089,Computability theory,computability-theory--turing-machine.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Computability theory,Reference entry
+n3089,Computability theory,computability-theory--turing-machine.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Computability theory,Article
 n3090,Church–Turing thesis,churchturing-thesis.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Church–Turing thesis,Reference entry
 n3091,Oracle machine,oracle-machine.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing machine > Oracle machine,Reference entry
 n3092,Recursive function,recursive-function.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Recursive function,Reference entry
 n3093,Turing degree,turing-degree.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing degree,Reference entry
 n3094,Turing jump,turing-jump.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Turing jump,Reference entry
-n3095,Halting problem,halting-problem--computability-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Halting problem,Reference entry
+n3095,Halting problem,halting-problem--computability-theory.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Halting problem,Article
 n3096,Rice's theorem,rice-s-theorem.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Rice's theorem,Reference entry
 n3097,Recursively enumerable set,recursively-enumerable-set.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Recursively enumerable set,Reference entry
 n3098,Relative computability,relative-computability.html,Mathematics > Pure Mathematics > Mathematical Logic > Computability theory > Relative computability,Reference entry
@@ -3155,7 +3155,7 @@ n3153,Geometric logic,geometric-logic.html,Mathematics > Pure Mathematics > Math
 n3154,Hyperdoctrine,hyperdoctrine.html,Mathematics > Pure Mathematics > Mathematical Logic > Category logic and toposes > Hyperdoctrine,Reference entry
 n3155,Subobject classifier,subobject-classifier.html,Mathematics > Pure Mathematics > Mathematical Logic > Category logic and toposes > Subobject classifier,Reference entry
 n3156,Cartesian closed category,cartesian-closed-category--category-logic-and-toposes.html,Mathematics > Pure Mathematics > Mathematical Logic > Category logic and toposes > Cartesian closed category,Reference entry
-n3157,Sheaf (mathematics),sheaf-mathematics--category-logic-and-toposes.html,Mathematics > Pure Mathematics > Mathematical Logic > Category logic and toposes > Sheaf (mathematics),Reference entry
+n3157,Sheaf (mathematics),sheaf-mathematics--category-logic-and-toposes.html,Mathematics > Pure Mathematics > Mathematical Logic > Category logic and toposes > Sheaf (mathematics),Article
 n3158,Modal and temporal logic,modal-and-temporal-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Modal and temporal logic,Topic overview
 n3159,Modal logic,modal-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Modal and temporal logic > Modal logic,Reference entry
 n3160,Kripke semantics,kripke-semantics.html,Mathematics > Pure Mathematics > Mathematical Logic > Modal and temporal logic > Kripke semantics,Reference entry
@@ -3224,14 +3224,14 @@ n3222,Undecidable problem,undecidable-problem.html,Mathematics > Pure Mathematic
 n3223,Russell's paradox,russell-s-paradox.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Russell's paradox,Reference entry
 n3224,Principia Mathematica,principia-mathematica.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Principia Mathematica,Reference entry
 n3225,Hilbert's program,hilbert-s-program.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Hilbert's program,Reference entry
-n3226,Reverse mathematics,reverse-mathematics.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Reverse mathematics,Reference entry
+n3226,Reverse mathematics,reverse-mathematics.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Reverse mathematics,Article
 n3227,Philosophy of mathematics,philosophy-of-mathematics.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Philosophy of mathematics,Reference entry
 n3228,Formal Axiom Systems,formal-axiom-systems.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Formal Axiom Systems,Reference entry
 n3229,Consistency And Completeness,consistency-and-completeness.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Consistency And Completeness,Reference entry
 n3230,Godel Incompleteness,godel-incompleteness.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Godel Incompleteness,Reference entry
 n3231,Constructive Mathematics,constructive-mathematics--foundations-of-mathematics.html,Mathematics > Pure Mathematics > Mathematical Logic > Foundations of mathematics > Constructive Mathematics,Article
-n3232,Reverse mathematics,reverse-mathematics--mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics,Topic overview
-n3233,Reverse mathematics,reverse-mathematics--reverse-mathematics.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics > Reverse mathematics,Reference entry
+n3232,Reverse mathematics,reverse-mathematics--mathematical-logic.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics,Article
+n3233,Reverse mathematics,reverse-mathematics--reverse-mathematics.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics > Reverse mathematics,Article
 n3234,Second-order arithmetic,second-order-arithmetic.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics > Second-order arithmetic,Reference entry
 n3235,RCA0,rca0.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics > RCA0,Reference entry
 n3236,WKL0,wkl0.html,Mathematics > Pure Mathematics > Mathematical Logic > Reverse mathematics > WKL0,Reference entry
