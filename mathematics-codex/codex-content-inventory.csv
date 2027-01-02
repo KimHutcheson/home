@@ -1006,28 +1006,28 @@ n1004,Random walk in random environment,random-walk-in-random-environment.html,M
 n1005,Self-avoiding walk,self-avoiding-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Self-avoiding walk,Article
 n1006,Loop-erased random walk,loop-erased-random-walk.html,Mathematics > Pure Mathematics > Probability > Random walks > Loop-erased random walk,Article
 n1007,Brownian motion,brownian-motion--random-walks.html,Mathematics > Pure Mathematics > Probability > Random walks > Brownian motion,Article
-n1008,Percolation and interacting particles,percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles,Topic overview
+n1008,Percolation and interacting particles,percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles,Article
 n1009,Percolation theory,percolation-theory--percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Percolation theory,Article
-n1010,Bond percolation,bond-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Bond percolation,Reference entry
-n1011,Site percolation,site-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Site percolation,Reference entry
-n1012,Critical probability,critical-probability.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Critical probability,Reference entry
-n1013,Contact process,contact-process.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Contact process,Reference entry
-n1014,Voter model,voter-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Voter model,Reference entry
+n1010,Bond percolation,bond-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Bond percolation,Article
+n1011,Site percolation,site-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Site percolation,Article
+n1012,Critical probability,critical-probability.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Critical probability,Article
+n1013,Contact process,contact-process.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Contact process,Article
+n1014,Voter model,voter-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Voter model,Article
 n1015,Interacting particle system,interacting-particle-system--percolation-and-interacting-particles.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Interacting particle system,Article
-n1016,Ising model,ising-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Ising model,Reference entry
-n1017,Random-cluster model,random-cluster-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Random-cluster model,Reference entry
-n1018,Directed percolation,directed-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Directed percolation,Reference entry
-n1019,Large deviations,large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations,Topic overview
+n1016,Ising model,ising-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Ising model,Article
+n1017,Random-cluster model,random-cluster-model.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Random-cluster model,Article
+n1018,Directed percolation,directed-percolation.html,Mathematics > Pure Mathematics > Probability > Percolation and interacting particles > Directed percolation,Article
+n1019,Large deviations,large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations,Article
 n1020,Large deviations theory,large-deviations-theory--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Large deviations theory,Article
-n1021,Cramér's theorem (large deviations),cramer-s-theorem-large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Cramér's theorem (large deviations),Reference entry
-n1022,Sanov's theorem,sanov-s-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Sanov's theorem,Reference entry
-n1023,Rate function,rate-function.html,Mathematics > Pure Mathematics > Probability > Large deviations > Rate function,Reference entry
-n1024,Varadhan's lemma,varadhan-s-lemma.html,Mathematics > Pure Mathematics > Probability > Large deviations > Varadhan's lemma,Reference entry
-n1025,Gärtner–Ellis theorem,gartnerellis-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Gärtner–Ellis theorem,Reference entry
-n1026,Freidlin–Wentzell theorem,freidlinwentzell-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Freidlin–Wentzell theorem,Reference entry
+n1021,Cramér's theorem (large deviations),cramer-s-theorem-large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Cramér's theorem (large deviations),Article
+n1022,Sanov's theorem,sanov-s-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Sanov's theorem,Article
+n1023,Rate function,rate-function.html,Mathematics > Pure Mathematics > Probability > Large deviations > Rate function,Article
+n1024,Varadhan's lemma,varadhan-s-lemma.html,Mathematics > Pure Mathematics > Probability > Large deviations > Varadhan's lemma,Article
+n1025,Gärtner–Ellis theorem,gartnerellis-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Gärtner–Ellis theorem,Article
+n1026,Freidlin–Wentzell theorem,freidlinwentzell-theorem.html,Mathematics > Pure Mathematics > Probability > Large deviations > Freidlin–Wentzell theorem,Article
 n1027,Concentration inequality,concentration-inequality--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Concentration inequality,Article
 n1028,Chernoff bound,chernoff-bound.html,Mathematics > Pure Mathematics > Probability > Large deviations > Chernoff bound,Article
-n1029,Entropy method,entropy-method--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Entropy method,Reference entry
+n1029,Entropy method,entropy-method--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Entropy method,Article
 n1030,Concentration of measure,concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure,Article
 n1031,Concentration of measure,concentration-of-measure--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Concentration of measure,Article
 n1032,Hoeffding's inequality,hoeffding-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Hoeffding's inequality,Reference entry
@@ -1125,13 +1125,13 @@ n1123,Stochastic Differential Equations,stochastic-differential-equations--stoch
 n1124,Rough Path Theory,rough-path-theory.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Rough Path Theory,Article
 n1125,Malliavin Calculus,malliavin-calculus--stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Malliavin Calculus,Article
 n1126,Random Walks And Percolation,random-walks-and-percolation.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation,Article
-n1127,Simple Random Walks,simple-random-walks.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Simple Random Walks,Reference entry
-n1128,Recurrence And Transience,recurrence-and-transience.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Recurrence And Transience,Reference entry
-n1129,Random Walks On Graphs,random-walks-on-graphs.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Random Walks On Graphs,Reference entry
-n1130,Percolation Thresholds,percolation-thresholds.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Percolation Thresholds,Reference entry
+n1127,Simple Random Walks,simple-random-walks.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Simple Random Walks,Article
+n1128,Recurrence And Transience,recurrence-and-transience.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Recurrence And Transience,Article
+n1129,Random Walks On Graphs,random-walks-on-graphs.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Random Walks On Graphs,Article
+n1130,Percolation Thresholds,percolation-thresholds.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Percolation Thresholds,Article
 n1131,Interacting Particle Systems,interacting-particle-systems.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Interacting Particle Systems,Article
 n1132,Advanced Probability,advanced-probability.html,Mathematics > Pure Mathematics > Probability > Advanced Probability,Topic overview
-n1133,Large Deviations,large-deviations--advanced-probability.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Large Deviations,Reference entry
+n1133,Large Deviations,large-deviations--advanced-probability.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Large Deviations,Article
 n1134,Concentration Inequalities,concentration-inequalities.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Concentration Inequalities,Reference entry
 n1135,Coupling,coupling.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Coupling,Reference entry
 n1136,Change Of Measure,change-of-measure.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Change Of Measure,Reference entry
