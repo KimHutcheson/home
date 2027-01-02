@@ -1030,28 +1030,28 @@ n1028,Chernoff bound,chernoff-bound.html,Mathematics > Pure Mathematics > Probab
 n1029,Entropy method,entropy-method--large-deviations.html,Mathematics > Pure Mathematics > Probability > Large deviations > Entropy method,Article
 n1030,Concentration of measure,concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure,Article
 n1031,Concentration of measure,concentration-of-measure--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Concentration of measure,Article
-n1032,Hoeffding's inequality,hoeffding-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Hoeffding's inequality,Reference entry
-n1033,Azuma's inequality,azuma-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Azuma's inequality,Reference entry
-n1034,Bernstein inequality,bernstein-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Bernstein inequality,Reference entry
-n1035,McDiarmid's inequality,mcdiarmid-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > McDiarmid's inequality,Reference entry
+n1032,Hoeffding's inequality,hoeffding-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Hoeffding's inequality,Article
+n1033,Azuma's inequality,azuma-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Azuma's inequality,Article
+n1034,Bernstein inequality,bernstein-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Bernstein inequality,Article
+n1035,McDiarmid's inequality,mcdiarmid-s-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > McDiarmid's inequality,Article
 n1036,Chernoff bound,chernoff-bound--concentration-of-measure.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Chernoff bound,Article
-n1037,Talagrand's concentration inequality,talagrand-s-concentration-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Talagrand's concentration inequality,Reference entry
-n1038,Gaussian concentration inequality,gaussian-concentration-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Gaussian concentration inequality,Reference entry
-n1039,Logarithmic Sobolev inequality,logarithmic-sobolev-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Logarithmic Sobolev inequality,Reference entry
-n1040,Sub-Gaussian distribution,sub-gaussian-distribution.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Sub-Gaussian distribution,Reference entry
-n1041,Random matrices,random-matrices.html,Mathematics > Pure Mathematics > Probability > Random matrices,Topic overview
-n1042,Random matrix theory,random-matrix-theory.html,Mathematics > Pure Mathematics > Probability > Random matrices > Random matrix theory,Reference entry
-n1043,Wigner semicircle distribution,wigner-semicircle-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Wigner semicircle distribution,Reference entry
-n1044,Tracy–Widom distribution,tracywidom-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Tracy–Widom distribution,Reference entry
-n1045,Wishart distribution,wishart-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Wishart distribution,Reference entry
-n1046,Eigenvalue distribution,eigenvalue-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Eigenvalue distribution,Reference entry
-n1047,Gaussian unitary ensemble,gaussian-unitary-ensemble.html,Mathematics > Pure Mathematics > Probability > Random matrices > Gaussian unitary ensemble,Reference entry
-n1048,Gaussian orthogonal ensemble,gaussian-orthogonal-ensemble.html,Mathematics > Pure Mathematics > Probability > Random matrices > Gaussian orthogonal ensemble,Reference entry
-n1049,Marchenko–Pastur distribution,marchenkopastur-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Marchenko–Pastur distribution,Reference entry
-n1050,Dyson Brownian motion,dyson-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Random matrices > Dyson Brownian motion,Reference entry
-n1051,Free probability,free-probability.html,Mathematics > Pure Mathematics > Probability > Random matrices > Free probability,Reference entry
+n1037,Talagrand's concentration inequality,talagrand-s-concentration-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Talagrand's concentration inequality,Article
+n1038,Gaussian concentration inequality,gaussian-concentration-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Gaussian concentration inequality,Article
+n1039,Logarithmic Sobolev inequality,logarithmic-sobolev-inequality.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Logarithmic Sobolev inequality,Article
+n1040,Sub-Gaussian distribution,sub-gaussian-distribution.html,Mathematics > Pure Mathematics > Probability > Concentration of measure > Sub-Gaussian distribution,Article
+n1041,Random matrices,random-matrices.html,Mathematics > Pure Mathematics > Probability > Random matrices,Article
+n1042,Random matrix theory,random-matrix-theory.html,Mathematics > Pure Mathematics > Probability > Random matrices > Random matrix theory,Article
+n1043,Wigner semicircle distribution,wigner-semicircle-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Wigner semicircle distribution,Article
+n1044,Tracy–Widom distribution,tracywidom-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Tracy–Widom distribution,Article
+n1045,Wishart distribution,wishart-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Wishart distribution,Article
+n1046,Eigenvalue distribution,eigenvalue-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Eigenvalue distribution,Article
+n1047,Gaussian unitary ensemble,gaussian-unitary-ensemble.html,Mathematics > Pure Mathematics > Probability > Random matrices > Gaussian unitary ensemble,Article
+n1048,Gaussian orthogonal ensemble,gaussian-orthogonal-ensemble.html,Mathematics > Pure Mathematics > Probability > Random matrices > Gaussian orthogonal ensemble,Article
+n1049,Marchenko–Pastur distribution,marchenkopastur-distribution.html,Mathematics > Pure Mathematics > Probability > Random matrices > Marchenko–Pastur distribution,Article
+n1050,Dyson Brownian motion,dyson-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Random matrices > Dyson Brownian motion,Article
+n1051,Free probability,free-probability.html,Mathematics > Pure Mathematics > Probability > Random matrices > Free probability,Article
 n1052,Free and quantum probability,free-and-quantum-probability.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability,Topic overview
-n1053,Free probability,free-probability--free-and-quantum-probability.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Free probability,Reference entry
+n1053,Free probability,free-probability--free-and-quantum-probability.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Free probability,Article
 n1054,Free convolution,free-convolution.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Free convolution,Reference entry
 n1055,Noncommutative probability,noncommutative-probability.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Noncommutative probability,Reference entry
 n1056,Quantum probability,quantum-probability.html,Mathematics > Pure Mathematics > Probability > Free and quantum probability > Quantum probability,Reference entry
@@ -1132,16 +1132,16 @@ n1130,Percolation Thresholds,percolation-thresholds.html,Mathematics > Pure Math
 n1131,Interacting Particle Systems,interacting-particle-systems.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Interacting Particle Systems,Article
 n1132,Advanced Probability,advanced-probability.html,Mathematics > Pure Mathematics > Probability > Advanced Probability,Topic overview
 n1133,Large Deviations,large-deviations--advanced-probability.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Large Deviations,Article
-n1134,Concentration Inequalities,concentration-inequalities.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Concentration Inequalities,Reference entry
+n1134,Concentration Inequalities,concentration-inequalities.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Concentration Inequalities,Article
 n1135,Coupling,coupling.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Coupling,Reference entry
 n1136,Change Of Measure,change-of-measure.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Change Of Measure,Reference entry
 n1137,Extreme Value Theory,extreme-value-theory.html,Mathematics > Pure Mathematics > Probability > Advanced Probability > Extreme Value Theory,Reference entry
 n1138,Random Structures,random-structures.html,Mathematics > Pure Mathematics > Probability > Random Structures,Topic overview
-n1139,Random Matrix Theory,random-matrix-theory--random-structures.html,Mathematics > Pure Mathematics > Probability > Random Structures > Random Matrix Theory,Reference entry
+n1139,Random Matrix Theory,random-matrix-theory--random-structures.html,Mathematics > Pure Mathematics > Probability > Random Structures > Random Matrix Theory,Article
 n1140,Random Graphs,random-graphs--random-structures.html,Mathematics > Pure Mathematics > Probability > Random Structures > Random Graphs,Article
 n1141,Random Geometry,random-geometry.html,Mathematics > Pure Mathematics > Probability > Random Structures > Random Geometry,Reference entry
 n1142,Stochastic Geometry,stochastic-geometry.html,Mathematics > Pure Mathematics > Probability > Random Structures > Stochastic Geometry,Reference entry
-n1143,Free Probability,free-probability--random-structures.html,Mathematics > Pure Mathematics > Probability > Random Structures > Free Probability,Reference entry
+n1143,Free Probability,free-probability--random-structures.html,Mathematics > Pure Mathematics > Probability > Random Structures > Free Probability,Article
 n1144,Stochastic Partial Differential Equations,stochastic-partial-differential-equations.html,Mathematics > Pure Mathematics > Probability > Stochastic Partial Differential Equations,Article
 n1145,Spde Well Posedness,spde-well-posedness.html,Mathematics > Pure Mathematics > Probability > Stochastic Partial Differential Equations > Spde Well Posedness,Article
 n1146,Stochastic Heat Equation,stochastic-heat-equation--stochastic-partial-differential-equations.html,Mathematics > Pure Mathematics > Probability > Stochastic Partial Differential Equations > Stochastic Heat Equation,Article
