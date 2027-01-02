@@ -945,7 +945,7 @@ n0943,Stopping time,stopping-time--brownian-motion.html,Mathematics > Pure Mathe
 n0944,Donsker's theorem,donsker-s-theorem--brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Donsker's theorem,Article
 n0945,Fractional Brownian motion,fractional-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Brownian motion > Fractional Brownian motion,Article
 n0946,Stochastic calculus,stochastic-calculus--probability.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus,Article
-n0947,Itô calculus,ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus,Topic overview
+n0947,Itô calculus,ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus,Article
 n0948,Itô's lemma,ito-s-lemma.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô's lemma,Article
 n0949,Itô integral,ito-integral.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Itô integral,Article
 n0950,Stratonovich integral,stratonovich-integral.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô calculus > Stratonovich integral,Article
@@ -956,21 +956,21 @@ n0954,Itô's lemma,ito-s-lemma--stochastic-calculus.html,Mathematics > Pure Math
 n0955,Itô integral,ito-integral--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô integral,Article
 n0956,Stratonovich integral,stratonovich-integral--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stratonovich integral,Article
 n0957,Stochastic differential equation,stochastic-differential-equation--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stochastic differential equation,Article
-n0958,Itô isometry,ito-isometry.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô isometry,Reference entry
+n0958,Itô isometry,ito-isometry.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Itô isometry,Article
 n0959,Girsanov theorem,girsanov-theorem--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Girsanov theorem,Article
 n0960,Feynman–Kac formula,feynmankac-formula--stochastic-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Feynman–Kac formula,Article
-n0961,Malliavin calculus,malliavin-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Malliavin calculus,Reference entry
-n0962,Stochastic flow,stochastic-flow.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stochastic flow,Reference entry
+n0961,Malliavin calculus,malliavin-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Malliavin calculus,Article
+n0962,Stochastic flow,stochastic-flow.html,Mathematics > Pure Mathematics > Probability > Stochastic calculus > Stochastic flow,Article
 n0963,Stochastic differential equations,stochastic-differential-equations.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations,Article
 n0964,Stochastic differential equation,stochastic-differential-equation--stochastic-differential-equations.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Stochastic differential equation,Article
-n0965,Langevin equation,langevin-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Langevin equation,Reference entry
-n0966,Ornstein–Uhlenbeck process,ornsteinuhlenbeck-process.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Ornstein–Uhlenbeck process,Reference entry
-n0967,Geometric Brownian motion,geometric-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Geometric Brownian motion,Reference entry
-n0968,Euler–Maruyama method,eulermaruyama-method.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Euler–Maruyama method,Reference entry
-n0969,Milstein method,milstein-method.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Milstein method,Reference entry
-n0970,Strong solution,strong-solution.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Strong solution,Reference entry
+n0965,Langevin equation,langevin-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Langevin equation,Article
+n0966,Ornstein–Uhlenbeck process,ornsteinuhlenbeck-process.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Ornstein–Uhlenbeck process,Article
+n0967,Geometric Brownian motion,geometric-brownian-motion.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Geometric Brownian motion,Article
+n0968,Euler–Maruyama method,eulermaruyama-method.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Euler–Maruyama method,Article
+n0969,Milstein method,milstein-method.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Milstein method,Article
+n0970,Strong solution,strong-solution.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Strong solution,Article
 n0971,Weak solution,weak-solution.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Weak solution,Article
-n0972,Backward stochastic differential equation,backward-stochastic-differential-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Backward stochastic differential equation,Reference entry
+n0972,Backward stochastic differential equation,backward-stochastic-differential-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Backward stochastic differential equation,Article
 n0973,Stochastic partial differential equation,stochastic-partial-differential-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Stochastic partial differential equation,Topic overview
 n0974,Stochastic heat equation,stochastic-heat-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Stochastic partial differential equation > Stochastic heat equation,Article
 n0975,Stochastic wave equation,stochastic-wave-equation.html,Mathematics > Pure Mathematics > Probability > Stochastic differential equations > Stochastic partial differential equation > Stochastic wave equation,Article
@@ -1114,16 +1114,16 @@ n1112,Transition Kernels,transition-kernels.html,Mathematics > Pure Mathematics 
 n1113,Stationary Distributions,stationary-distributions.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Stationary Distributions,Reference entry
 n1114,Ergodic Markov Processes,ergodic-markov-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Ergodic Markov Processes,Reference entry
 n1115,Markov Decision Processes,markov-decision-processes.html,Mathematics > Pure Mathematics > Probability > Markov Processes > Markov Decision Processes,Reference entry
-n1116,Stochastic Analysis,stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis,Topic overview
-n1117,Ito Calculus,ito-calculus--stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus,Topic overview
-n1118,Ito Formula,ito-formula.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Formula,Topic overview
-n1119,Quadratic Variation,quadratic-variation--ito-formula.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Formula > Quadratic Variation,Reference entry
-n1120,Stochastic Chain Rule,stochastic-chain-rule.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Formula > Stochastic Chain Rule,Reference entry
-n1121,Ito Isometry,ito-isometry--ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Isometry,Reference entry
-n1122,Stochastic Integrals,stochastic-integrals.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Stochastic Integrals,Reference entry
+n1116,Stochastic Analysis,stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis,Article
+n1117,Ito Calculus,ito-calculus--stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus,Article
+n1118,Ito Formula,ito-formula.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Formula,Article
+n1119,Quadratic Variation,quadratic-variation--ito-formula.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Formula > Quadratic Variation,Article
+n1120,Stochastic Chain Rule,stochastic-chain-rule.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Formula > Stochastic Chain Rule,Article
+n1121,Ito Isometry,ito-isometry--ito-calculus.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Ito Calculus > Ito Isometry,Article
+n1122,Stochastic Integrals,stochastic-integrals.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Stochastic Integrals,Article
 n1123,Stochastic Differential Equations,stochastic-differential-equations--stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Stochastic Differential Equations,Article
-n1124,Rough Path Theory,rough-path-theory.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Rough Path Theory,Reference entry
-n1125,Malliavin Calculus,malliavin-calculus--stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Malliavin Calculus,Reference entry
+n1124,Rough Path Theory,rough-path-theory.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Rough Path Theory,Article
+n1125,Malliavin Calculus,malliavin-calculus--stochastic-analysis.html,Mathematics > Pure Mathematics > Probability > Stochastic Analysis > Malliavin Calculus,Article
 n1126,Random Walks And Percolation,random-walks-and-percolation.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation,Article
 n1127,Simple Random Walks,simple-random-walks.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Simple Random Walks,Reference entry
 n1128,Recurrence And Transience,recurrence-and-transience.html,Mathematics > Pure Mathematics > Probability > Random Walks And Percolation > Recurrence And Transience,Reference entry
